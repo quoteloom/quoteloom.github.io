@@ -40,7 +40,7 @@ img{max-width:100%;height:auto}.grid>*{min-width:0}#house-cleaning img,#lawn-car
 .faq p{margin:0 0 .2em}
 .calclist{display:grid;gap:16px;grid-template-columns:1fr}
 
-.nav{display:flex;gap:18px;align-items:center}
+.nav{display:flex;gap:18px;align-items:center;flex-wrap:wrap;justify-content:flex-end}
 .nav a{color:#fff;text-decoration:none;font-weight:600;font-size:.95rem}
 .nav a:hover{text-decoration:underline}
 .hero.article .wrap{grid-template-columns:1fr}
