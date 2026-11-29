@@ -133,5 +133,50 @@ check("sitemap /es/", sitemap.includes("https://quoteloom.github.io/es/</loc>") 
 check("sitemap xhtml /es/", sitemap.includes('hreflang="es-MX" href="https://quoteloom.github.io/es/"'));
 check("home footer Español", /<footer>[\s\S]*href="\/es\/"[\s\S]*<\/footer>/.test(home));
 
+
+function pageTitle(html) {
+  const m = html.match(/<title>(.*?)<\/title>/);
+  return m ? m[1] : "";
+}
+function pageH1(html) {
+  const m = html.match(/<h1>(.*?)<\/h1>/);
+  return m ? m[1] : "";
+}
+function ogTitle(html) {
+  const m = html.match(/property="og:title" content="([^"]*)"/);
+  return m ? m[1] : "";
+}
+
+const houseEs = fs.readFileSync(path.join(root, "es", "house-cleaning-price-calculator", "index.html"), "utf8");
+const pwEs = fs.readFileSync(path.join(root, "es", "pressure-washing-price-calculator", "index.html"), "utf8");
+const airbnbEs = fs.readFileSync(path.join(root, "es", "airbnb-profit-calculator", "index.html"), "utf8");
+const turnoverEs = fs.readFileSync(path.join(root, "es", "rental-turnover-checklist", "index.html"), "utf8");
+
+check("house cleaning es title terms", /cotizador/i.test(pageTitle(houseEs)) && /cuánto cobrar/i.test(pageTitle(houseEs)));
+check("house cleaning es h1 terms", /cotizador/i.test(pageH1(houseEs)) && /cuánto cobrar/i.test(pageH1(houseEs)));
+check("house cleaning es title", pageTitle(houseEs) === "¿Cuánto cobrar por limpieza de casas? Cotizador gratis | Quoteloom");
+check("house cleaning es h1", pageH1(houseEs) === "¿Cuánto cobrar por limpieza de casas? Cotizador gratis");
+check("house cleaning es og:title matches title", ogTitle(houseEs) === pageTitle(houseEs).replace(" | Quoteloom", ""));
+check("house cleaning es title length", pageTitle(houseEs).length <= 70);
+
+check("pressure washing es title terms", /cotizador/i.test(pageTitle(pwEs)) && /cuánto cobrar/i.test(pageTitle(pwEs)));
+check("pressure washing es h1 terms", /cotizador/i.test(pageH1(pwEs)) && /cuánto cobrar/i.test(pageH1(pwEs)));
+check("pressure washing es title", pageTitle(pwEs) === "¿Cuánto cobrar por lavado a presión? Cotizador gratis | Quoteloom");
+check("pressure washing es h1", pageH1(pwEs) === "¿Cuánto cobrar por lavado a presión o hidrolavado? Cotizador gratis");
+check("pressure washing es og:title matches title", ogTitle(pwEs) === pageTitle(pwEs).replace(" | Quoteloom", ""));
+check("pressure washing es title length", pageTitle(pwEs).length <= 70);
+check("pressure washing es h1 keeps hidrolavado", /hidrolavado/i.test(pageH1(pwEs)));
+
+// These pages are not service-job quote tools, so 'cotizador' / 'cuánto cobrar' stay out of title and H1.
+check("airbnb es title unchanged", pageTitle(airbnbEs) === "Calculadora de ganancias de Airbnb (gratis) | Quoteloom");
+check("airbnb es h1 unchanged", pageH1(airbnbEs) === "Calculadora de ganancias de Airbnb y rentas de corta estancia (gratis)");
+check("airbnb es title not cotizador", !/cotizador/i.test(pageTitle(airbnbEs)) && !/cuánto cobrar/i.test(pageTitle(airbnbEs)));
+check("turnover es title unchanged", pageTitle(turnoverEs) === "Lista de verificación de limpieza de salida para rentas vacacionales (PDF imprimible) | Quoteloom");
+check("turnover es h1 unchanged", pageH1(turnoverEs) === "Lista de verificación de limpieza de salida para rentas vacacionales");
+check("turnover es title not cotizador", !/cotizador/i.test(pageTitle(turnoverEs)) && !/cuánto cobrar/i.test(pageTitle(turnoverEs)));
+check("es index title unchanged", pageTitle(esIndex) === "Herramientas en español | Quoteloom");
+check("es index h1 unchanged", pageH1(esIndex) === "Herramientas en español");
+check("es index title not cotizador", !/cotizador/i.test(pageTitle(esIndex)) && !/cuánto cobrar/i.test(pageTitle(esIndex)));
+
 console.log(`\n${n - fail}/${n} PASS`);
 process.exit(fail ? 1 : 0);
