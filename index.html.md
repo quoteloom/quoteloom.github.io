@@ -228,6 +228,12 @@ Import a quote from the Quote Maker or type your own lines, add tax and the amou
 
 [Open the free Invoice Maker](https://quoteloom.github.io/invoice-maker/)
 
+### Quote checker: missing terms and your floor price
+
+Tick what a service quote already includes, enter your own hours and walk-away floor, and see gaps plus a simple effective hourly rate after drive time. A checklist aid, not legal or tax advice.
+
+[Open the free quote checker](https://quoteloom.github.io/quote-checker/)
+
 ### Vacation rental turnover checklist (free PDF)
 
 A one-page printable checklist for the work between stays, with a space to note repairs. Planning aid, not a cleaning standard.

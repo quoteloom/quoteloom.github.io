@@ -42,6 +42,10 @@ Build line items from the home-service calculators or your own rates and downloa
 
 Import a quote or type your own lines, add tax and the amount already paid, and download a PDF invoice.
 
+### [Free quote and scope gap checker](https://quoteloom.github.io/quote-checker/)
+
+Tick what a service quote already includes, enter your own hours and walk-away floor, and see missing terms plus a simple effective hourly rate. A checklist aid, not legal or tax advice.
+
 ## Workbooks and templates
 
 ### [Pressure Washing Business Starter Kit](https://quoteloom.github.io/pressure-washing-business-starter-kit/)

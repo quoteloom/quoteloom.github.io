@@ -152,7 +152,7 @@ for (const abs of htmlFiles) {
   check(`${rel} head has atom alternate`, html.includes(atomNeedle) && html.includes(atomHref));
   check(`${rel} footer links feed and llms.txt`, /<footer>[\s\S]*href="\/feed.xml"[\s\S]*href="\/llms.txt"[\s\S]*<\/footer>/.test(html));
 }
-check("shared-head pages found", sharedHead === 59, sharedHead);
+check("shared-head pages found", sharedHead === 60, sharedHead);
 
 // robots.txt
 const robots = read("robots.txt");

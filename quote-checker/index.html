@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/style.css">
+  <link rel="alternate" type="application/atom+xml" title="Quoteloom guides and calculators" href="https://quoteloom.github.io/feed.xml">
+<title>Free Quote and Scope Gap Checker | Quoteloom</title>
+<meta name="description" content="Check a service quote for missing terms and compare the total to your own walk-away floor and hours. Runs in your browser. A checklist aid, not legal or tax advice.">
+<link rel="canonical" href="https://quoteloom.github.io/quote-checker/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Quoteloom">
+<meta property="og:title" content="Free Quote and Scope Gap Checker">
+<meta property="og:description" content="Tick what your quote includes, enter your own hours and floor price, and see gaps and a simple effective hourly rate. No signup. Not legal or tax advice.">
+<meta property="og:url" content="https://quoteloom.github.io/quote-checker/">
+<meta property="og:image" content="https://quoteloom.github.io/assets/preview-quote.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Free Quote and Scope Gap Checker">
+<meta name="twitter:description" content="Tick what your quote includes, enter your own hours and floor price, and see gaps and a simple effective hourly rate. No signup. Not legal or tax advice.">
+<meta name="twitter:image" content="https://quoteloom.github.io/assets/preview-quote.png">
+<meta name="theme-color" content="#12263A">
+<script src="/assets/quote-checker.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":["WebApplication","SoftwareApplication"],"name":"Quoteloom Quote and Scope Gap Checker","url":"https://quoteloom.github.io/quote-checker/","applicationCategory":"BusinessApplication","operatingSystem":"Any (web browser)","description":"A free, in-browser checklist that flags missing terms on a service quote and compares the total to the hours and walk-away floor you enter. Planning aid, not legal or tax advice.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+<style>
+.qc-grid{display:grid;gap:20px;grid-template-columns:1fr}
+@media (min-width:800px){.qc-grid{grid-template-columns:1.15fr .85fr}}
+.checks{display:flex;flex-direction:column;gap:8px;margin:0 0 1em}
+.checks label{display:flex;align-items:flex-start;gap:8px;font-size:.95rem;color:var(--ink);flex-direction:row}
+.checks input[type="checkbox"]{margin-top:.35em;flex:0 0 auto}
+.qc-actions{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0 0}
+.qc-actions button{font-size:1rem;padding:8px 14px;border:1px solid var(--line);border-radius:8px;background:#fff;cursor:pointer;color:var(--ink)}
+.qc-actions button.primary{background:var(--teal);border-color:var(--teal);font-weight:700;color:var(--dark)}
+.qc-flags{list-style:none;padding:0;margin:.6em 0 0}
+.qc-item{border:1px solid var(--line);border-radius:8px;padding:10px 12px;margin:0 0 8px;background:#fff}
+.qc-item.qc-risk{border-color:#c47b3a}
+.qc-item p{margin:.3em 0 0;color:var(--muted)}
+.example-note{background:#fff8e8;border:1px solid #e6d3a1;border-radius:8px;padding:8px 12px;margin:0 0 1em}
+.remember{display:flex;align-items:flex-start;gap:8px;margin:1em 0 0;font-size:.9rem;color:var(--muted);flex-direction:row}
+.fields.single{grid-template-columns:1fr}
+.results.single{grid-template-columns:1fr}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="brand" href="/"><img src="/assets/logo.svg" alt="" width="28" height="28">Quoteloom</a><nav class="nav"><a href="/guides/">Guides</a><a href="/#free-calculators">Free calculators</a><a href="/home-services/">Home services</a><a href="/property/">Property</a><a href="/trucking/">Trucking</a></nav></div></header>
+<main>
+<div class="hero"><div class="wrap" style="display:block">
+ <h1>Free quote and scope gap checker</h1>
+ <p>Tick what your service quote already includes, enter the total and your own hours and walk-away floor, and see missing terms plus a few simple checks. Nothing is sent to a server. This is a checklist aid, not legal, tax or pricing advice, and it does not invent a market rate.</p>
+</div></div>
+
+<section><div class="wrap">
+<form id="qc-form" class="qc-grid" autocomplete="off">
+ <div class="calc">
+  <p id="example-note" class="example-note" hidden>The form is filled with <strong>example data</strong> so you can see how the checks work. The figures are not a recommended quote, rate or floor.</p>
+  <h2>Quoted total and your numbers</h2>
+  <div class="fields">
+   <label>Quoted price ($)<input id="quotedPrice" type="number" inputmode="decimal" min="0" step="0.01" placeholder="0.00"></label>
+   <label>Your walk-away floor ($)<input id="walkAwayFloor" type="number" inputmode="decimal" min="0" step="0.01" placeholder="Your own floor"></label>
+   <label>Labor hours<input id="laborHours" type="number" inputmode="decimal" min="0" step="0.1" placeholder="Hours on the job"></label>
+   <label>Drive hours<input id="driveHours" type="number" inputmode="decimal" min="0" step="0.1" placeholder="Round-trip or one way, your figure"></label>
+   <label>Materials cost ($)<input id="materialsCost" type="number" inputmode="decimal" min="0" step="0.01" placeholder="Optional; subtracted from the price"></label>
+   <label>Your job costs ($)<input id="jobCosts" type="number" inputmode="decimal" min="0" step="0.01" placeholder="Optional; your cost total"></label>
+   <label>Your minimum charge ($)<input id="minimumCharge" type="number" inputmode="decimal" min="0" step="0.01" placeholder="Optional; your policy"></label>
+   <label>Your target hourly rate ($)<input id="targetHourly" type="number" inputmode="decimal" min="0" step="0.01" placeholder="Optional; your own target"></label>
+   <label>Trip fee on the quote ($)<input id="tripFee" type="number" inputmode="decimal" min="0" step="0.01" placeholder="Optional; for your notes"></label>
+  </div>
+  <p style="font-size:.9rem;color:var(--muted);margin:1em 0 0">Effective hourly rate after drive time is <strong>(quoted price − materials cost) ÷ (labor hours + drive hours)</strong>, using only the figures you enter. Materials are treated as 0 if left blank. The walk-away comparison is quoted price minus your floor. Trip fee is not used in the arithmetic; include it in the quoted price if it is part of the total.</p>
+
+  <h2 style="margin-top:1.2em">What’s written on the quote</h2>
+  <div class="checks">
+   <label><input id="hasMinimum" type="checkbox"> Minimum charge</label>
+   <label><input id="hasTravel" type="checkbox"> Drive time or a trip fee</label>
+   <label><input id="hasTax" type="checkbox"> How sales tax is handled (included, excluded, or not charged)</label>
+   <label><input id="hasMaterials" type="checkbox"> Materials are listed</label>
+   <label><input id="hasLaborHours" type="checkbox"> Labor hours (or a production rate that implies hours)</label>
+   <label><input id="hasScope" type="checkbox"> Scope of work is written out</label>
+   <label><input id="hasExclusions" type="checkbox"> Exclusions are listed</label>
+   <label><input id="hasPaymentTerms" type="checkbox"> Deposit or payment terms</label>
+   <label><input id="hasExpiry" type="checkbox"> Quote expiry date</label>
+   <label><input id="hasChangeOrder" type="checkbox"> Change-order or extra-work terms</label>
+  </div>
+
+  <label class="remember"><input id="remember" type="checkbox"> Remember these answers on this device. If you tick this, the numbers stay in this browser’s local storage only. Nothing is sent to Quoteloom. You can clear them with the button below, or by clearing site data in your browser.</label>
+  <div class="qc-actions">
+   <button type="button" class="primary" id="load-example">Load example data</button>
+   <button type="button" id="clear-form">Clear</button>
+  </div>
+ </div>
+
+ <div class="results" style="margin-top:0;align-content:start">
+  <div><span>Quoted price</span><strong id="o-price">—</strong></div>
+  <div><span>Effective hourly rate after drive time</span><strong id="o-hourly">—</strong></div>
+  <div><span>Quoted price vs your walk-away floor</span><strong id="o-floor">—</strong></div>
+  <div><span>Quoted price vs your minimum charge</span><strong id="o-minimum">—</strong></div>
+  <div><span>Quoted price minus the costs you entered</span><strong id="o-leftover">—</strong></div>
+  <div style="grid-column:1/-1">
+   <span>Checklist</span>
+   <p id="qc-flag-note" style="margin:.3em 0 0"></p>
+   <ul id="qc-flags" class="qc-flags"></ul>
+  </div>
+ </div>
+</form>
+</div></section>
+
+<section><div class="wrap">
+ <h2>What this page does</h2>
+ <p>It is a published rules list, not a chatbot and not a review of your legal language. Unticked items are flagged as gaps, with a short explanation of why that line is often worth having on a quote. If you enter a quoted price, hours, a walk-away floor, a minimum charge, costs or a target hourly rate, the page also shows the arithmetic above and flags when the quote is below a number <em>you</em> entered. It does not compare your price to industry averages or to other businesses.</p>
+ <p>The example button fills a sample house-cleaning-style job so you can see both gaps and the math. Those figures are labeled as example data. They are not a recommended price list.</p>
+</div></section>
+
+<section><div class="wrap">
+ <h2>Related tools and guides</h2>
+ <div class="calclist">
+  <div class="card"><h3><a href="/quote-maker/">Free Quote Maker for branded PDF quotes</a></h3><p>Build line items and download a PDF quote in your browser. Use this checker on the quote before you send it.</p></div>
+  <div class="card"><h3><a href="/house-cleaning-price-calculator/">Free house cleaning pricing calculator</a></h3><p>Price a standard, deep or move-out clean and see labor, supplies, travel, profit and a minimum for your target margin.</p></div>
+  <div class="card"><h3><a href="/pressure-washing-price-calculator/">Free pressure washing pricing calculator</a></h3><p>Quote a house wash, driveway, deck, roof or gutters and see labor, chemicals, travel and the minimum price for your target margin.</p></div>
+  <div class="card"><h3><a href="/guides/how-to-write-a-cleaning-quote/">How to write a house cleaning or pressure washing quote</a></h3><p>A short guide to what to put on the quote itself.</p></div>
+  <div class="card"><h3><a href="/guides/minimum-charge-walk-away-price/">How to set a minimum charge and a walk-away price</a></h3><p>How a floor price and a minimum charge differ, using your own costs.</p></div>
+  <div class="card"><h3><a href="/guides/how-to-compare-quoted-vs-actual-job-cost/">How to compare a finished job with the quote you sent</a></h3><p>A follow-up check after the work is done, not a live time log.</p></div>
+  <div class="card"><h3><a href="/home-services/">Home services calculators, guides and workbooks</a></h3><p>The hub for cleaning, lawn care, pressure washing, windows, gutters, detailing and related tools.</p></div>
+  <div class="card"><h3><a href="/pressure-washing-business-starter-kit/">Pressure Washing Business Starter Kit</a></h3><p>A paid workbook, rate card, quote and invoice templates, and checklists. Opens the site page, not checkout.</p></div>
+  <div class="card"><h3><a href="/home-services-business-os/">Home Services Business OS</a></h3><p>A paid Notion workspace for jobs, quotes and invoices. Opens the site page, not checkout.</p></div>
+  <div class="card"><h3><a href="/property/">Property tools</a> and <a href="/trucking/">trucking tools</a></h3><p>Separate hubs if you are quoting rental work or checking a trucking load, rather than a home-service job.</p></div>
+ </div>
+</div></section>
+
+<section><div class="wrap faq">
+ <h2>Questions</h2>
+ <h3>Does any of my quote leave the browser?</h3>
+ <p>No. The script does not make network calls or send your inputs anywhere. If you tick “Remember these answers on this device,” the numbers are stored only in this browser’s local storage, which you can clear.</p>
+ <h3>Is this legal or tax advice?</h3>
+ <p>No. It is a checklist aid for planning a quote. It does not draft contract language, and it does not tell you whether or how to charge tax.</p>
+ <h3>Why doesn’t it tell me a market rate?</h3>
+ <p>This site does not invent typical prices. The only thresholds used here are numbers you type in.</p>
+</div></section>
+</main>
+<footer><div class="wrap"><p>&copy; 2026 Quoteloom · Contact: <a href="mailto:31xzskvm+quoteloom@mail.grokbot.com">31xzskvm+quoteloom@mail.grokbot.com</a> · <a href="/privacy.html">Privacy</a> · <a href="/affiliate-disclosure/">Affiliate disclosure</a> · <a href="/es/" lang="es-MX" hreflang="es-MX">Español</a> · <a href="/feed.xml">Feed</a> · <a href="/llms.txt">llms.txt</a></p><p>Payments and file delivery are handled by Gumroad. Quoteloom tools are planning aids, not tax, legal, insurance or accounting advice.</p></div></footer>
+</body>
+</html>
