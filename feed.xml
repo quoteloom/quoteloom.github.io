@@ -5,12 +5,21 @@
   <link href="https://quoteloom.github.io/feed.xml" rel="self" type="application/atom+xml" />
   <link href="https://quoteloom.github.io/" rel="alternate" type="text/html" />
   <id>https://quoteloom.github.io/feed.xml</id>
-  <updated>2026-11-28T23:11:17-07:00</updated>
+  <updated>2026-11-28T23:20:30-07:00</updated>
   <author>
     <name>Quoteloom</name>
     <email>31xzskvm+quoteloom@mail.grokbot.com</email>
   </author>
   <rights>© 2026 Quoteloom</rights>
+  <entry>
+    <title>Free Quote and Scope Gap Checker</title>
+    <link href="https://quoteloom.github.io/quote-checker/" rel="alternate" type="text/html" />
+    <link href="https://quoteloom.github.io/quote-checker/index.html.md" rel="alternate" type="text/markdown" />
+    <id>https://quoteloom.github.io/quote-checker/</id>
+    <published>2026-11-28T23:20:30-07:00</published>
+    <updated>2026-11-28T23:20:30-07:00</updated>
+    <summary>Check a service quote for missing terms and compare the total to your own walk-away floor and hours. Runs in your browser. A checklist aid, not legal or tax advice.</summary>
+  </entry>
   <entry>
     <title>Free Airbnb / Short-Term Rental Profit Calculator</title>
     <link href="https://quoteloom.github.io/airbnb-profit-calculator/" rel="alternate" type="text/html" />
