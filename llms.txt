@@ -1,0 +1,93 @@
+# Quoteloom
+
+> Free browser calculators and paid spreadsheet and Notion templates for service businesses, rental hosts and truckers. Planning tools, not financial, legal, insurance or tax advice.
+
+Base URL: https://quoteloom.github.io/
+
+The free calculators and the PDF quote and invoice makers run in the browser and do not require an account. Paid Excel workbooks and Notion workspaces are sold from their site pages (not linked to checkout from this file). Bundles are described on the homepage. This file links to markdown versions of the HTML pages (`index.html.md` next to each `index.html`).
+
+## Site
+
+- [Quoteloom: Free Pricing Calculators and Quote Templates for Service Businesses, Rental Hosts and Truckers](https://quoteloom.github.io/index.html.md): Catalog of free in-browser calculators and paid spreadsheet and Notion templates.
+
+## Hubs
+
+Category hubs that list the calculators, guides and paid products in each area.
+
+- [Home Services Calculators, Guides and Workbooks](https://quoteloom.github.io/home-services/index.html.md): Hub for cleaning, lawn care, pressure washing, windows, gutters, detailing and related tools.
+- [Rental, Airbnb and House Flip Calculators and Guides](https://quoteloom.github.io/property/index.html.md): Hub for rental, Airbnb/short-term rental and house-flip tools.
+- [Trucking Cost-Per-Mile Calculator and Guides](https://quoteloom.github.io/trucking/index.html.md): Hub for the trucking cost-per-mile calculator and related guides.
+
+## Free calculators and tools
+
+In-browser pricing, cash-flow and cost calculators, plus a PDF quote maker, invoice maker and a vacation-rental turnover checklist.
+
+- [Free House Cleaning Pricing Calculator](https://quoteloom.github.io/house-cleaning-price-calculator/index.html.md): Free house cleaning pricing calculator: price a standard, deep or move-out clean by square foot, rooms or the hour, add frequency discounts and extras, and see labor, supplies, travel, profit and the minimum price for your target margin.
+- [Free Lawn Care Pricing Calculator](https://quoteloom.github.io/lawn-care-price-calculator/index.html.md): Free lawn care pricing calculator: enter lot size and seasonal visit counts for mowing, edging, trimming, leaf cleanup, fertilizing and aeration to see the contract total, monthly payment, labor, fuel, profit and the minimum contract price for your target margin.
+- [Free Pressure Washing Pricing Calculator](https://quoteloom.github.io/pressure-washing-price-calculator/index.html.md): Free pressure washing pricing calculator: enter house, driveway, deck, roof and gutter sizes to see a quote, labor, chemical and travel cost, profit and the minimum price for your target margin.
+- [Free Window Cleaning Price Calculator](https://quoteloom.github.io/window-cleaning-price-calculator/index.html.md): Free window cleaning price calculator: enter windows by floor, inside or out, screens, tracks and hard water to see a quote, worker-hours, labor, supplies, travel, profit and the minimum price for your target margin.
+- [Free Gutter Cleaning Price Calculator](https://quoteloom.github.io/gutter-cleaning-price-calculator/index.html.md): Free gutter cleaning price calculator: enter linear feet by story, debris condition and downspouts to see a quote, worker-hours, labor, supplies, travel, profit and the minimum price for your target margin.
+- [Free Mobile Car Detailing Price Calculator](https://quoteloom.github.io/mobile-detailing-price-calculator/index.html.md): Free mobile detailing price calculator: pick vehicle size and package, add pet hair, odor, headlights, engine bay, sealant or clay bar, and see price, travel fee, drive time, labor, profit and the minimum price for your target margin.
+- [Free Commercial Cleaning Bid Calculator: Per Visit, Monthly, Annual](https://quoteloom.github.io/commercial-cleaning-bid-calculator/index.html.md): Free commercial cleaning bid calculator: enter square feet, a production rate, visits per week, labor burden, supplies, overhead and a target margin to see a per-visit, monthly and annual bid.
+- [Free Quote Maker for Pressure Washing, Cleaning & Lawn Care (PDF)](https://quoteloom.github.io/quote-maker/index.html.md): Make a branded PDF quote in your browser: add your logo and business details, build line items from our pressure washing, house cleaning and lawn care calculators or your own rates, and download the PDF.
+- [Free Invoice Maker for Home Service Jobs (PDF)](https://quoteloom.github.io/invoice-maker/index.html.md): Make a branded PDF invoice in your browser: import a quote from the Quoteloom Quote Maker or type your own lines, add tax and amount already paid, and download the PDF.
+- [Free Rental Property Cash Flow & Cap Rate Calculator](https://quoteloom.github.io/rental-calculator/index.html.md): Free rental property calculator: enter price, down payment, rate, rent, vacancy and expenses to see the mortgage payment, NOI, monthly cash flow, cap rate and cash-on-cash return.
+- [Free Airbnb / Short-Term Rental Profit Calculator](https://quoteloom.github.io/airbnb-profit-calculator/index.html.md): Free Airbnb and short-term rental profit calculator: enter nightly rate, occupancy, platform fees, cleaning costs and housing payment to see cash flow, cash-on-cash return and break-even occupancy.
+- [Free House Flip Deal Calculator (Profit, ROI & 70% Rule)](https://quoteloom.github.io/house-flip-calculator/index.html.md): Free house flip calculator: enter purchase price, rehab, holding costs, financing and ARV to see profit, ROI, annualized ROI and the 70% rule maximum offer.
+- [Free Vacation Rental Turnover Checklist (Printable PDF)](https://quoteloom.github.io/rental-turnover-checklist/index.html.md): A free printable turnover checklist for short-term and vacation rentals, with a one-page PDF you can download.
+- [Free Trucking Cost-Per-Mile & Load Profit Calculator](https://quoteloom.github.io/trucking-cost-per-mile-calculator/index.html.md): Free owner-operator trucking calculator: enter fixed costs, fuel price and MPG, maintenance, tires and a load to see cost per mile, break-even rate and load profit after deadhead.
+
+## Guides
+
+- [Pricing Guides](https://quoteloom.github.io/guides/index.html.md): Index of pricing and operations guides.
+- [Airbnb Profit: How to Calculate If a Short-Term Rental Will Make Money](https://quoteloom.github.io/guides/calculate-airbnb-short-term-rental-profit/index.html.md): Calculate short-term rental cash flow from nightly rate, occupancy, Airbnb’s published host fee, lodging tax, cleaning and housing costs, plus break-even occupancy.
+- [How Much to Charge for Pressure Washing (2026 Pricing Guide)](https://quoteloom.github.io/guides/how-much-to-charge-for-pressure-washing/index.html.md): Build a pressure washing quote from surface size, a minimum charge, labor, chemicals and mileage — with a full worked example and 2026 price ranges cited from Angi and HomeAdvisor.
+- [How to analyze a house flip deal (70% rule, ARV and a worked example)](https://quoteloom.github.io/guides/how-to-analyze-a-house-flip-deal/index.html.md): Walk through after-repair value, a rehab budget, holding costs, profit, ROI and the 70% rule maximum offer, with one fully worked example.
+- [How to Bid Residential and Commercial Window Cleaning (2026)](https://quoteloom.github.io/guides/how-to-bid-window-cleaning/index.html.md): Bid window cleaning per pane, per window, per hour or per square foot of glass: inside vs outside, screens, tracks, hard water, ladder and water-fed-pole work, minimums, recurring routes and a full worked example, with 2026 ranges cited from Angi, HomeAdvisor and BLS.
+- [Owner-Operator Trucking: How to Calculate Cost Per Mile](https://quoteloom.github.io/guides/how-to-calculate-trucking-cost-per-mile/index.html.md): How to calculate trucking cost per mile from fixed and variable costs, fuel and deadhead, with a worked example and 2025–2026 figures from ATRI, EIA and BLS.
+- [How to check if a trucking load covers your cost after deadhead](https://quoteloom.github.io/guides/how-to-check-a-trucking-load-after-deadhead/index.html.md): Evaluate one trucking load after deadhead, trip tolls and an optional factoring fee: revenue, cost, profit and the break-even loaded rate, with three worked examples.
+- [How to compare a finished service job with the quote you sent](https://quoteloom.github.io/guides/how-to-compare-quoted-vs-actual-job-cost/index.html.md): After a cleaning or pressure-washing job, compare the quote you sent with the labor, materials and travel you actually spent.
+- [How to create an owner statement for a vacation rental (with a worked example)](https://quoteloom.github.io/guides/how-to-create-a-vacation-rental-owner-statement/index.html.md): Build a monthly owner statement for a short-term or vacation rental: stay payouts after channel fees, cleaning costs, other expenses and maintenance, with a fully worked April example.
+- [How to price ceramic coating (prep, correction and the coating)](https://quoteloom.github.io/guides/how-to-price-ceramic-coating/index.html.md): Price a ceramic coating job from hours, product cost, travel and a target margin, and tell a spray sealant apart from a multi-year coating.
+- [How to Price Driveway and Concrete Cleaning (2026 Guide)](https://quoteloom.github.io/guides/how-to-price-driveway-concrete-cleaning/index.html.md): Quote driveway and concrete cleaning per square foot or per job: measure the area, pick surface cleaner or wand, price oil and rust stains as add-ons, offer sealing, set a minimum, charge travel, and check a worked example.
+- [How to Price Gutter Cleaning per Linear Foot (2026 Guide)](https://quoteloom.github.io/guides/how-to-price-gutter-cleaning/index.html.md): Quote gutter cleaning per linear foot: measure each roof level, price one- and two-story runs separately, add debris condition, downspouts and guards, set a minimum, charge travel, and check a worked example.
+- [How to Price House Cleaning Jobs](https://quoteloom.github.io/guides/how-to-price-house-cleaning-jobs/index.html.md): Price a house cleaning visit by the room, the square foot or the hour, apply a frequency discount, and check labor, supplies and travel against your target margin.
+- [How to Price Lawn Care and Seasonal Mowing Contracts](https://quoteloom.github.io/guides/how-to-price-lawn-care-jobs/index.html.md): Price lawn care visits from lot size and a per-stop minimum, turn them into a seasonal or monthly contract, and check labor, equipment and travel against your target margin.
+- [How to price mobile car detailing: packages, add-ons, travel and memberships](https://quoteloom.github.io/guides/how-to-price-mobile-car-detailing/index.html.md): Price mobile detailing by package and vehicle size, add a condition surcharge and add-ons, charge for travel, set a minimum and a membership discount, and check labor, drive time and chemicals against your margin, with a worked example.
+- [How to Price a Move-Out or Deep House Cleaning Without Underbidding (2026 Guide)](https://quoteloom.github.io/guides/how-to-price-move-out-deep-cleaning/index.html.md): Quote a move-out or deep house cleaning from the work: walk-through, time by square foot and condition, inside appliances, cabinets and windows as add-ons, paid drive time, a minimum and a worked example with the cost check.
+- [How to Price Roof Soft Washing (2026 Guide)](https://quoteloom.github.io/guides/how-to-price-roof-soft-washing/index.html.md): Price a roof soft wash per square foot of sloped roof, adjust for pitch, stories and roof material, set a minimum, cost out chemicals, plant protection and fall protection, and check a worked example.
+- [How to price snow removal per push vs a seasonal contract](https://quoteloom.github.io/guides/how-to-price-snow-removal/index.html.md): Compare per-visit and seasonal snow removal pricing, with Angi 2026 homeowner ranges and a cost check that uses the lawn care calculator’s example labor, equipment and travel defaults.
+- [How to price window cleaning per pane vs per window (same house, both ways)](https://quoteloom.github.io/guides/how-to-price-window-cleaning-per-pane-vs-per-window/index.html.md): Price one house two ways — per window and per pane — then check labor, travel and a target margin.
+- [How to set a handyman hourly rate vs a flat fee](https://quoteloom.github.io/guides/how-to-set-a-handyman-hourly-rate/index.html.md): When to charge a handyman job hourly versus a flat fee, with a worked example that reuses the $310.20 deck-and-gate estimate.
+- [How to set cleaning fees for a vacation rental (with a worked example)](https://quoteloom.github.io/guides/how-to-set-vacation-rental-cleaning-fees/index.html.md): Set a short-term rental cleaning fee from your own turnover cost, then check a booking-site percentage fee on that line, with a worked example.
+- [How to track Airbnb income for taxes (record-keeping, not tax advice)](https://quoteloom.github.io/guides/how-to-track-airbnb-income-for-taxes/index.html.md): A simple record-keeping layout for short-term rental payouts, channel fees, cleaning costs and other expenses, with a worked April example.
+- [How to track maintenance across rental properties (with a simple log)](https://quoteloom.github.io/guides/how-to-track-rental-property-maintenance/index.html.md): A simple maintenance log for short-term and long-term rentals: what to record, how to total completed work by property, and a worked example with two units.
+- [How to write a house cleaning or pressure washing quote](https://quoteloom.github.io/guides/how-to-write-a-cleaning-quote/index.html.md): What to put on a house cleaning or pressure washing quote: scope, line items, exclusions, a validity date, and a cost check, with worked examples from the free calculators.
+- [How to write a handyman or contractor estimate (with a worked example)](https://quoteloom.github.io/guides/how-to-write-a-handyman-or-contractor-estimate/index.html.md): What to put on a handyman or small-contractor estimate: scope, labor, materials, travel, exclusions and a validity date, with a worked $310.20 example and a cost check.
+- [How to Set Minimum Charges and a Walk-Away Price for Service Jobs (2026 Guide)](https://quoteloom.github.io/guides/minimum-charge-walk-away-price/index.html.md): Work out a minimum charge from your fixed cost per visit (drive, setup, admin, vehicle, overhead), set a walk-away price for every quote, check profit per hour, and handle small add-on jobs, with a worked example for cleaning, lawn and exterior service businesses.
+- [Rental Arbitrage: How to Tell if Leasing a Unit to Re-List It Can Cover the Rent (2026)](https://quoteloom.github.io/guides/rental-arbitrage-can-it-cover-the-rent/index.html.md): Check whether a leased apartment re-listed as a short-term rental can cover rent, utilities, Airbnb's 15.5% host fee, cleaning and setup costs: break-even occupancy, the maximum rent you can afford, stress tests and a worked example.
+- [How to Calculate Rental Property Cash Flow and Cap Rate](https://quoteloom.github.io/guides/rental-property-cash-flow/index.html.md): Calculate rental property cash flow, NOI, cap rate and cash-on-cash return from rent, vacancy, operating expenses and the mortgage, with a fully worked example.
+- [Short-term rental turnover cleaning checklist (with cost math)](https://quoteloom.github.io/guides/short-term-rental-turnover-cleaning-checklist/index.html.md): A practical turnover cleaning checklist for short-term rentals, plus a worked example that compares what you pay a cleaner with the cleaning fee a guest pays.
+- [How to track jobs, quotes and invoices in Notion for a small service business](https://quoteloom.github.io/guides/track-jobs-quotes-invoices-in-notion/index.html.md): A simple Notion workflow for a one-person or small home-service business: clients, jobs, quotes and invoices, with a worked $866.40 example and links to the free Quote Maker and Invoice Maker.
+
+## Paid templates
+
+Site pages for the paid workbooks and Notion templates. Some calculators also have a paid workbook on the same page.
+
+- [Pressure Washing Business Starter Kit: Rate Card, Quote, Invoice & Checklists](https://quoteloom.github.io/pressure-washing-business-starter-kit/index.html.md): What is in the Pressure Washing Business Starter Kit: pricing and profit calculator, rate card, quote and invoice templates, job checklists, a sample service agreement and follow-up scripts.
+- [Home Services Business OS (Notion template)](https://quoteloom.github.io/home-services-business-os/index.html.md): A Notion workspace for pressure washing, house cleaning and lawn care businesses: clients, jobs, quotes, invoices, a services and rate list, job checklists and follow-up scripts.
+- [Rental Host OS (Notion template)](https://quoteloom.github.io/rental-host-os/index.html.md): A Notion workspace for short-term rental hosts and property investors: properties, guests and tenants, bookings, turnovers, expenses, maintenance and monthly owner statements.
+
+## Spanish
+
+Spanish-language pages (español de México). Paid checkout and most workbooks stay in English.
+
+- [Herramientas en español](https://quoteloom.github.io/es/index.html.md): Index of Quoteloom tools that have a Spanish-language page.
+- [¿Cuánto cobrar por limpieza de casas? Cotizador gratis](https://quoteloom.github.io/es/house-cleaning-price-calculator/index.html.md): Calculadora gratuita para cotizar limpieza de casas: estándar, profunda o de entrada/salida, por pie cuadrado, por recámaras o por hora.
+- [¿Cuánto cobrar por lavado a presión? Cotizador gratis](https://quoteloom.github.io/es/pressure-washing-price-calculator/index.html.md): Calculadora gratuita para cotizar lavado a presión e hidrolavado: casa, entrada, deck, techo y canaletas.
+- [Calculadora de ganancias de Airbnb (gratis)](https://quoteloom.github.io/es/airbnb-profit-calculator/index.html.md): Calculadora gratuita de rentabilidad e ingresos de Airbnb: tarifa por noche, ocupación, comisiones, tarifa de limpieza y pago de vivienda, para ver flujo de efectivo, retorno sobre el efectivo y la ocupación de equilibrio.
+- [Lista de verificación de limpieza de salida para rentas vacacionales (PDF imprimible)](https://quoteloom.github.io/es/rental-turnover-checklist/index.html.md): Lista de verificación gratuita e imprimible para la limpieza de salida de rentas de corta estancia y vacacionales, con un PDF de una página para descargar.
+
+## Full text
+
+- [All pages in one markdown file](https://quoteloom.github.io/llms-full.txt): Concatenated markdown versions of the pages above, for agents that want a single file.

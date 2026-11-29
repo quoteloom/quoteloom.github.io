@@ -2,3 +2,6 @@ User-agent: *
 Allow: /
 
 Sitemap: https://quoteloom.github.io/sitemap.xml
+
+# Atom feed of guides and calculators: https://quoteloom.github.io/feed.xml
+# LLM context file: https://quoteloom.github.io/llms.txt
