@@ -1,12 +1,14 @@
 Source: https://quoteloom.github.io/es/rental-turnover-checklist/
 
-[Inicio](https://quoteloom.github.io/) · Lista de verificación de limpieza de salida
+[Inicio](https://quoteloom.github.io/) · Checklist de limpieza para Airbnb
 
 Imprimible y gratis · PDF de una página · sin registro
 
-# Lista de verificación de limpieza de salida para rentas vacacionales
+# Checklist de limpieza de salida para Airbnb y rentas vacacionales
 
 Una lista de partida para el trabajo entre estancias: qué revisar antes de entrar, en las recámaras y áreas, en la cocina y el baño, y antes de salir, más un espacio para anotar reparaciones. Marca lo que aplique; omite lo que no.
+
+Quoteloom no está afiliado, respaldado ni patrocinado por Airbnb.
 
 [Descargar el PDF de una página](https://quoteloom.github.io/assets/rental-turnover-checklist-es.pdf)
 
@@ -14,9 +16,9 @@ Esta es una ayuda de planificación, no una norma de salud, seguridad o legal y 
 
 Quoteloom
 
-# Lista de verificación de limpieza de salida
+# Checklist de limpieza de salida para Airbnb y rentas vacacionales
 
-Una lista de partida para el trabajo entre estancias. Esto no es una norma de salud, seguridad ni legal.
+Una lista de partida para el trabajo entre estancias. Esto no es una norma de salud, seguridad ni legal. Quoteloom no está afiliado, respaldado ni patrocinado por Airbnb.
 
 Propiedad
 

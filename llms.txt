@@ -33,9 +33,9 @@ In-browser pricing, cash-flow and cost calculators, plus a PDF quote maker, invo
 - [Free Quote and Scope Gap Checker](https://quoteloom.github.io/quote-checker/index.html.md): Free in-browser checklist that flags missing terms on a service quote and compares the total to your own walk-away floor and hours.
 - [Free Invoice Maker for Home Service Jobs (PDF)](https://quoteloom.github.io/invoice-maker/index.html.md): Make a branded PDF invoice in your browser: import a quote from the Quoteloom Quote Maker or type your own lines, add tax and amount already paid, and download the PDF.
 - [Free Rental Property Cash Flow & Cap Rate Calculator](https://quoteloom.github.io/rental-calculator/index.html.md): Free rental property calculator: enter price, down payment, rate, rent, vacancy and expenses to see the mortgage payment, NOI, monthly cash flow, cap rate and cash-on-cash return.
-- [Free Airbnb / Short-Term Rental Profit Calculator](https://quoteloom.github.io/airbnb-profit-calculator/index.html.md): Free Airbnb and short-term rental profit calculator: enter nightly rate, occupancy, platform fees, cleaning costs and housing payment to see cash flow, cash-on-cash return and break-even occupancy.
+- [Free Airbnb Profit Calculator: Cash Flow and Occupancy](https://quoteloom.github.io/airbnb-profit-calculator/index.html.md): Free Airbnb profit calculator: enter nightly rate, occupancy, platform fees, cleaning costs and housing payment to see cash flow, cash-on-cash return and break-even occupancy.
 - [Free House Flip Deal Calculator (Profit, ROI & 70% Rule)](https://quoteloom.github.io/house-flip-calculator/index.html.md): Free house flip calculator: enter purchase price, rehab, holding costs, financing and ARV to see profit, ROI, annualized ROI and the 70% rule maximum offer.
-- [Free Vacation Rental Turnover Checklist (Printable PDF)](https://quoteloom.github.io/rental-turnover-checklist/index.html.md): A free printable turnover checklist for short-term and vacation rentals, with a one-page PDF you can download.
+- [Free Airbnb Cleaning Checklist for Turnovers (Printable PDF)](https://quoteloom.github.io/rental-turnover-checklist/index.html.md): Free printable Airbnb cleaning checklist for turnover cleans, with a one-page PDF you can download.
 - [Free Trucking Cost-Per-Mile & Load Profit Calculator](https://quoteloom.github.io/trucking-cost-per-mile-calculator/index.html.md): Free owner-operator trucking calculator: enter fixed costs, fuel price and MPG, maintenance, tires and a load to see cost per mile, break-even rate and load profit after deadhead.
 
 ## Guides
@@ -87,8 +87,8 @@ Spanish-language pages (español de México). Paid checkout and most workbooks s
 - [Herramientas en español](https://quoteloom.github.io/es/index.html.md): Index of Quoteloom tools that have a Spanish-language page.
 - [¿Cuánto cobrar por limpieza de casas? Cotizador gratis](https://quoteloom.github.io/es/house-cleaning-price-calculator/index.html.md): Calculadora gratuita para cotizar limpieza de casas: estándar, profunda o de entrada/salida, por pie cuadrado, por recámaras o por hora.
 - [¿Cuánto cobrar por lavado a presión? Cotizador gratis](https://quoteloom.github.io/es/pressure-washing-price-calculator/index.html.md): Calculadora gratuita para cotizar lavado a presión e hidrolavado: casa, entrada, deck, techo y canaletas.
-- [Calculadora de ganancias de Airbnb (gratis)](https://quoteloom.github.io/es/airbnb-profit-calculator/index.html.md): Calculadora gratuita de rentabilidad e ingresos de Airbnb: tarifa por noche, ocupación, comisiones, tarifa de limpieza y pago de vivienda, para ver flujo de efectivo, retorno sobre el efectivo y la ocupación de equilibrio.
-- [Lista de verificación de limpieza de salida para rentas vacacionales (PDF imprimible)](https://quoteloom.github.io/es/rental-turnover-checklist/index.html.md): Lista de verificación gratuita e imprimible para la limpieza de salida de rentas de corta estancia y vacacionales, con un PDF de una página para descargar.
+- [Calculadora Airbnb gratis: ingresos, ganancia y rentabilidad](https://quoteloom.github.io/es/airbnb-profit-calculator/index.html.md): Calculadora Airbnb gratis: ingresos, ganancia y rentabilidad de rentas de corta estancia.
+- [Checklist de limpieza para Airbnb en español (PDF imprimible gratis)](https://quoteloom.github.io/es/rental-turnover-checklist/index.html.md): Checklist de limpieza para Airbnb en español, imprimible y gratis, con un PDF de una página para descargar.
 
 ## Full text
 

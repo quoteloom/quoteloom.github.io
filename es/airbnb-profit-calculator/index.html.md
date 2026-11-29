@@ -1,14 +1,19 @@
 Source: https://quoteloom.github.io/es/airbnb-profit-calculator/
 
-# Calculadora de ganancias de Airbnb y rentas de corta estancia (gratis)
+# Calculadora Airbnb: ingresos, ganancia y rentabilidad de rentas de corta estancia (gratis)
 
 Ingresa una tarifa promedio por noche, la ocupación, las comisiones y tu pago mensual de vivienda para estimar el flujo de efectivo anual, el retorno sobre el efectivo y la ocupación que necesitarías para quedar a mano. Sin registro; todo corre en tu navegador y no se guarda nada.
+
+Quoteloom no está afiliado, respaldado ni patrocinado por Airbnb.
 
 Tarifa promedio por noche (US$)
 Ocupación (% de noches)
 Estancia promedio (noches)
 Tarifa de limpieza al huésped (US$)
 Comisiones de plataforma y pago (% sobre bruto)
+
+En México, Airbnb indica una tarifa única para anfitriones del 16% (con IVA incluido, si corresponde); con la tarifa compartida, que se está eliminando, era 4%. Súmale la comisión de tu medio de pago si aplica. Fuente: [airbnb.mx/help/article/1857](https://www.airbnb.mx/help/article/1857) (consultado el 29 nov 2026).
+
 Impuesto de hospedaje que enteras (% sobre hospedaje)
 Costo de limpieza que pagas (por estancia, US$)
 Insumos por estancia (US$)
@@ -87,7 +92,7 @@ No hay una tasa típica que sirva en todos lados. Esta página trae un ejemplo d
 
 ### ¿Incluye comisiones de Airbnb o Vrbo y el impuesto de hospedaje?
 
-Sí, como porcentajes que tú capturas. El ejemplo usa 15% de comisiones de plataforma y pago sobre la reserva bruta (hospedaje más la tarifa de limpieza al huésped) y 6% de impuesto de hospedaje solo sobre los ingresos de hospedaje, asumiendo que tú lo enteras. El 6% es un ejemplo, no una tasa mexicana. En México, las plataformas pueden retener ISR o IVA en algunas estancias; sustituye ambos porcentajes por los que apliquen a tu anuncio y jurisdicción, y consulta a un profesional. Esto no es asesoría fiscal.
+Sí, como porcentajes que tú capturas. El ejemplo usa 16% de comisiones de plataforma y pago sobre la reserva bruta (hospedaje más la tarifa de limpieza al huésped) — la tarifa única para anfitriones que Airbnb indica para anuncios en México (con IVA incluido, si corresponde); súmale la comisión de tu medio de pago si aplica — y 6% de impuesto de hospedaje solo sobre los ingresos de hospedaje, asumiendo que tú lo enteras. El 6% es un ejemplo, no una tasa mexicana. Fuente: airbnb.mx/help/article/1857 (consultado el 29 nov 2026). En México, las plataformas pueden retener ISR o IVA en algunas estancias; sustituye ambos porcentajes por los que apliquen a tu anuncio y jurisdicción, y consulta a un profesional. Esto no es asesoría fiscal.
 
 ### ¿Qué hay en esta página y qué hay en la hoja de cálculo?
 

@@ -1,8 +1,10 @@
 Source: https://quoteloom.github.io/airbnb-profit-calculator/
 
-# Free Airbnb / short-term rental profit calculator
+# Free Airbnb profit calculator for short-term rentals
 
 Enter an average nightly rate, occupancy, fees and your monthly housing payment to estimate annual cash flow, cash-on-cash return and the occupancy you would need to break even. No signup; everything runs in your browser and nothing is stored.
+
+Quoteloom is not affiliated with, endorsed by, or sponsored by Airbnb.
 
 Average nightly rate ($)
 Occupancy (% of nights)

@@ -10,7 +10,7 @@ Free calculators, a printable turnover checklist and guides for rental propertie
 
 Enter price, financing, rent and expenses to estimate the mortgage payment, NOI, cash flow, cap rate and cash-on-cash return.
 
-### [Free Airbnb / short-term rental profit calculator](https://quoteloom.github.io/airbnb-profit-calculator/)
+### [Free Airbnb profit calculator: cash flow and occupancy](https://quoteloom.github.io/airbnb-profit-calculator/)
 
 Enter nightly rate, occupancy, fees and housing costs to estimate cash flow, cash-on-cash return and break-even occupancy.
 
@@ -18,7 +18,7 @@ Enter nightly rate, occupancy, fees and housing costs to estimate cash flow, cas
 
 Enter purchase, rehab, holding costs, financing and ARV to estimate profit, ROI, annualized ROI and the 70% rule maximum offer.
 
-### [Free vacation rental turnover checklist (printable PDF)](https://quoteloom.github.io/rental-turnover-checklist/)
+### [Free Airbnb cleaning checklist for turnovers (printable PDF)](https://quoteloom.github.io/rental-turnover-checklist/)
 
 A one-page checklist for the work between stays, with a space to note repairs. A planning aid, not a cleaning standard.
 
@@ -86,11 +86,11 @@ A simple repair log for more than one unit, with a worked example that totals on
 
 Two of these tools have a Spanish-language page. The paid workbooks and checkout stay in English.
 
-### [Calculadora de ganancias de Airbnb y rentas de corta estancia (gratis)](https://quoteloom.github.io/es/airbnb-profit-calculator/)
+### [Calculadora Airbnb gratis: ingresos, ganancia y rentabilidad](https://quoteloom.github.io/es/airbnb-profit-calculator/)
 
 Spanish-language version of the free short-term rental profit calculator. The paid workbook and checkout stay in English.
 
-### [Lista de verificación de limpieza de salida para rentas vacacionales](https://quoteloom.github.io/es/rental-turnover-checklist/)
+### [Checklist de limpieza para Airbnb en español (PDF imprimible gratis)](https://quoteloom.github.io/es/rental-turnover-checklist/)
 
 Spanish-language version of the printable turnover checklist.
 

@@ -1,12 +1,14 @@
 Source: https://quoteloom.github.io/rental-turnover-checklist/
 
-[Home](https://quoteloom.github.io/) · Vacation rental turnover checklist
+[Home](https://quoteloom.github.io/) · Airbnb cleaning checklist
 
 Free printable · one-page PDF · no signup
 
-# Vacation Rental Turnover Checklist
+# Airbnb and vacation rental turnover cleaning checklist
 
 A starting list for the work between stays: what to check before you enter, in the rooms, in the kitchen and bath, and before you leave, plus a space to write repairs. Tick what applies; skip what does not.
+
+Quoteloom is not affiliated with, endorsed by, or sponsored by Airbnb.
 
 [Download the one-page PDF](https://quoteloom.github.io/assets/rental-turnover-checklist.pdf)
 
@@ -14,9 +16,9 @@ This is a planning aid, not a health, safety or legal standard and not a staffin
 
 Quoteloom
 
-# Vacation Rental Turnover Checklist
+# Airbnb and vacation rental turnover cleaning checklist
 
-A starting list for the work between stays. This is not a health, safety, or legal standard.
+A starting list for the work between stays. This is not a health, safety, or legal standard. Quoteloom is not affiliated with, endorsed by, or sponsored by Airbnb.
 
 Property
 

@@ -706,7 +706,7 @@ Free calculators, a printable turnover checklist and guides for rental propertie
 
 Enter price, financing, rent and expenses to estimate the mortgage payment, NOI, cash flow, cap rate and cash-on-cash return.
 
-### [Free Airbnb / short-term rental profit calculator](https://quoteloom.github.io/airbnb-profit-calculator/)
+### [Free Airbnb profit calculator: cash flow and occupancy](https://quoteloom.github.io/airbnb-profit-calculator/)
 
 Enter nightly rate, occupancy, fees and housing costs to estimate cash flow, cash-on-cash return and break-even occupancy.
 
@@ -714,7 +714,7 @@ Enter nightly rate, occupancy, fees and housing costs to estimate cash flow, cas
 
 Enter purchase, rehab, holding costs, financing and ARV to estimate profit, ROI, annualized ROI and the 70% rule maximum offer.
 
-### [Free vacation rental turnover checklist (printable PDF)](https://quoteloom.github.io/rental-turnover-checklist/)
+### [Free Airbnb cleaning checklist for turnovers (printable PDF)](https://quoteloom.github.io/rental-turnover-checklist/)
 
 A one-page checklist for the work between stays, with a space to note repairs. A planning aid, not a cleaning standard.
 
@@ -782,11 +782,11 @@ A simple repair log for more than one unit, with a worked example that totals on
 
 Two of these tools have a Spanish-language page. The paid workbooks and checkout stay in English.
 
-### [Calculadora de ganancias de Airbnb y rentas de corta estancia (gratis)](https://quoteloom.github.io/es/airbnb-profit-calculator/)
+### [Calculadora Airbnb gratis: ingresos, ganancia y rentabilidad](https://quoteloom.github.io/es/airbnb-profit-calculator/)
 
 Spanish-language version of the free short-term rental profit calculator. The paid workbook and checkout stay in English.
 
-### [Lista de verificación de limpieza de salida para rentas vacacionales](https://quoteloom.github.io/es/rental-turnover-checklist/)
+### [Checklist de limpieza para Airbnb en español (PDF imprimible gratis)](https://quoteloom.github.io/es/rental-turnover-checklist/)
 
 Spanish-language version of the printable turnover checklist.
 
@@ -864,15 +864,17 @@ Questions: [31xzskvm+quoteloom@mail.grokbot.com](mailto:31xzskvm+quoteloom@mail.
 
 ---
 
-## Free Airbnb / Short-Term Rental Profit Calculator
+## Free Airbnb Profit Calculator: Cash Flow and Occupancy
 
 HTML: https://quoteloom.github.io/airbnb-profit-calculator/
 
 Source: https://quoteloom.github.io/airbnb-profit-calculator/
 
-# Free Airbnb / short-term rental profit calculator
+# Free Airbnb profit calculator for short-term rentals
 
 Enter an average nightly rate, occupancy, fees and your monthly housing payment to estimate annual cash flow, cash-on-cash return and the occupancy you would need to break even. No signup; everything runs in your browser and nothing is stored.
+
+Quoteloom is not affiliated with, endorsed by, or sponsored by Airbnb.
 
 Average nightly rate ($)
 Occupancy (% of nights)
@@ -1092,29 +1094,34 @@ Source: https://quoteloom.github.io/es/
 Cuatro herramientas gratuitas en español de México. Las cifras de ejemplo están en dólares de EE. UU. (US$), tomadas de las hojas de cálculo en inglés para que se vea la matemática; no son tarifas del mercado mexicano. Los archivos y las páginas de compra están en inglés. El resto del sitio está en inglés.
 
 - [Calculadora de precios de limpieza de casas](https://quoteloom.github.io/es/house-cleaning-price-calculator/) — cotiza una limpieza estándar, profunda o de entrada/salida por pie cuadrado, por recámaras o por hora.
-- [Calculadora de ganancias de Airbnb](https://quoteloom.github.io/es/airbnb-profit-calculator/) — tarifa por noche, ocupación, comisiones y costos para ver flujo de efectivo y ocupación de equilibrio.
-- [Lista de verificación de limpieza de salida](https://quoteloom.github.io/es/rental-turnover-checklist/) — lista imprimible, con PDF, para el trabajo entre estancias en una renta vacacional.
+- [Calculadora Airbnb gratis](https://quoteloom.github.io/es/airbnb-profit-calculator/) — ingresos, ganancia y rentabilidad: tarifa por noche, ocupación, comisiones y costos para ver flujo de efectivo y ocupación de equilibrio.
+- [Checklist de limpieza para Airbnb en español](https://quoteloom.github.io/es/rental-turnover-checklist/) — lista imprimible y gratis, con PDF, para la limpieza de salida de una renta vacacional.
 - [Calculadora de precios de lavado a presión e hidrolavado](https://quoteloom.github.io/es/pressure-washing-price-calculator/) — cotiza casa, entrada, deck, techo y canaletas, con la equivalencia del ejemplo de hidrolavado por m².
 
 
 
 ---
 
-## Calculadora de ganancias de Airbnb (gratis)
+## Calculadora Airbnb gratis: ingresos, ganancia y rentabilidad
 
 HTML: https://quoteloom.github.io/es/airbnb-profit-calculator/
 
 Source: https://quoteloom.github.io/es/airbnb-profit-calculator/
 
-# Calculadora de ganancias de Airbnb y rentas de corta estancia (gratis)
+# Calculadora Airbnb: ingresos, ganancia y rentabilidad de rentas de corta estancia (gratis)
 
 Ingresa una tarifa promedio por noche, la ocupación, las comisiones y tu pago mensual de vivienda para estimar el flujo de efectivo anual, el retorno sobre el efectivo y la ocupación que necesitarías para quedar a mano. Sin registro; todo corre en tu navegador y no se guarda nada.
+
+Quoteloom no está afiliado, respaldado ni patrocinado por Airbnb.
 
 Tarifa promedio por noche (US$)
 Ocupación (% de noches)
 Estancia promedio (noches)
 Tarifa de limpieza al huésped (US$)
 Comisiones de plataforma y pago (% sobre bruto)
+
+En México, Airbnb indica una tarifa única para anfitriones del 16% (con IVA incluido, si corresponde); con la tarifa compartida, que se está eliminando, era 4%. Súmale la comisión de tu medio de pago si aplica. Fuente: [airbnb.mx/help/article/1857](https://www.airbnb.mx/help/article/1857) (consultado el 29 nov 2026).
+
 Impuesto de hospedaje que enteras (% sobre hospedaje)
 Costo de limpieza que pagas (por estancia, US$)
 Insumos por estancia (US$)
@@ -1193,7 +1200,7 @@ No hay una tasa típica que sirva en todos lados. Esta página trae un ejemplo d
 
 ### ¿Incluye comisiones de Airbnb o Vrbo y el impuesto de hospedaje?
 
-Sí, como porcentajes que tú capturas. El ejemplo usa 15% de comisiones de plataforma y pago sobre la reserva bruta (hospedaje más la tarifa de limpieza al huésped) y 6% de impuesto de hospedaje solo sobre los ingresos de hospedaje, asumiendo que tú lo enteras. El 6% es un ejemplo, no una tasa mexicana. En México, las plataformas pueden retener ISR o IVA en algunas estancias; sustituye ambos porcentajes por los que apliquen a tu anuncio y jurisdicción, y consulta a un profesional. Esto no es asesoría fiscal.
+Sí, como porcentajes que tú capturas. El ejemplo usa 16% de comisiones de plataforma y pago sobre la reserva bruta (hospedaje más la tarifa de limpieza al huésped) — la tarifa única para anfitriones que Airbnb indica para anuncios en México (con IVA incluido, si corresponde); súmale la comisión de tu medio de pago si aplica — y 6% de impuesto de hospedaje solo sobre los ingresos de hospedaje, asumiendo que tú lo enteras. El 6% es un ejemplo, no una tasa mexicana. Fuente: airbnb.mx/help/article/1857 (consultado el 29 nov 2026). En México, las plataformas pueden retener ISR o IVA en algunas estancias; sustituye ambos porcentajes por los que apliquen a tu anuncio y jurisdicción, y consulta a un profesional. Esto no es asesoría fiscal.
 
 ### ¿Qué hay en esta página y qué hay en la hoja de cálculo?
 
@@ -1434,19 +1441,21 @@ Otras calculadoras gratuitas: [limpieza de ventanas (EN)](https://quoteloom.gith
 
 ---
 
-## Lista de verificación de limpieza de salida para rentas vacacionales (PDF imprimible)
+## Checklist de limpieza para Airbnb en español (PDF imprimible gratis)
 
 HTML: https://quoteloom.github.io/es/rental-turnover-checklist/
 
 Source: https://quoteloom.github.io/es/rental-turnover-checklist/
 
-[Inicio](https://quoteloom.github.io/) · Lista de verificación de limpieza de salida
+[Inicio](https://quoteloom.github.io/) · Checklist de limpieza para Airbnb
 
 Imprimible y gratis · PDF de una página · sin registro
 
-# Lista de verificación de limpieza de salida para rentas vacacionales
+# Checklist de limpieza de salida para Airbnb y rentas vacacionales
 
 Una lista de partida para el trabajo entre estancias: qué revisar antes de entrar, en las recámaras y áreas, en la cocina y el baño, y antes de salir, más un espacio para anotar reparaciones. Marca lo que aplique; omite lo que no.
+
+Quoteloom no está afiliado, respaldado ni patrocinado por Airbnb.
 
 [Descargar el PDF de una página](https://quoteloom.github.io/assets/rental-turnover-checklist-es.pdf)
 
@@ -1454,9 +1463,9 @@ Esta es una ayuda de planificación, no una norma de salud, seguridad o legal y 
 
 Quoteloom
 
-# Lista de verificación de limpieza de salida
+# Checklist de limpieza de salida para Airbnb y rentas vacacionales
 
-Una lista de partida para el trabajo entre estancias. Esto no es una norma de salud, seguridad ni legal.
+Una lista de partida para el trabajo entre estancias. Esto no es una norma de salud, seguridad ni legal. Quoteloom no está afiliado, respaldado ni patrocinado por Airbnb.
 
 Propiedad
 
@@ -1568,9 +1577,9 @@ Walk through after-repair value, a rehab budget, holding costs, profit, ROI and 
 
 [Read the guide](https://quoteloom.github.io/guides/how-to-analyze-a-house-flip-deal/)
 
-### [Free vacation rental turnover checklist (printable PDF)](https://quoteloom.github.io/rental-turnover-checklist/)
+### [Free Airbnb cleaning checklist for turnovers (printable PDF)](https://quoteloom.github.io/rental-turnover-checklist/)
 
-A one-page checklist you can print or download, with a space for repairs. Planning aid, not a cleaning standard.
+A free one-page Airbnb and vacation rental cleaning checklist you can print or download, with a space for repairs. Planning aid, not a cleaning standard.
 
 [Get the free checklist](https://quoteloom.github.io/rental-turnover-checklist/)
 
@@ -6598,19 +6607,21 @@ Questions: [31xzskvm+quoteloom@mail.grokbot.com](mailto:31xzskvm+quoteloom@mail.
 
 ---
 
-## Free Vacation Rental Turnover Checklist (Printable PDF)
+## Free Airbnb Cleaning Checklist for Turnovers (Printable PDF)
 
 HTML: https://quoteloom.github.io/rental-turnover-checklist/
 
 Source: https://quoteloom.github.io/rental-turnover-checklist/
 
-[Home](https://quoteloom.github.io/) · Vacation rental turnover checklist
+[Home](https://quoteloom.github.io/) · Airbnb cleaning checklist
 
 Free printable · one-page PDF · no signup
 
-# Vacation Rental Turnover Checklist
+# Airbnb and vacation rental turnover cleaning checklist
 
 A starting list for the work between stays: what to check before you enter, in the rooms, in the kitchen and bath, and before you leave, plus a space to write repairs. Tick what applies; skip what does not.
+
+Quoteloom is not affiliated with, endorsed by, or sponsored by Airbnb.
 
 [Download the one-page PDF](https://quoteloom.github.io/assets/rental-turnover-checklist.pdf)
 
@@ -6618,9 +6629,9 @@ This is a planning aid, not a health, safety or legal standard and not a staffin
 
 Quoteloom
 
-# Vacation Rental Turnover Checklist
+# Airbnb and vacation rental turnover cleaning checklist
 
-A starting list for the work between stays. This is not a health, safety, or legal standard.
+A starting list for the work between stays. This is not a health, safety, or legal standard. Quoteloom is not affiliated with, endorsed by, or sponsored by Airbnb.
 
 Property
 

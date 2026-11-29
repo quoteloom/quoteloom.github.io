@@ -44,9 +44,9 @@ Walk through after-repair value, a rehab budget, holding costs, profit, ROI and 
 
 [Read the guide](https://quoteloom.github.io/guides/how-to-analyze-a-house-flip-deal/)
 
-### [Free vacation rental turnover checklist (printable PDF)](https://quoteloom.github.io/rental-turnover-checklist/)
+### [Free Airbnb cleaning checklist for turnovers (printable PDF)](https://quoteloom.github.io/rental-turnover-checklist/)
 
-A one-page checklist you can print or download, with a space for repairs. Planning aid, not a cleaning standard.
+A free one-page Airbnb and vacation rental cleaning checklist you can print or download, with a space for repairs. Planning aid, not a cleaning standard.
 
 [Get the free checklist](https://quoteloom.github.io/rental-turnover-checklist/)
 
