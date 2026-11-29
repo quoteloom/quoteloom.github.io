@@ -5,7 +5,7 @@
     <link>https://quoteloom.github.io/</link>
     <description>Guides and free calculators from Quoteloom. Planning tools, not financial, legal, insurance or tax advice.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 16:37:35 -0700</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 16:43:57 -0700</lastBuildDate>
     <atom:link href="https://quoteloom.github.io/rss.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Free Airbnb Profit Calculator: Cash Flow and Occupancy</title>
@@ -17,77 +17,18 @@
       <media:content url="https://quoteloom.github.io/assets/pins/airbnb-calc-01.png" medium="image" type="image/png" />
     </item>
     <item>
-      <title>Calculadora Airbnb gratis: ingresos, ganancia y rentabilidad</title>
-      <link>https://quoteloom.github.io/es/airbnb-profit-calculator/</link>
-      <guid isPermaLink="true">https://quoteloom.github.io/es/airbnb-profit-calculator/</guid>
-      <description>Calculadora Airbnb gratis: ingresos, ganancia y rentabilidad de rentas de corta estancia. Ingresa tarifa por noche, ocupación, comisiones, tarifa de limpieza y pago de vivienda para ver flujo de efectivo, retorno sobre el efectivo y la ocupación de equilibrio. Sin registro.</description>
-      <pubDate>Fri, 27 Nov 2026 17:37:33 -0700</pubDate>
-    </item>
-    <item>
-      <title>Free Gutter Cleaning Quote &amp; Estimate Calculator</title>
-      <link>https://quoteloom.github.io/gutter-cleaning-price-calculator/</link>
-      <guid isPermaLink="true">https://quoteloom.github.io/gutter-cleaning-price-calculator/</guid>
-      <description>Free gutter cleaning quote and estimate calculator: enter linear feet by story, debris condition and downspouts to see a starting price, worker-hours, labor, supplies, travel, profit and the minimum for your target margin. Confirm on site. No signup.</description>
-      <pubDate>Fri, 27 Nov 2026 08:01:29 -0700</pubDate>
-      <enclosure url="https://quoteloom.github.io/assets/pins/gutter-cleaning-calc-01.png" length="71178" type="image/png" />
-      <media:content url="https://quoteloom.github.io/assets/pins/gutter-cleaning-calc-01.png" medium="image" type="image/png" />
-    </item>
-    <item>
-      <title>Free Pressure Washing Quote &amp; Estimate Calculator</title>
-      <link>https://quoteloom.github.io/pressure-washing-price-calculator/</link>
-      <guid isPermaLink="true">https://quoteloom.github.io/pressure-washing-price-calculator/</guid>
-      <description>Free pressure washing quote and estimate calculator: enter house, driveway, deck, roof and gutter sizes to see a starting price, labor, chemical and travel cost, profit and the minimum for your target margin. Confirm on site. No signup.</description>
-      <pubDate>Fri, 20 Nov 2026 20:14:14 -0700</pubDate>
-      <enclosure url="https://quoteloom.github.io/assets/pins/pressure-washing-calc-01.png" length="73496" type="image/png" />
-      <media:content url="https://quoteloom.github.io/assets/pins/pressure-washing-calc-01.png" medium="image" type="image/png" />
-    </item>
-    <item>
-      <title>Free Window Cleaning Quote &amp; Estimate Calculator</title>
-      <link>https://quoteloom.github.io/window-cleaning-price-calculator/</link>
-      <guid isPermaLink="true">https://quoteloom.github.io/window-cleaning-price-calculator/</guid>
-      <description>Free window cleaning quote and estimate calculator: enter windows by floor, inside or out, screens, tracks and hard water to see a starting price, worker-hours, labor, supplies, travel, profit and the minimum for your target margin. Confirm on site. No signup.</description>
-      <pubDate>Fri, 27 Nov 2026 08:01:29 -0700</pubDate>
-      <enclosure url="https://quoteloom.github.io/assets/pins/window-cleaning-calc-01.png" length="79291" type="image/png" />
-      <media:content url="https://quoteloom.github.io/assets/pins/window-cleaning-calc-01.png" medium="image" type="image/png" />
-    </item>
-    <item>
-      <title>How to Price Lawn Care and Seasonal Mowing Contracts</title>
-      <link>https://quoteloom.github.io/guides/how-to-price-lawn-care-jobs/</link>
-      <guid isPermaLink="true">https://quoteloom.github.io/guides/how-to-price-lawn-care-jobs/</guid>
-      <description>Price lawn care visits from lot size and a per-stop minimum, turn them into a seasonal or monthly contract, and check labor, equipment and travel against your target margin. Worked example and 2026 ranges from Angi and HomeAdvisor.</description>
-      <pubDate>Sun, 22 Nov 2026 08:26:52 -0700</pubDate>
-      <enclosure url="https://quoteloom.github.io/assets/pins/lawn-care-guide-01.png" length="81782" type="image/png" />
-      <media:content url="https://quoteloom.github.io/assets/pins/lawn-care-guide-01.png" medium="image" type="image/png" />
-    </item>
-    <item>
-      <title>How to Price Lawn Fertilization and Treatment Programs</title>
-      <link>https://quoteloom.github.io/guides/how-to-price-lawn-fertilization/</link>
-      <guid isPermaLink="true">https://quoteloom.github.io/guides/how-to-price-lawn-fertilization/</guid>
-      <description>Price a lawn fertilization or treatment program from your own product, labor and drive costs: cost and price per application, a minimum charge, and an annual or monthly program price. Worked example, not a rate card.</description>
-      <pubDate>Sat, 28 Nov 2026 23:30:06 -0700</pubDate>
-    </item>
-    <item>
-      <title>Free Lawn Care Pricing Calculator</title>
-      <link>https://quoteloom.github.io/lawn-care-price-calculator/</link>
-      <guid isPermaLink="true">https://quoteloom.github.io/lawn-care-price-calculator/</guid>
-      <description>Free lawn care pricing calculator: enter lot size and seasonal visit counts for mowing, edging, trimming, leaf cleanup, fertilizing and aeration to see the contract total, monthly payment, labor, fuel, profit and the minimum contract price for your target margin.</description>
-      <pubDate>Fri, 20 Nov 2026 20:14:14 -0700</pubDate>
-      <enclosure url="https://quoteloom.github.io/assets/pins/lawn-care-calc-01.png" length="66920" type="image/png" />
-      <media:content url="https://quoteloom.github.io/assets/pins/lawn-care-calc-01.png" medium="image" type="image/png" />
-    </item>
-    <item>
-      <title>Free Quote and Scope Gap Checker</title>
-      <link>https://quoteloom.github.io/quote-checker/</link>
-      <guid isPermaLink="true">https://quoteloom.github.io/quote-checker/</guid>
-      <description>Check a service quote for missing terms and compare the total to your own walk-away floor and hours. Runs in your browser. A checklist aid, not legal or tax advice.</description>
-      <pubDate>Sat, 28 Nov 2026 23:20:30 -0700</pubDate>
-    </item>
-    <item>
       <title>Free Commercial Cleaning Bid Calculator: Per Visit, Monthly, Annual</title>
       <link>https://quoteloom.github.io/commercial-cleaning-bid-calculator/</link>
       <guid isPermaLink="true">https://quoteloom.github.io/commercial-cleaning-bid-calculator/</guid>
       <description>Free commercial cleaning bid calculator: enter square feet, a production rate, visits per week, labor burden, supplies, overhead and a target margin to see a per-visit, monthly and annual bid. No signup.</description>
       <pubDate>Fri, 27 Nov 2026 20:01:30 -0700</pubDate>
+    </item>
+    <item>
+      <title>Calculadora Airbnb gratis: ingresos, ganancia y rentabilidad</title>
+      <link>https://quoteloom.github.io/es/airbnb-profit-calculator/</link>
+      <guid isPermaLink="true">https://quoteloom.github.io/es/airbnb-profit-calculator/</guid>
+      <description>Calculadora Airbnb gratis: ingresos, ganancia y rentabilidad de rentas de corta estancia. Ingresa tarifa por noche, ocupación, comisiones, tarifa de limpieza y pago de vivienda para ver flujo de efectivo, retorno sobre el efectivo y la ocupación de equilibrio. Sin registro.</description>
+      <pubDate>Fri, 27 Nov 2026 17:37:33 -0700</pubDate>
     </item>
     <item>
       <title>¿Cuánto cobrar por limpieza de casas? Cotizador gratis</title>
@@ -208,6 +149,22 @@
       <pubDate>Sat, 21 Nov 2026 08:36:40 -0700</pubDate>
       <enclosure url="https://quoteloom.github.io/assets/pins/house-cleaning-guide-01.png" length="77758" type="image/png" />
       <media:content url="https://quoteloom.github.io/assets/pins/house-cleaning-guide-01.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>How to Price Lawn Care and Seasonal Mowing Contracts</title>
+      <link>https://quoteloom.github.io/guides/how-to-price-lawn-care-jobs/</link>
+      <guid isPermaLink="true">https://quoteloom.github.io/guides/how-to-price-lawn-care-jobs/</guid>
+      <description>Price lawn care visits from lot size and a per-stop minimum, turn them into a seasonal or monthly contract, and check labor, equipment and travel against your target margin. Worked example and 2026 ranges from Angi and HomeAdvisor.</description>
+      <pubDate>Sun, 22 Nov 2026 08:26:52 -0700</pubDate>
+      <enclosure url="https://quoteloom.github.io/assets/pins/lawn-care-guide-01.png" length="81782" type="image/png" />
+      <media:content url="https://quoteloom.github.io/assets/pins/lawn-care-guide-01.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>How to Price Lawn Fertilization and Treatment Programs</title>
+      <link>https://quoteloom.github.io/guides/how-to-price-lawn-fertilization/</link>
+      <guid isPermaLink="true">https://quoteloom.github.io/guides/how-to-price-lawn-fertilization/</guid>
+      <description>Price a lawn fertilization or treatment program from your own product, labor and drive costs: cost and price per application, a minimum charge, and an annual or monthly program price. Worked example, not a rate card.</description>
+      <pubDate>Sat, 28 Nov 2026 23:30:06 -0700</pubDate>
     </item>
     <item>
       <title>How to price mobile car detailing: packages, add-ons, travel and memberships</title>
@@ -350,6 +307,15 @@
       <media:content url="https://quoteloom.github.io/assets/pins/notion-jobs-guide-01.png" medium="image" type="image/png" />
     </item>
     <item>
+      <title>Free Gutter Cleaning Quote &amp; Estimate Calculator</title>
+      <link>https://quoteloom.github.io/gutter-cleaning-price-calculator/</link>
+      <guid isPermaLink="true">https://quoteloom.github.io/gutter-cleaning-price-calculator/</guid>
+      <description>Free gutter cleaning quote and estimate calculator: enter linear feet by story, debris condition and downspouts to see a starting price, worker-hours, labor, supplies, travel, profit and the minimum for your target margin. Confirm on site. No signup.</description>
+      <pubDate>Fri, 27 Nov 2026 08:01:29 -0700</pubDate>
+      <enclosure url="https://quoteloom.github.io/assets/pins/gutter-cleaning-calc-01.png" length="71178" type="image/png" />
+      <media:content url="https://quoteloom.github.io/assets/pins/gutter-cleaning-calc-01.png" medium="image" type="image/png" />
+    </item>
+    <item>
       <title>Free House Cleaning Pricing Calculator</title>
       <link>https://quoteloom.github.io/house-cleaning-price-calculator/</link>
       <guid isPermaLink="true">https://quoteloom.github.io/house-cleaning-price-calculator/</guid>
@@ -368,6 +334,15 @@
       <media:content url="https://quoteloom.github.io/assets/pins/house-flip-calc-01.png" medium="image" type="image/png" />
     </item>
     <item>
+      <title>Free Lawn Care Pricing Calculator</title>
+      <link>https://quoteloom.github.io/lawn-care-price-calculator/</link>
+      <guid isPermaLink="true">https://quoteloom.github.io/lawn-care-price-calculator/</guid>
+      <description>Free lawn care pricing calculator: enter lot size and seasonal visit counts for mowing, edging, trimming, leaf cleanup, fertilizing and aeration to see the contract total, monthly payment, labor, fuel, profit and the minimum contract price for your target margin.</description>
+      <pubDate>Fri, 20 Nov 2026 20:14:14 -0700</pubDate>
+      <enclosure url="https://quoteloom.github.io/assets/pins/lawn-care-calc-01.png" length="66920" type="image/png" />
+      <media:content url="https://quoteloom.github.io/assets/pins/lawn-care-calc-01.png" medium="image" type="image/png" />
+    </item>
+    <item>
       <title>Free Mobile Car Detailing Price Calculator</title>
       <link>https://quoteloom.github.io/mobile-detailing-price-calculator/</link>
       <guid isPermaLink="true">https://quoteloom.github.io/mobile-detailing-price-calculator/</guid>
@@ -375,6 +350,22 @@
       <pubDate>Fri, 27 Nov 2026 08:21:39 -0700</pubDate>
       <enclosure url="https://quoteloom.github.io/assets/pins/mobile-detailing-calc-01.png" length="73621" type="image/png" />
       <media:content url="https://quoteloom.github.io/assets/pins/mobile-detailing-calc-01.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>Free Pressure Washing Quote &amp; Estimate Calculator</title>
+      <link>https://quoteloom.github.io/pressure-washing-price-calculator/</link>
+      <guid isPermaLink="true">https://quoteloom.github.io/pressure-washing-price-calculator/</guid>
+      <description>Free pressure washing quote and estimate calculator: enter house, driveway, deck, roof and gutter sizes to see a starting price, labor, chemical and travel cost, profit and the minimum for your target margin. Confirm on site. No signup.</description>
+      <pubDate>Fri, 20 Nov 2026 20:14:14 -0700</pubDate>
+      <enclosure url="https://quoteloom.github.io/assets/pins/pressure-washing-calc-01.png" length="73496" type="image/png" />
+      <media:content url="https://quoteloom.github.io/assets/pins/pressure-washing-calc-01.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>Free Quote and Scope Gap Checker</title>
+      <link>https://quoteloom.github.io/quote-checker/</link>
+      <guid isPermaLink="true">https://quoteloom.github.io/quote-checker/</guid>
+      <description>Check a service quote for missing terms and compare the total to your own walk-away floor and hours. Runs in your browser. A checklist aid, not legal or tax advice.</description>
+      <pubDate>Sat, 28 Nov 2026 23:20:30 -0700</pubDate>
     </item>
     <item>
       <title>Free Rental Property Cash Flow &amp; Cap Rate Calculator</title>
@@ -393,6 +384,15 @@
       <pubDate>Sun, 22 Nov 2026 08:12:19 -0700</pubDate>
       <enclosure url="https://quoteloom.github.io/assets/pins/trucking-calc-01.png" length="85271" type="image/png" />
       <media:content url="https://quoteloom.github.io/assets/pins/trucking-calc-01.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>Free Window Cleaning Quote &amp; Estimate Calculator</title>
+      <link>https://quoteloom.github.io/window-cleaning-price-calculator/</link>
+      <guid isPermaLink="true">https://quoteloom.github.io/window-cleaning-price-calculator/</guid>
+      <description>Free window cleaning quote and estimate calculator: enter windows by floor, inside or out, screens, tracks and hard water to see a starting price, worker-hours, labor, supplies, travel, profit and the minimum for your target margin. Confirm on site. No signup.</description>
+      <pubDate>Fri, 27 Nov 2026 08:01:29 -0700</pubDate>
+      <enclosure url="https://quoteloom.github.io/assets/pins/window-cleaning-calc-01.png" length="79291" type="image/png" />
+      <media:content url="https://quoteloom.github.io/assets/pins/window-cleaning-calc-01.png" medium="image" type="image/png" />
     </item>
   </channel>
 </rss>
