@@ -4,4 +4,5 @@ Allow: /
 Sitemap: https://quoteloom.github.io/sitemap.xml
 
 # Atom feed of guides and calculators: https://quoteloom.github.io/feed.xml
+# RSS 2.0 feed: https://quoteloom.github.io/rss.xml
 # LLM context file: https://quoteloom.github.io/llms.txt

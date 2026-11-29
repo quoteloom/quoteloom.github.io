@@ -90,6 +90,11 @@ Spanish-language pages (español de México). Paid checkout and most workbooks s
 - [Calculadora Airbnb gratis: ingresos, ganancia y rentabilidad](https://quoteloom.github.io/es/airbnb-profit-calculator/index.html.md): Calculadora Airbnb gratis: ingresos, ganancia y rentabilidad de rentas de corta estancia.
 - [Checklist de limpieza para Airbnb en español (PDF imprimible gratis)](https://quoteloom.github.io/es/rental-turnover-checklist/index.html.md): Checklist de limpieza para Airbnb en español, imprimible y gratis, con un PDF de una página para descargar.
 
+## Feeds
+
+- [Atom feed](https://quoteloom.github.io/feed.xml): Guides and free calculators, with published and updated dates from git.
+- [RSS 2.0 feed](https://quoteloom.github.io/rss.xml): The same items in RSS 2.0, for readers and services that do not accept Atom.
+
 ## Full text
 
 - [All pages in one markdown file](https://quoteloom.github.io/llms-full.txt): Concatenated markdown versions of the pages above, for agents that want a single file.

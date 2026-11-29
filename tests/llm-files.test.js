@@ -144,13 +144,14 @@ for (const abs of htmlFiles) {
   const rel = path.relative(root, abs).replace(/\\/g, "/");
   const html = fs.readFileSync(abs, "utf8");
   if (rel === "google8ec85f707f9dffab.html") {
-    check("verification file has no feed link", !html.includes(atomNeedle) && !html.includes("/feed.xml"));
+    check("verification file has no feed link", !html.includes(atomNeedle) && !html.includes("/feed.xml") && !html.includes("/rss.xml") && !html.includes("application/rss+xml"));
     continue;
   }
   if (!html.includes('href="/assets/style.css"')) continue;
   sharedHead++;
   check(`${rel} head has atom alternate`, html.includes(atomNeedle) && html.includes(atomHref));
-  check(`${rel} footer links feed and llms.txt`, /<footer>[\s\S]*href="\/feed.xml"[\s\S]*href="\/llms.txt"[\s\S]*<\/footer>/.test(html));
+  check(`${rel} head has rss alternate`, html.includes('rel="alternate" type="application/rss+xml"') && html.includes('title="Quoteloom RSS"') && html.includes('href="/rss.xml"'));
+  check(`${rel} footer links feed, rss and llms.txt`, /<footer>[\s\S]*href="\/feed.xml"[\s\S]*href="\/rss.xml"[\s\S]*href="\/llms.txt"[\s\S]*<\/footer>/.test(html));
 }
 check("shared-head pages found", sharedHead === 61, sharedHead);
 
@@ -159,6 +160,7 @@ const robots = read("robots.txt");
 check("robots keeps Allow /", /User-agent:\s*\*\s*\nAllow:\s*\/\s*$/m.test(robots) || /User-agent: \*\nAllow: \//.test(robots));
 check("robots keeps Sitemap", robots.includes("Sitemap: https://quoteloom.github.io/sitemap.xml"));
 check("robots references feed", /feed\.xml/.test(robots));
+check("robots references rss.xml", /rss\.xml/.test(robots));
 check("robots references llms.txt", /llms\.txt/.test(robots));
 
 // protected files still present
