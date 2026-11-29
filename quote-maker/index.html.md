@@ -2,7 +2,7 @@ Source: https://quoteloom.github.io/quote-maker/
 
 Free · works in your browser · no signup
 
-# Quote Maker: branded PDF quotes for home service jobs
+# Quote Maker: branded PDF quotes from your job estimate
 
 Add your logo and contact details once, build the line items from our pressure washing, house cleaning or lawn care calculators (or type your own rates), and download a clean PDF quote to send your customer.
 
@@ -157,3 +157,11 @@ The "start from a calculator" lines use the example rates from our free [pressur
 ### Is the quote a contract?
 
 The tool only formats the prices and terms you enter. It is not legal, tax or accounting advice; check what your quotes need to include where you work.
+
+### What's the difference between a quote and an estimate?
+
+An estimate is an approximate price that can change if the job is different on site. A quote is a firm price for the agreed scope. Use this page when you are ready to put your numbers on a branded PDF quote.
+
+### Does the PDF say estimate or quote?
+
+The PDF prints as a QUOTE. This tool does not produce an estimate document. If the price is still approximate and may change on site, say that in your terms; when you send the PDF, you are sending a quote for the agreed scope.

@@ -1,6 +1,6 @@
 Source: https://quoteloom.github.io/pressure-washing-price-calculator/
 
-# Free pressure washing pricing calculator
+# Free pressure washing quote and estimate calculator
 
 Enter the job sizes, a discount if you offer one, and your labor and travel costs. You get a quote, hours, labor, chemicals, mileage, profit and the minimum price that hits your target margin. No signup; it runs in your browser and nothing is stored.
 
@@ -92,5 +92,13 @@ No. The free calculator includes labor, chemicals and travel only, so you can se
 ### Is this pricing advice?
 
 No. It is a planning aid that uses only the numbers you enter, plus the example rates shown on the page. It is not a market survey, insurance quote or tax, legal or accounting advice.
+
+### What's the difference between a quote and an estimate?
+
+An estimate is an approximate price that can change if the job is different on site. A quote is a firm price for the agreed scope. This calculator gives you a starting price from the sizes and rates you enter; confirm it on site before you treat it as a quote. If you download a PDF with the Quoteloom Quote Maker, that document prints as a QUOTE, not an estimate.
+
+### Is the price this calculator shows a firm quote?
+
+No. Treat it as a starting estimate until you have seen the job and agreed the scope. Once you are ready to offer a firm price, you can put those numbers on a quote. The Quote Maker's PDF prints as a QUOTE; it does not produce an estimate document.
 
 Other free calculators: [window cleaning](https://quoteloom.github.io/window-cleaning-price-calculator/), [gutter cleaning](https://quoteloom.github.io/gutter-cleaning-price-calculator/), [house cleaning](https://quoteloom.github.io/house-cleaning-price-calculator/), [lawn care](https://quoteloom.github.io/lawn-care-price-calculator/), [rental cash flow](https://quoteloom.github.io/rental-calculator/), [Airbnb profit](https://quoteloom.github.io/airbnb-profit-calculator/), [trucking cost per mile](https://quoteloom.github.io/trucking-cost-per-mile-calculator/).

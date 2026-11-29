@@ -5194,13 +5194,13 @@ This is a planning aid, not legal, tax, accounting or bookkeeping advice, and no
 
 ---
 
-## Free Gutter Cleaning Price Calculator
+## Free Gutter Cleaning Quote & Estimate Calculator
 
 HTML: https://quoteloom.github.io/gutter-cleaning-price-calculator/
 
 Source: https://quoteloom.github.io/gutter-cleaning-price-calculator/
 
-# Free gutter cleaning price calculator
+# Free gutter cleaning quote and estimate calculator
 
 Enter the gutter feet on each story, the debris condition, downspouts and your own prices, labor and travel costs. You get a quote, worker-hours, labor, supplies, mileage, profit and the minimum price that hits your target margin. No signup; it runs in your browser and nothing is stored.
 
@@ -5300,6 +5300,14 @@ No. The free calculator includes labor, supplies and travel only. The Quoteloom 
 ### Is this pricing or safety advice?
 
 No. It is a planning aid that uses only the numbers you enter, plus the example rates shown on the page. It is not a market survey, safety guidance, insurance quote or tax, legal or accounting advice.
+
+### What's the difference between a quote and an estimate?
+
+An estimate is an approximate price that can change if the job is different on site. A quote is a firm price for the agreed scope. This calculator gives you a starting price from the sizes and rates you enter; confirm it on site before you treat it as a quote. If you download a PDF with the Quoteloom Quote Maker, that document prints as a QUOTE, not an estimate.
+
+### Is the price this calculator shows a firm quote?
+
+No. Treat it as a starting estimate until you have seen the job and agreed the scope. Once you are ready to offer a firm price, you can put those numbers on a quote. The Quote Maker's PDF prints as a QUOTE; it does not produce an estimate document.
 
 Other free calculators: [window cleaning](https://quoteloom.github.io/window-cleaning-price-calculator/), [pressure washing](https://quoteloom.github.io/pressure-washing-price-calculator/), [house cleaning](https://quoteloom.github.io/house-cleaning-price-calculator/), [lawn care](https://quoteloom.github.io/lawn-care-price-calculator/), [rental cash flow](https://quoteloom.github.io/rental-calculator/), [Airbnb profit](https://quoteloom.github.io/airbnb-profit-calculator/), [trucking cost per mile](https://quoteloom.github.io/trucking-cost-per-mile-calculator/).
 
@@ -6016,13 +6024,13 @@ Planning templates only; not tax, legal, insurance, accounting or pricing advice
 
 ---
 
-## Free Pressure Washing Pricing Calculator
+## Free Pressure Washing Quote & Estimate Calculator
 
 HTML: https://quoteloom.github.io/pressure-washing-price-calculator/
 
 Source: https://quoteloom.github.io/pressure-washing-price-calculator/
 
-# Free pressure washing pricing calculator
+# Free pressure washing quote and estimate calculator
 
 Enter the job sizes, a discount if you offer one, and your labor and travel costs. You get a quote, hours, labor, chemicals, mileage, profit and the minimum price that hits your target margin. No signup; it runs in your browser and nothing is stored.
 
@@ -6114,6 +6122,14 @@ No. The free calculator includes labor, chemicals and travel only, so you can se
 ### Is this pricing advice?
 
 No. It is a planning aid that uses only the numbers you enter, plus the example rates shown on the page. It is not a market survey, insurance quote or tax, legal or accounting advice.
+
+### What's the difference between a quote and an estimate?
+
+An estimate is an approximate price that can change if the job is different on site. A quote is a firm price for the agreed scope. This calculator gives you a starting price from the sizes and rates you enter; confirm it on site before you treat it as a quote. If you download a PDF with the Quoteloom Quote Maker, that document prints as a QUOTE, not an estimate.
+
+### Is the price this calculator shows a firm quote?
+
+No. Treat it as a starting estimate until you have seen the job and agreed the scope. Once you are ready to offer a firm price, you can put those numbers on a quote. The Quote Maker's PDF prints as a QUOTE; it does not produce an estimate document.
 
 Other free calculators: [window cleaning](https://quoteloom.github.io/window-cleaning-price-calculator/), [gutter cleaning](https://quoteloom.github.io/gutter-cleaning-price-calculator/), [house cleaning](https://quoteloom.github.io/house-cleaning-price-calculator/), [lawn care](https://quoteloom.github.io/lawn-care-price-calculator/), [rental cash flow](https://quoteloom.github.io/rental-calculator/), [Airbnb profit](https://quoteloom.github.io/airbnb-profit-calculator/), [trucking cost per mile](https://quoteloom.github.io/trucking-cost-per-mile-calculator/).
 
@@ -6267,7 +6283,7 @@ This site does not invent typical prices. The only thresholds used here are numb
 
 ---
 
-## Free Quote Maker for Pressure Washing, Cleaning & Lawn Care (PDF)
+## Free Quote Maker: PDF Quotes from Your Job Estimate
 
 HTML: https://quoteloom.github.io/quote-maker/
 
@@ -6275,7 +6291,7 @@ Source: https://quoteloom.github.io/quote-maker/
 
 Free · works in your browser · no signup
 
-# Quote Maker: branded PDF quotes for home service jobs
+# Quote Maker: branded PDF quotes from your job estimate
 
 Add your logo and contact details once, build the line items from our pressure washing, house cleaning or lawn care calculators (or type your own rates), and download a clean PDF quote to send your customer.
 
@@ -6430,6 +6446,14 @@ The "start from a calculator" lines use the example rates from our free [pressur
 ### Is the quote a contract?
 
 The tool only formats the prices and terms you enter. It is not legal, tax or accounting advice; check what your quotes need to include where you work.
+
+### What's the difference between a quote and an estimate?
+
+An estimate is an approximate price that can change if the job is different on site. A quote is a firm price for the agreed scope. Use this page when you are ready to put your numbers on a branded PDF quote.
+
+### Does the PDF say estimate or quote?
+
+The PDF prints as a QUOTE. This tool does not produce an estimate document. If the price is still approximate and may change on site, say that in your terms; when you send the PDF, you are sending a quote for the agreed scope.
 
 
 
@@ -6766,13 +6790,13 @@ Other free calculators: [pressure washing](https://quoteloom.github.io/pressure-
 
 ---
 
-## Free Window Cleaning Price Calculator
+## Free Window Cleaning Quote & Estimate Calculator
 
 HTML: https://quoteloom.github.io/window-cleaning-price-calculator/
 
 Source: https://quoteloom.github.io/window-cleaning-price-calculator/
 
-# Free window cleaning price calculator
+# Free window cleaning quote and estimate calculator
 
 Enter the windows on each floor, the extras and your own prices, labor and travel costs. You get a quote, worker-hours, labor, supplies, mileage, profit and the minimum price that hits your target margin. No signup; it runs in your browser and nothing is stored.
 
@@ -6875,6 +6899,14 @@ No. The free calculator includes labor, supplies and travel only. The spreadshee
 ### Is this pricing or safety advice?
 
 No. It is a planning aid that uses only the numbers you enter, plus the example rates shown on the page. It is not a market survey, safety guidance, insurance quote or tax, legal or accounting advice.
+
+### What's the difference between a quote and an estimate?
+
+An estimate is an approximate price that can change if the job is different on site. A quote is a firm price for the agreed scope. This calculator gives you a starting price from the sizes and rates you enter; confirm it on site before you treat it as a quote. If you download a PDF with the Quoteloom Quote Maker, that document prints as a QUOTE, not an estimate.
+
+### Is the price this calculator shows a firm quote?
+
+No. Treat it as a starting estimate until you have seen the job and agreed the scope. Once you are ready to offer a firm price, you can put those numbers on a quote. The Quote Maker's PDF prints as a QUOTE; it does not produce an estimate document.
 
 Other free calculators: [gutter cleaning](https://quoteloom.github.io/gutter-cleaning-price-calculator/), [pressure washing](https://quoteloom.github.io/pressure-washing-price-calculator/), [house cleaning](https://quoteloom.github.io/house-cleaning-price-calculator/), [lawn care](https://quoteloom.github.io/lawn-care-price-calculator/), [rental cash flow](https://quoteloom.github.io/rental-calculator/), [Airbnb profit](https://quoteloom.github.io/airbnb-profit-calculator/), [trucking cost per mile](https://quoteloom.github.io/trucking-cost-per-mile-calculator/).
 
