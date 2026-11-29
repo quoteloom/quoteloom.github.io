@@ -1,4 +1,8 @@
-# Quoteloom (full markdown)Concatenated markdown versions of the site pages. Each section starts with its HTML URL.
+# Quoteloom (full markdown)
+
+Concatenated markdown versions of the site pages. Each section starts with its HTML URL.
+
+
 
 ---
 
@@ -489,6 +493,7 @@ Build cost per mile from fixed and variable costs, account for deadhead, and che
 [All guides](https://quoteloom.github.io/guides/)
 
 
+
 ---
 
 ## Home Services Calculators, Guides and Workbooks
@@ -668,6 +673,7 @@ Spanish-language version of the free pressure washing calculator. The starter ki
 Index of Quoteloom tools that have a Spanish-language page.
 
 
+
 ---
 
 ## Rental, Airbnb and House Flip Calculators and Guides
@@ -775,6 +781,7 @@ Spanish-language version of the printable turnover checklist.
 Index of Quoteloom tools that have a Spanish-language page.
 
 
+
 ---
 
 ## Trucking Cost-Per-Mile Calculator and Guides
@@ -814,6 +821,7 @@ Take a cost per mile you already have and check a per-mile or flat-rate load aft
 These trucking tools are in English only. Other Quoteloom tools with a Spanish-language page are listed on the [Herramientas en español](https://quoteloom.github.io/es/) index.
 
 
+
 ---
 
 ## Affiliate disclosure
@@ -837,6 +845,7 @@ As of November 27, 2026, this site has an affiliate partnership with Hospitable.
 Affiliate links, when present, go to third-party websites with their own terms and privacy practices. Clicking one of those links may set a cookie or similar tracker on the destination site so the company can credit a referral. Quoteloom does not add analytics or advertising trackers to this website itself. See our [privacy page](https://quoteloom.github.io/privacy.html).
 
 Questions: [31xzskvm+quoteloom@mail.grokbot.com](mailto:31xzskvm+quoteloom@mail.grokbot.com).
+
 
 
 ---
@@ -947,6 +956,7 @@ No. It is an educational estimate that uses only the numbers you enter, plus the
 Other free calculators: [house flip](https://quoteloom.github.io/house-flip-calculator/), [pressure washing](https://quoteloom.github.io/pressure-washing-price-calculator/), [house cleaning](https://quoteloom.github.io/house-cleaning-price-calculator/), [lawn care](https://quoteloom.github.io/lawn-care-price-calculator/), [rental cash flow](https://quoteloom.github.io/rental-calculator/), [trucking cost per mile](https://quoteloom.github.io/trucking-cost-per-mile-calculator/).
 
 
+
 ---
 
 ## Free Commercial Cleaning Bid Calculator: Per Visit, Monthly, Annual
@@ -1054,6 +1064,7 @@ No. It is a planning aid that uses only the numbers you enter, plus clearly labe
 Other free calculators: [house cleaning](https://quoteloom.github.io/house-cleaning-price-calculator/), [window cleaning](https://quoteloom.github.io/window-cleaning-price-calculator/), [pressure washing](https://quoteloom.github.io/pressure-washing-price-calculator/), [gutter cleaning](https://quoteloom.github.io/gutter-cleaning-price-calculator/), [lawn care](https://quoteloom.github.io/lawn-care-price-calculator/), [PDF quote maker](https://quoteloom.github.io/quote-maker/).
 
 
+
 ---
 
 ## Herramientas en español
@@ -1070,6 +1081,7 @@ Cuatro herramientas gratuitas en español de México. Las cifras de ejemplo est�
 - [Calculadora de ganancias de Airbnb](https://quoteloom.github.io/es/airbnb-profit-calculator/) — tarifa por noche, ocupación, comisiones y costos para ver flujo de efectivo y ocupación de equilibrio.
 - [Lista de verificación de limpieza de salida](https://quoteloom.github.io/es/rental-turnover-checklist/) — lista imprimible, con PDF, para el trabajo entre estancias en una renta vacacional.
 - [Calculadora de precios de lavado a presión e hidrolavado](https://quoteloom.github.io/es/pressure-washing-price-calculator/) — cotiza casa, entrada, deck, techo y canaletas, con la equivalencia del ejemplo de hidrolavado por m².
+
 
 
 ---
@@ -1178,6 +1190,7 @@ Esta calculadora gratuita usa una tarifa promedio por noche y una ocupación par
 No. Es una estimación educativa que usa solo las cifras que capturas, más los ejemplos que se muestran en la página. No es asesoría financiera, de inversión, fiscal ni legal, y no es un estudio de mercado. Las comisiones, los impuestos de hospedaje y las reglas locales de renta de corta estancia cambian. Verifica cada cifra y consulta a profesionales calificados antes de comprar, arrendar o publicar una propiedad.
 
 Otras calculadoras gratuitas: [remodelación para reventa (EN)](https://quoteloom.github.io/house-flip-calculator/), [lavado a presión](https://quoteloom.github.io/es/pressure-washing-price-calculator/), [limpieza de casas](https://quoteloom.github.io/es/house-cleaning-price-calculator/), [cuidado de jardines (EN)](https://quoteloom.github.io/lawn-care-price-calculator/), [flujo de efectivo de rentas (EN)](https://quoteloom.github.io/rental-calculator/), [costo por milla de transporte (EN)](https://quoteloom.github.io/trucking-cost-per-mile-calculator/).
+
 
 
 ---
@@ -1299,6 +1312,7 @@ No. Los precios de ejemplo (por ejemplo, un base de US$60 más US$20 por recáma
 Otras calculadoras gratuitas: [lavado a presión](https://quoteloom.github.io/es/pressure-washing-price-calculator/), [cuidado de jardines (EN)](https://quoteloom.github.io/lawn-care-price-calculator/), [flujo de efectivo de rentas (EN)](https://quoteloom.github.io/rental-calculator/), [ganancias de Airbnb](https://quoteloom.github.io/es/airbnb-profit-calculator/), [costo por milla de transporte (EN)](https://quoteloom.github.io/trucking-cost-per-mile-calculator/).
 
 
+
 ---
 
 ## ¿Cuánto cobrar por lavado a presión? Cotizador gratis
@@ -1403,6 +1417,7 @@ No. Es una ayuda de planificación que usa solo las cifras que capturas, más la
 Otras calculadoras gratuitas: [limpieza de ventanas (EN)](https://quoteloom.github.io/window-cleaning-price-calculator/), [limpieza de canaletas (EN)](https://quoteloom.github.io/gutter-cleaning-price-calculator/), [limpieza de casas](https://quoteloom.github.io/es/house-cleaning-price-calculator/), [cuidado de jardines (EN)](https://quoteloom.github.io/lawn-care-price-calculator/), [flujo de efectivo de rentas (EN)](https://quoteloom.github.io/rental-calculator/), [ganancias de Airbnb](https://quoteloom.github.io/es/airbnb-profit-calculator/), [costo por milla de transporte (EN)](https://quoteloom.github.io/trucking-cost-per-mile-calculator/).
 
 
+
 ---
 
 ## Lista de verificación de limpieza de salida para rentas vacacionales (PDF imprimible)
@@ -1484,6 +1499,7 @@ Si quieres la matemática del costo detrás de una tarifa de limpieza al huéspe
 [Obtener Rental Host OS: US$29](https://quoteloom.gumroad.com/l/rental-host-os)
 
 Esta es una ayuda de planificación, no una norma de limpieza y no es asesoría legal, fiscal, de seguros, contable ni de inversión. No inventes ocupación ni reseñas, y no ofrezcas un descuento a cambio de una reseña.
+
 
 
 ---
@@ -1685,6 +1701,7 @@ Packages by vehicle size, a condition surcharge, add-ons, travel fees, minimums 
 More free calculators, the Quote Maker and the Invoice Maker are on the [homepage](https://quoteloom.github.io/#free-calculators).
 
 
+
 ---
 
 ## Airbnb Profit: How to Calculate If a Short-Term Rental Will Make Money
@@ -1825,6 +1842,7 @@ The annual model tells you whether the story is even close. It will not sync cal
 Example calculator inputs are not market data. This page is not financial, investment, tax or legal advice and not a prediction of occupancy or return.
 
 
+
 ---
 
 ## How Much to Charge for Pressure Washing (2026 Pricing Guide)
@@ -1963,6 +1981,7 @@ You can run this exact example — or substitute your own sizes and rates — in
 This is a planning aid, not pricing, tax, legal or accounting advice. Published averages are not a market survey of your street. Use your own measurements and costs.
 
 
+
 ---
 
 ## How to analyze a house flip deal (70% rule, ARV and a worked example)
@@ -2048,6 +2067,7 @@ No. It is a planning layout with a worked example. It is not a market rate, not 
 - [Free rental property cash flow calculator](https://quoteloom.github.io/rental-calculator/)
 
 This is a planning aid, not a market survey and not tax, legal, insurance, accounting or investment advice. Example prices, rehab figures and returns are not typical results. The 70% rule is a rule of thumb only, not a recommendation.
+
 
 
 ---
@@ -2195,6 +2215,7 @@ The Home Services Business Kit includes the pressure washing, house cleaning and
 This is a planning aid, not pricing, safety, tax, legal or accounting advice. Published averages are not a rate card for your city. Use your own measurements, production times and costs.
 
 
+
 ---
 
 ## Owner-Operator Trucking: How to Calculate Cost Per Mile
@@ -2305,6 +2326,7 @@ Open the [free calculator](https://quoteloom.github.io/trucking-cost-per-mile-ca
 **Not financial, tax, legal or business advice.** This guide is an educational walkthrough of a cost model. It does not tell you what to bid, what to pay a driver, or whether to lease or buy a truck. Official averages describe a sample of fleets in a past year. Verify every number and consult qualified professionals before you bid a load, lease a truck or change how you operate.
 
 
+
 ---
 
 ## How to check if a trucking load covers your cost after deadhead
@@ -2413,6 +2435,7 @@ No. It is a planning layout with worked examples. It is not a market rate, not a
 This is a planning aid, not a freight-rate quote and not tax, legal, insurance, accounting or business advice. Example rates, miles, tolls and fees are not typical results and not recommended bids.
 
 
+
 ---
 
 ## How to compare a finished service job with the quote you sent
@@ -2506,6 +2529,7 @@ No. It is a planning layout with a worked example that reuses numbers already sh
 - [How to set minimum charges and a walk-away price](https://quoteloom.github.io/guides/minimum-charge-walk-away-price/)
 
 This is a planning aid, not pricing, tax, legal, insurance or accounting advice, and not a guarantee of sales or profit. Example rates and actuals are not market rates. Do not invent deadlines, scarcity or reviews, and do not offer a discount in exchange for a review.
+
 
 
 ---
@@ -2626,6 +2650,7 @@ No. It is a planning layout with a worked example. How you report income and exp
 This is a planning aid, not tax, legal, insurance, accounting or investment advice, and not a forecast of bookings, occupancy or profit. Example people, rates and fees are not market rates. Do not invent occupancy or reviews, and do not offer a discount in exchange for a review.
 
 
+
 ---
 
 ## How to price ceramic coating (prep, correction and the coating)
@@ -2721,6 +2746,7 @@ No. It is a planning layout with a worked example. It is not a market rate, not 
 - DetailRoam, “How Much to Charge for Ceramic Coating: 2026 Guide,” dated October 26, 2026, accessed November 27, 2026. <https://www.detailroam.com/blog/how-much-to-charge-for-ceramic-coating>. Figures cited: entry $500–$900, mid $900–$1,800, premium $1,800 and up, for a midsize car, described as a sanity check; worked illustration of 10 hours, $85 an hour, about $120 in product, about $1,115 before rounding to $1,099 or $1,149. Those are the publisher’s figures, not a Quoteloom survey.
 
 This is a planning aid, not a market survey and not tax, legal, insurance, accounting or pricing advice. Example rates, times and margins are not typical results and not recommended bids. Coating work has product, warranty and insurance requirements this page does not cover.
+
 
 
 ---
@@ -2880,6 +2906,7 @@ The Home Services Business Kit includes the pressure washing, house cleaning and
 This is a planning aid, not pricing, safety, environmental, tax, legal or accounting advice. Published averages are not a rate card for your city. Follow chemical and sealer manufacturers’ instructions and your local stormwater rules, and use your own measurements, production times and costs.
 
 
+
 ---
 
 ## How to Price Gutter Cleaning per Linear Foot (2026 Guide)
@@ -3026,6 +3053,7 @@ The Home Services Business Kit includes the pressure washing, house cleaning and
 This is a planning aid, not pricing, safety, tax, legal or accounting advice. Published averages are not a rate card for your city. Follow ladder and fall-protection rules that apply to you, and use your own measurements, production times and costs.
 
 
+
 ---
 
 ## How to Price House Cleaning Jobs
@@ -3146,6 +3174,7 @@ As with the pressure washing guide, this simplified model does not allocate equi
 This is a planning aid, not pricing, tax, legal or accounting advice. Published averages are not a rate card for your city. Use your own times and costs.
 
 
+
 ---
 
 ## How to Price Lawn Care and Seasonal Mowing Contracts
@@ -3248,6 +3277,7 @@ A cheaper weekly mow that omits edging, trimming, fertilizer and cleanup is a di
 - HomeAdvisor, “How Much Does Lawn Care and Mowing Cost in 2026?,” updated June 17, 2026. <https://www.homeadvisor.com/cost/lawn-and-garden/maintain-a-lawn/>. Figures cited: average about $123, typically $49–$203; mowing $50–$205; $0.01–$0.06 per sq ft and $50–$200 per acre; routine labor $35–$70 per hour, complex work up to $190; weekly visits $50–$200 and monthly $100–$300; aeration $75–$200, fertilization $71–$380, leaf removal $300–$600.
 
 This is a planning aid, not pricing, tax, legal or accounting advice. Published averages are not a rate card for your city. Use your own lot sizes, visit counts and costs.
+
 
 
 ---
@@ -3361,6 +3391,7 @@ The **Mobile Car Detailing Pricing & Profit Calculator** spreadsheet holds your 
 - Internal Revenue Service, “Standard mileage rates,” accessed November 27, 2026. <https://www.irs.gov/tax-professionals/standard-mileage-rates>. Figures cited: 2026 business rate 72.5 cents per mile (January 1 – June 30) and 76 cents per mile (July 1 – December 31).
 
 This is a planning aid, not pricing, tax, legal, environmental or accounting advice. Published averages are not a rate card for your city. Check local rules on water runoff and chemicals, and use your own times and costs.
+
 
 
 ---
@@ -3503,6 +3534,7 @@ The Home Services Business Kit includes the house cleaning, pressure washing and
 - U.S. Bureau of Labor Statistics, “Employer Costs for Employee Compensation – June 2026,” released September 9, 2026, accessed November 27, 2026. <https://www.bls.gov/news.release/ecec.nr0.htm>. Figure cited: wages and salaries were 70.0% of private-industry employer compensation costs.
 
 This is a planning aid, not pricing, tax, legal or accounting advice. Published averages are not a rate card for your city. Use your own walk-throughs, production times and costs.
+
 
 
 ---
@@ -3663,6 +3695,7 @@ The Home Services Business Kit includes the pressure washing, house cleaning and
 This is a planning aid, not pricing, safety, tax, legal or accounting advice. Published averages are not a rate card for your city. Follow the roofing manufacturer’s instructions and the safety rules that apply to you, and use your own measurements, production times and costs.
 
 
+
 ---
 
 ## How to price snow removal per push vs a seasonal contract
@@ -3766,6 +3799,7 @@ No. It is a planning layout with a worked example. It is not a market rate, not 
 This is a planning aid, not a market survey and not tax, legal, insurance, safety, accounting or pricing advice. Example rates, times and margins are not typical results and not recommended bids. Snow and ice work can damage property and is dangerous; this is not safety or contract advice.
 
 
+
 ---
 
 ## How to price window cleaning per pane vs per window (same house, both ways)
@@ -3867,6 +3901,7 @@ No. It is a planning layout with a worked example. It is not a market rate, not 
 This is a planning aid, not a market survey and not tax, legal, insurance, accounting or pricing advice. Example rates, times and margins are not typical results and not recommended bids. Ladder and roof work is dangerous; this is not safety advice.
 
 
+
 ---
 
 ## How to set a handyman hourly rate vs a flat fee
@@ -3963,6 +3998,7 @@ No. The $60.00 rate, $35.00 labor cost and $310.20 total are illustrations. They
 This is a planning aid, not pricing, tax, legal, insurance or accounting advice, not a contract, and not a guarantee of sales or profit. Example rates are not market rates. Do not invent deadlines, scarcity or reviews, and do not offer a discount in exchange for a review.
 
 
+
 ---
 
 ## How to set cleaning fees for a vacation rental (with a worked example)
@@ -4055,6 +4091,7 @@ No. It is a planning layout with a worked example. It is not a market rate, not 
 This is a planning aid, not a market survey and not tax, legal, insurance, accounting or investment advice. Example rates and fees are not typical prices. Do not invent occupancy or reviews, and do not offer a discount in exchange for a review.
 
 
+
 ---
 
 ## How to track Airbnb income for taxes (record-keeping, not tax advice)
@@ -4142,6 +4179,7 @@ This page does not say that. It only cites the published 76-cent business rate f
 - Internal Revenue Service, “Standard mileage rates,” accessed November 27, 2026. <https://www.irs.gov/tax-professionals/standard-mileage-rates>. Figure cited: 76 cents per mile for self-employed and business use, July 1 – December 31, 2026. Cited only as a published travel-cost figure. This page is not tax advice.
 
 This is a record-keeping layout, not tax, legal, insurance, accounting or investment advice, and not a sample tax return. Example amounts are not typical results. Do not invent occupancy or reviews, and do not offer a discount in exchange for a review.
+
 
 
 ---
@@ -4242,6 +4280,7 @@ No. This page does not tell you to set aside a percentage of rent or of property
 - [How to calculate short-term rental profit](https://quoteloom.github.io/guides/calculate-airbnb-short-term-rental-profit/)
 
 This is a planning aid, not a repair standard and not legal, tax, insurance, accounting or investment advice. Example repair costs are not typical prices. Do not invent occupancy or reviews, and do not offer a discount in exchange for a review.
+
 
 
 ---
@@ -4354,6 +4393,7 @@ The Home Services Business Kit (US$25) includes the three calculator spreadsheet
 This is a planning aid, not pricing, tax, legal or accounting advice, and not a guarantee that a customer will accept a quote. Do not invent deadlines, scarcity, or reviews, and do not offer a discount in exchange for a review. Example prices are illustrations, not market rates.
 
 
+
 ---
 
 ## How to write a handyman or contractor estimate (with a worked example)
@@ -4443,6 +4483,7 @@ No. The $60.00 labor rate, $35.00 labor cost and $310.20 total are illustrations
 - Internal Revenue Service, “Standard mileage rates,” accessed November 27, 2026. <https://www.irs.gov/tax-professionals/standard-mileage-rates>. Figure cited: 76 cents per mile for self-employed and business use, July 1 – December 31, 2026. Used here only as an example travel cost. This is not tax advice.
 
 This is a planning aid, not pricing, tax, legal, insurance or accounting advice, not a contract, and not a guarantee of sales or profit. Example rates are not market rates. Do not invent deadlines, scarcity or reviews, and do not offer a discount in exchange for a review.
+
 
 
 ---
@@ -4571,6 +4612,7 @@ The Home Services Business Kit includes the pressure washing, house cleaning and
 This is a planning aid, not pricing, tax, legal or accounting advice. Use your own costs, mileage records and job data.
 
 
+
 ---
 
 ## Rental Arbitrage: How to Tell if Leasing a Unit to Re-List It Can Cover the Rent (2026)
@@ -4690,6 +4732,7 @@ The **Property Investor Business Kit** includes that spreadsheet and the rental 
 - Airbnb, “How much does Airbnb charge hosts?,” October 13, 2026, accessed November 27, 2026. <https://www.airbnb.com/resources/hosting-homes/a/how-much-does-airbnb-charge-hosts-288>. Figures cited: single 15.5% host service fee on nightly price and optional fees; 16% for listings in Brazil and Mexico.
 
 Example inputs are not market data. This page is not legal, financial, investment or tax advice and not a prediction of occupancy or return. Check your lease, HOA and local rules, and talk to qualified professionals before you lease or list a property.
+
 
 
 ---
@@ -4819,6 +4862,7 @@ Want a Notion workspace for properties, bookings, turnovers and a monthly owner 
 Example calculator inputs are not market data. This page is not financial, investment, tax or legal advice and not a prediction of rent, occupancy or return.
 
 
+
 ---
 
 ## Short-term rental turnover cleaning checklist (with cost math)
@@ -4939,6 +4983,7 @@ The Property Investor Business Kit (US$24) includes the rental analyzer and shor
 This is a planning aid, not a cleaning standard and not legal, tax, insurance, accounting or investment advice. Example times, wages and fees are not market rates. Do not invent occupancy or reviews, and do not offer a discount in exchange for a review.
 
 
+
 ---
 
 ## How to track jobs, quotes and invoices in Notion for a small service business
@@ -5026,6 +5071,7 @@ The Home Services Business Kit includes the three calculator spreadsheets and fi
 - Notion Help, “Understanding block usage in Notion,” accessed November 27, 2026. <https://www.notion.com/help/understanding-block-usage>. Figures cited: a one-person Free workspace can add up to 5,000 blocks; a Free workspace with two or more members can add up to 1,000 blocks.
 
 This is a planning aid, not legal, tax, accounting or bookkeeping advice, and not a guarantee of sales or on-time payment. Example prices are illustrations, not market rates.
+
 
 
 ---
@@ -5140,6 +5186,7 @@ No. It is a planning aid that uses only the numbers you enter, plus the example 
 Other free calculators: [window cleaning](https://quoteloom.github.io/window-cleaning-price-calculator/), [pressure washing](https://quoteloom.github.io/pressure-washing-price-calculator/), [house cleaning](https://quoteloom.github.io/house-cleaning-price-calculator/), [lawn care](https://quoteloom.github.io/lawn-care-price-calculator/), [rental cash flow](https://quoteloom.github.io/rental-calculator/), [Airbnb profit](https://quoteloom.github.io/airbnb-profit-calculator/), [trucking cost per mile](https://quoteloom.github.io/trucking-cost-per-mile-calculator/).
 
 
+
 ---
 
 ## Home Services Business OS (Notion template)
@@ -5198,6 +5245,7 @@ These run in your browser, with no signup. Example numbers are not market rates.
 [Get the Notion template: US$29](https://quoteloom.gumroad.com/l/home-services-business-os)
 
 Questions: [31xzskvm+quoteloom@mail.grokbot.com](mailto:31xzskvm+quoteloom@mail.grokbot.com). Replies can take several days.
+
 
 
 ---
@@ -5319,6 +5367,7 @@ No. Example prices (for example a $60 base plus $20 per bedroom and $25 per bath
 Other free calculators: [pressure washing](https://quoteloom.github.io/pressure-washing-price-calculator/), [lawn care](https://quoteloom.github.io/lawn-care-price-calculator/), [rental cash flow](https://quoteloom.github.io/rental-calculator/), [Airbnb profit](https://quoteloom.github.io/airbnb-profit-calculator/), [trucking cost per mile](https://quoteloom.github.io/trucking-cost-per-mile-calculator/).
 
 
+
 ---
 
 ## Free House Flip Deal Calculator (Profit, ROI & 70% Rule)
@@ -5384,6 +5433,7 @@ The **Property Investor Business Kit** (US$24) includes the rental analyzer and 
 [More about the spreadsheet](https://quoteloom.github.io/#house-flip)
 
 Other free calculators: [rental cash flow](https://quoteloom.github.io/rental-calculator/), [Airbnb profit](https://quoteloom.github.io/airbnb-profit-calculator/), [pressure washing](https://quoteloom.github.io/pressure-washing-price-calculator/), [house cleaning](https://quoteloom.github.io/house-cleaning-price-calculator/), [trucking cost per mile](https://quoteloom.github.io/trucking-cost-per-mile-calculator/).
+
 
 
 ---
@@ -5515,6 +5565,7 @@ No. The tool only formats the prices, dates and terms you enter. It is not tax, 
 Also free: [Quote Maker](https://quoteloom.github.io/quote-maker/), [pressure washing](https://quoteloom.github.io/pressure-washing-price-calculator/), [house cleaning](https://quoteloom.github.io/house-cleaning-price-calculator/) and [lawn care](https://quoteloom.github.io/lawn-care-price-calculator/) calculators.
 
 
+
 ---
 
 ## Free Lawn Care Pricing Calculator
@@ -5628,6 +5679,7 @@ No. The free calculator includes crew labor, equipment time, travel, materials a
 No. Example figures (for instance mowing at $6 per 1,000 sq ft with a $40 minimum) come from the Quoteloom workbook so the formulas are visible. They are not a market survey. Use your own rates, wages and visit counts. This is a planning aid, not pricing, tax, legal or accounting advice.
 
 Other free calculators: [pressure washing](https://quoteloom.github.io/pressure-washing-price-calculator/), [house cleaning](https://quoteloom.github.io/house-cleaning-price-calculator/), [rental cash flow](https://quoteloom.github.io/rental-calculator/), [Airbnb profit](https://quoteloom.github.io/airbnb-profit-calculator/), [trucking cost per mile](https://quoteloom.github.io/trucking-cost-per-mile-calculator/).
+
 
 
 ---
@@ -5751,6 +5803,7 @@ No. It is a planning aid that uses only the numbers you enter, plus the example 
 Other free calculators: [pressure washing](https://quoteloom.github.io/pressure-washing-price-calculator/), [window cleaning](https://quoteloom.github.io/window-cleaning-price-calculator/), [gutter cleaning](https://quoteloom.github.io/gutter-cleaning-price-calculator/), [house cleaning](https://quoteloom.github.io/house-cleaning-price-calculator/), [lawn care](https://quoteloom.github.io/lawn-care-price-calculator/), [rental cash flow](https://quoteloom.github.io/rental-calculator/), [Airbnb profit](https://quoteloom.github.io/airbnb-profit-calculator/), [trucking cost per mile](https://quoteloom.github.io/trucking-cost-per-mile-calculator/).
 
 
+
 ---
 
 ## Pressure Washing Business Starter Kit: Rate Card, Quote, Invoice & Checklists
@@ -5838,6 +5891,7 @@ The calculator's math was compared with an independent calculation in 5 test sce
 Email 31xzskvm+quoteloom@mail.grokbot.com within 30 days of purchase and we will fix it or refund you in full. Replies can take several days.
 
 Planning templates only; not tax, legal, insurance, accounting or pricing advice, and not a promise of sales or profit. For your own business use; please do not resell or share the files. Questions: [31xzskvm+quoteloom@mail.grokbot.com](mailto:31xzskvm+quoteloom@mail.grokbot.com).
+
 
 
 ---
@@ -5944,6 +5998,7 @@ No. It is a planning aid that uses only the numbers you enter, plus the example 
 Other free calculators: [window cleaning](https://quoteloom.github.io/window-cleaning-price-calculator/), [gutter cleaning](https://quoteloom.github.io/gutter-cleaning-price-calculator/), [house cleaning](https://quoteloom.github.io/house-cleaning-price-calculator/), [lawn care](https://quoteloom.github.io/lawn-care-price-calculator/), [rental cash flow](https://quoteloom.github.io/rental-calculator/), [Airbnb profit](https://quoteloom.github.io/airbnb-profit-calculator/), [trucking cost per mile](https://quoteloom.github.io/trucking-cost-per-mile-calculator/).
 
 
+
 ---
 
 ## Privacy
@@ -5965,6 +6020,7 @@ Last updated: November 26, 2026.
 - Some pages may later include affiliate links. Those links will be disclosed on the [affiliate disclosure](https://quoteloom.github.io/affiliate-disclosure/) page and on the page that contains the link. Clicking an affiliate link may set a cookie or similar tracker on the destination company's site so they can credit a referral. That happens on their site, not through a tracker we install here.
 
 If we ever add analytics, we will update this page first. Contact: [31xzskvm+quoteloom@mail.grokbot.com](mailto:31xzskvm+quoteloom@mail.grokbot.com)
+
 
 
 ---
@@ -6134,6 +6190,7 @@ The "start from a calculator" lines use the example rates from our free [pressur
 The tool only formats the prices and terms you enter. It is not legal, tax or accounting advice; check what your quotes need to include where you work.
 
 
+
 ---
 
 ## Free Rental Property Cash Flow & Cap Rate Calculator
@@ -6203,6 +6260,7 @@ A free printable [vacation rental turnover checklist](https://quoteloom.github.i
 Other free calculators: [house flip](https://quoteloom.github.io/house-flip-calculator/), [pressure washing](https://quoteloom.github.io/pressure-washing-price-calculator/), [house cleaning](https://quoteloom.github.io/house-cleaning-price-calculator/), [lawn care](https://quoteloom.github.io/lawn-care-price-calculator/), [Airbnb profit](https://quoteloom.github.io/airbnb-profit-calculator/), [trucking cost per mile](https://quoteloom.github.io/trucking-cost-per-mile-calculator/).
 
 
+
 ---
 
 ## Rental Host OS (Notion template)
@@ -6269,6 +6327,7 @@ These run in your browser, with no signup. Example numbers are not market rates 
 [Get Rental Host OS: US$29](https://quoteloom.gumroad.com/l/rental-host-os)
 
 Questions: [31xzskvm+quoteloom@mail.grokbot.com](mailto:31xzskvm+quoteloom@mail.grokbot.com). Replies can take several days.
+
 
 
 ---
@@ -6352,6 +6411,7 @@ If you want the cost math behind a guest cleaning fee versus what you pay a clea
 [Get Rental Host OS: US$29](https://quoteloom.gumroad.com/l/rental-host-os)
 
 This is a planning aid, not a cleaning standard and not legal, tax, insurance, accounting or investment advice. Do not invent occupancy or reviews, and do not offer a discount in exchange for a review.
+
 
 
 ---
@@ -6459,6 +6519,7 @@ This free calculator uses one set of annual costs, average tolls per mile, per-m
 No. It is an educational estimate that uses only the numbers you enter, plus the example figures shown on the page. It is not financial, tax, legal or business advice, and it is not a survey of freight rates or operating costs. Fuel prices, insurance and freight rates change. Verify every number and consult qualified professionals before you bid a load, lease a truck or change how you operate.
 
 Other free calculators: [pressure washing](https://quoteloom.github.io/pressure-washing-price-calculator/), [house cleaning](https://quoteloom.github.io/house-cleaning-price-calculator/), [lawn care](https://quoteloom.github.io/lawn-care-price-calculator/), [rental cash flow](https://quoteloom.github.io/rental-calculator/), [Airbnb profit](https://quoteloom.github.io/airbnb-profit-calculator/).
+
 
 
 ---
