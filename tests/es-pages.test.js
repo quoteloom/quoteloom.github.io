@@ -168,12 +168,20 @@ check("pressure washing es title length", pageTitle(pwEs).length <= 70);
 check("pressure washing es h1 keeps hidrolavado", /hidrolavado/i.test(pageH1(pwEs)));
 
 // These pages are not service-job quote tools, so 'cotizador' / 'cuánto cobrar' stay out of title and H1.
-check("airbnb es title unchanged", pageTitle(airbnbEs) === "Calculadora de ganancias de Airbnb (gratis) | Quoteloom");
-check("airbnb es h1 unchanged", pageH1(airbnbEs) === "Calculadora de ganancias de Airbnb y rentas de corta estancia (gratis)");
+check("airbnb es title", pageTitle(airbnbEs) === "Calculadora Airbnb gratis: ingresos, ganancia y rentabilidad | Quoteloom");
+check("airbnb es h1", pageH1(airbnbEs) === "Calculadora Airbnb: ingresos, ganancia y rentabilidad de rentas de corta estancia (gratis)");
+check("airbnb es og:title matches title", ogTitle(airbnbEs) === pageTitle(airbnbEs).replace(" | Quoteloom", ""));
 check("airbnb es title not cotizador", !/cotizador/i.test(pageTitle(airbnbEs)) && !/cuánto cobrar/i.test(pageTitle(airbnbEs)));
-check("turnover es title unchanged", pageTitle(turnoverEs) === "Lista de verificación de limpieza de salida para rentas vacacionales (PDF imprimible) | Quoteloom");
-check("turnover es h1 unchanged", pageH1(turnoverEs) === "Lista de verificación de limpieza de salida para rentas vacacionales");
+check("airbnb es not-affiliated line", airbnbEs.includes("Quoteloom no está afiliado, respaldado ni patrocinado por Airbnb."));
+check("airbnb es Mexico host fee default 16", /id="platform"[^>]*value="16"/.test(airbnbEs));
+check("airbnb es cites official fee article", airbnbEs.includes("https://www.airbnb.mx/help/article/1857") && airbnbEs.includes("16%") && airbnbEs.includes("4%"));
+check("turnover es title", pageTitle(turnoverEs) === "Checklist de limpieza para Airbnb en español (PDF imprimible gratis) | Quoteloom");
+check("turnover es h1", pageH1(turnoverEs) === "Checklist de limpieza de salida para Airbnb y rentas vacacionales");
+check("turnover es og:title matches title", ogTitle(turnoverEs) === pageTitle(turnoverEs).replace(" | Quoteloom", ""));
 check("turnover es title not cotizador", !/cotizador/i.test(pageTitle(turnoverEs)) && !/cuánto cobrar/i.test(pageTitle(turnoverEs)));
+check("turnover es not-affiliated line", turnoverEs.includes("Quoteloom no está afiliado, respaldado ni patrocinado por Airbnb."));
+check("es index lists Calculadora Airbnb gratis", esIndex.includes("Calculadora Airbnb gratis"));
+check("es index lists Checklist de limpieza para Airbnb", esIndex.includes("Checklist de limpieza para Airbnb en español"));
 check("es index title unchanged", pageTitle(esIndex) === "Herramientas en español | Quoteloom");
 check("es index h1 unchanged", pageH1(esIndex) === "Herramientas en español");
 check("es index title not cotizador", !/cotizador/i.test(pageTitle(esIndex)) && !/cuánto cobrar/i.test(pageTitle(esIndex)));
