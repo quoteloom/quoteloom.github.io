@@ -122,6 +122,12 @@ Price each visit from lot size, turn the season into a monthly contract, and che
 
 [Read the guide](https://quoteloom.github.io/guides/how-to-price-lawn-care-jobs/)
 
+### [How to price lawn fertilization and treatment programs](https://quoteloom.github.io/guides/how-to-price-lawn-fertilization/)
+
+Price each application from your own product, labor and drive costs, apply a margin and a minimum, and turn it into an annual or monthly program price.
+
+[Read the guide](https://quoteloom.github.io/guides/how-to-price-lawn-fertilization/)
+
 ### [How to calculate rental property cash flow and cap rate](https://quoteloom.github.io/guides/rental-property-cash-flow/)
 
 Build NOI, cash flow, cap rate and cash-on-cash from rent, vacancy, expenses and the mortgage, with a fully worked example. Not financial advice.

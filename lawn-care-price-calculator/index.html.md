@@ -74,7 +74,7 @@ The free [Quoteloom Quote Maker](https://quoteloom.github.io/quote-maker/) adds 
 
 ## Need editable rates, overhead and a job log?
 
-The Quoteloom **Lawn Care Pricing & Profit Calculator** spreadsheet lets you edit prices, minimums, production rates, materials and disposal fees for each service, allocate monthly overhead, and keep a job log plus a seasonal 12-month projection.
+The Quoteloom **Lawn Care Pricing & Profit Calculator** spreadsheet lets you edit prices, minimums, production rates, materials and disposal fees for each service, allocate monthly overhead, and keep a job log plus a seasonal 12-month projection. A Fertilization & Treatment Programs tab prices a program from your own product cost, coverage, labor, drive time, overhead percentage, target margin and minimum charge, and shows the cost and price per application, the annual program price, a monthly installment and the profit per round and per year.
 
 [Get the spreadsheet: US$12](https://quoteloom.gumroad.com/l/lawn-care-calculator)
 
@@ -83,6 +83,8 @@ Offer more than one of these services? The **Home Services Business Kit** includ
 [Get the Home Services Business Kit: US$25](https://quoteloom.gumroad.com/l/home-services-calculator-bundle)
 
 [Read the guide on pricing lawn care contracts](https://quoteloom.github.io/guides/how-to-price-lawn-care-jobs/)
+
+[Read the guide on pricing lawn fertilization and treatment programs](https://quoteloom.github.io/guides/how-to-price-lawn-fertilization/)
 
 [More about the spreadsheet](https://quoteloom.github.io/#lawn-care)
 

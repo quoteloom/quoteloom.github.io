@@ -5,12 +5,39 @@
   <link href="https://quoteloom.github.io/feed.xml" rel="self" type="application/atom+xml" />
   <link href="https://quoteloom.github.io/" rel="alternate" type="text/html" />
   <id>https://quoteloom.github.io/feed.xml</id>
-  <updated>2026-11-28T23:20:30-07:00</updated>
+  <updated>2026-11-28T23:30:06-07:00</updated>
   <author>
     <name>Quoteloom</name>
     <email>31xzskvm+quoteloom@mail.grokbot.com</email>
   </author>
   <rights>© 2026 Quoteloom</rights>
+  <entry>
+    <title>How to Price Lawn Care and Seasonal Mowing Contracts</title>
+    <link href="https://quoteloom.github.io/guides/how-to-price-lawn-care-jobs/" rel="alternate" type="text/html" />
+    <link href="https://quoteloom.github.io/guides/how-to-price-lawn-care-jobs/index.html.md" rel="alternate" type="text/markdown" />
+    <id>https://quoteloom.github.io/guides/how-to-price-lawn-care-jobs/</id>
+    <published>2026-11-22T08:26:52-07:00</published>
+    <updated>2026-11-28T23:30:06-07:00</updated>
+    <summary>Price lawn care visits from lot size and a per-stop minimum, turn them into a seasonal or monthly contract, and check labor, equipment and travel against your target margin. Worked example and 2026 ranges from Angi and HomeAdvisor.</summary>
+  </entry>
+  <entry>
+    <title>How to Price Lawn Fertilization and Treatment Programs</title>
+    <link href="https://quoteloom.github.io/guides/how-to-price-lawn-fertilization/" rel="alternate" type="text/html" />
+    <link href="https://quoteloom.github.io/guides/how-to-price-lawn-fertilization/index.html.md" rel="alternate" type="text/markdown" />
+    <id>https://quoteloom.github.io/guides/how-to-price-lawn-fertilization/</id>
+    <published>2026-11-28T23:30:06-07:00</published>
+    <updated>2026-11-28T23:30:06-07:00</updated>
+    <summary>Price a lawn fertilization or treatment program from your own product, labor and drive costs: cost and price per application, a minimum charge, and an annual or monthly program price. Worked example, not a rate card.</summary>
+  </entry>
+  <entry>
+    <title>Free Lawn Care Pricing Calculator</title>
+    <link href="https://quoteloom.github.io/lawn-care-price-calculator/" rel="alternate" type="text/html" />
+    <link href="https://quoteloom.github.io/lawn-care-price-calculator/index.html.md" rel="alternate" type="text/markdown" />
+    <id>https://quoteloom.github.io/lawn-care-price-calculator/</id>
+    <published>2026-11-20T20:14:14-07:00</published>
+    <updated>2026-11-28T23:30:06-07:00</updated>
+    <summary>Free lawn care pricing calculator: enter lot size and seasonal visit counts for mowing, edging, trimming, leaf cleanup, fertilizing and aeration to see the contract total, monthly payment, labor, fuel, profit and the minimum contract price for your target margin.</summary>
+  </entry>
   <entry>
     <title>Free Quote and Scope Gap Checker</title>
     <link href="https://quoteloom.github.io/quote-checker/" rel="alternate" type="text/html" />
@@ -172,15 +199,6 @@
     <published>2026-11-21T08:36:40-07:00</published>
     <updated>2026-11-28T23:11:17-07:00</updated>
     <summary>Price a house cleaning visit by the room, the square foot or the hour, apply a frequency discount, and check labor, supplies and travel against your target margin. Includes a worked example and 2026 ranges from Angi and HomeAdvisor.</summary>
-  </entry>
-  <entry>
-    <title>How to Price Lawn Care and Seasonal Mowing Contracts</title>
-    <link href="https://quoteloom.github.io/guides/how-to-price-lawn-care-jobs/" rel="alternate" type="text/html" />
-    <link href="https://quoteloom.github.io/guides/how-to-price-lawn-care-jobs/index.html.md" rel="alternate" type="text/markdown" />
-    <id>https://quoteloom.github.io/guides/how-to-price-lawn-care-jobs/</id>
-    <published>2026-11-22T08:26:52-07:00</published>
-    <updated>2026-11-28T23:11:17-07:00</updated>
-    <summary>Price lawn care visits from lot size and a per-stop minimum, turn them into a seasonal or monthly contract, and check labor, equipment and travel against your target margin. Worked example and 2026 ranges from Angi and HomeAdvisor.</summary>
   </entry>
   <entry>
     <title>How to price mobile car detailing: packages, add-ons, travel and memberships</title>
@@ -352,15 +370,6 @@
     <published>2026-11-27T15:12:33-07:00</published>
     <updated>2026-11-28T23:11:17-07:00</updated>
     <summary>Free house flip calculator: enter purchase price, rehab, holding costs, financing and ARV to see profit, ROI, annualized ROI and the 70% rule maximum offer. No signup, runs in your browser.</summary>
-  </entry>
-  <entry>
-    <title>Free Lawn Care Pricing Calculator</title>
-    <link href="https://quoteloom.github.io/lawn-care-price-calculator/" rel="alternate" type="text/html" />
-    <link href="https://quoteloom.github.io/lawn-care-price-calculator/index.html.md" rel="alternate" type="text/markdown" />
-    <id>https://quoteloom.github.io/lawn-care-price-calculator/</id>
-    <published>2026-11-20T20:14:14-07:00</published>
-    <updated>2026-11-28T23:11:17-07:00</updated>
-    <summary>Free lawn care pricing calculator: enter lot size and seasonal visit counts for mowing, edging, trimming, leaf cleanup, fertilizing and aeration to see the contract total, monthly payment, labor, fuel, profit and the minimum contract price for your target margin.</summary>
   </entry>
   <entry>
     <title>Free Mobile Car Detailing Price Calculator</title>
