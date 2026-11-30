@@ -1890,6 +1890,10 @@ A homeowner who googles “how much to charge for pressure washing” usually la
 
 This guide walks through how to build a quote from the surface, a minimum charge, and the cost of doing the work — the same method as the [free Quoteloom pressure washing calculator](https://quoteloom.github.io/pressure-washing-price-calculator/). The rates in the worked example are starting points from that calculator, not a recommended price list for your city. Where a published 2026 range is cited, the source is linked.
 
+## Pressure washing vs power washing: does the price change?
+
+Customers often use the two names for the same job. Angi notes they “are often used interchangeably” with pressure washing, “but they're not the same,” and that a power washer “includes a heating element.” This guide and the [free calculator](https://quoteloom.github.io/pressure-washing-price-calculator/) do not add a separate power-washing rate. If you use a hot-water machine, enter your own rate. Source: [Angi, “What Is Power Washing and When Should You Do It?”](https://www.angi.com/articles/what-is-power-washing.htm) (updated 20 Jul 2026).
+
 ## What 2026 cost guides actually say
 
 Homeowners will often mention a number they saw online before you arrive. It helps to know what those pages currently show, and what they are measuring.
@@ -2004,6 +2008,7 @@ You can run this exact example — or substitute your own sizes and rates — in
 
 ## Sources
 
+- Angi, “What Is Power Washing and When Should You Do It?,” updated 20 Jul 2026. <https://www.angi.com/articles/what-is-power-washing.htm>. Cited for the distinction only: the terms are often used interchangeably but are not the same, and a power washer includes a heating element. No job prices from this article are quoted here.
 - Angi, “How Much Does It Cost to Pressure Wash a House? [2026 Data],” updated October 13, 2026. <https://www.angi.com/articles/how-much-does-it-cost-pressure-wash-house.htm>. Figures cited: $312 average from 51,092 verified projects; most jobs $213–$449; $0.10–$0.50 per sq ft; driveway $100–$250 or $0.20–$0.40 per sq ft.
 - HomeAdvisor, “How Much Does Pressure Washing Cost?,” updated June 17, 2026. <https://www.homeadvisor.com/cost/painting/powerwash-exterior-surfaces/>. Figures cited: $213–$449 typical, $312 average; $0.10–$0.50 per sq ft; $50–$100 per hour per crew member; about $100 minimum; concrete $0.20–$0.40 per sq ft; gutter and roof ranges as quoted above.
 
@@ -6033,15 +6038,15 @@ Planning templates only; not tax, legal, insurance, accounting or pricing advice
 
 ---
 
-## Free Pressure Washing Quote & Estimate Calculator
+## Free Pressure Washing (Power Washing) Pricing and Cost Estimate Calculator
 
 HTML: https://quoteloom.github.io/pressure-washing-price-calculator/
 
 Source: https://quoteloom.github.io/pressure-washing-price-calculator/
 
-# Free pressure washing quote and estimate calculator
+# Free pressure washing and power washing pricing and cost estimate calculator
 
-Enter the job sizes, a discount if you offer one, and your labor and travel costs. You get a quote, hours, labor, chemicals, mileage, profit and the minimum price that hits your target margin. No signup; it runs in your browser and nothing is stored.
+Enter the job sizes, a discount if you offer one, and your labor and travel costs. You get a quote, hours, labor, chemicals, mileage, profit and the minimum price that hits your target margin. No signup; it runs in your browser and nothing is stored. Use it as a cost estimator for house, driveway, deck, roof and gutter jobs.
 
 House wash, siding (sq ft)
 Driveway / concrete (sq ft)
@@ -6083,6 +6088,8 @@ Example sizes match a sample house-plus-driveway-plus-gutters job. Leave a surfa
 Measure each surface (or use a site estimate you trust) and apply your price per square foot or linear foot. If that comes in below your minimum charge for that service, use the minimum — small jobs still take setup, travel and tank time. Add setup hours, then multiply crew hours by crew size and what each worker actually costs you (wage plus payroll costs, not just the hourly rate you pay out).
 
 Chemicals should follow the surface you are treating, and mileage should include the real round trip, not just the driveway. When the margin on the quote is below your target, raise the price to at least the “minimum price for target,” or decline the job. The example rates on this page are starting points from the Quoteloom workbook (house wash $0.20/sq ft with a $250 minimum, driveway $0.18 with a $150 minimum, deck $0.75 with a $200 minimum, roof soft wash $0.40 with a $400 minimum, gutters $1.50/linear ft with a $125 minimum). They are not market rates.
+
+Related guides: [how to price driveway and concrete cleaning](https://quoteloom.github.io/guides/how-to-price-driveway-concrete-cleaning/) · [how to price roof soft washing](https://quoteloom.github.io/guides/how-to-price-roof-soft-washing/).
 
 ## How it's calculated
 
@@ -6131,6 +6138,10 @@ No. The free calculator includes labor, chemicals and travel only, so you can se
 ### Is this pricing advice?
 
 No. It is a planning aid that uses only the numbers you enter, plus the example rates shown on the page. It is not a market survey, insurance quote or tax, legal or accounting advice.
+
+### Is power washing priced the same way as pressure washing?
+
+Many customers use “power washing” and “pressure washing” for the same job. They are not strictly the same. Angi, in “What Is Power Washing and When Should You Do It?” (updated 20 Jul 2026), writes: “Power washing is often used interchangeably with pressure washing, but they're not the same.” It also says a power washer “includes a heating element.” This calculator only uses the rates you enter, so if you run a hot-water machine, enter your own rate. It does not add a separate power-washing price. [Angi: What Is Power Washing and When Should You Do It?](https://www.angi.com/articles/what-is-power-washing.htm)
 
 ### What's the difference between a quote and an estimate?
 

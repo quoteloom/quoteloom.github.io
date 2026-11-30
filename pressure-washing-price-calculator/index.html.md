@@ -1,8 +1,8 @@
 Source: https://quoteloom.github.io/pressure-washing-price-calculator/
 
-# Free pressure washing quote and estimate calculator
+# Free pressure washing and power washing pricing and cost estimate calculator
 
-Enter the job sizes, a discount if you offer one, and your labor and travel costs. You get a quote, hours, labor, chemicals, mileage, profit and the minimum price that hits your target margin. No signup; it runs in your browser and nothing is stored.
+Enter the job sizes, a discount if you offer one, and your labor and travel costs. You get a quote, hours, labor, chemicals, mileage, profit and the minimum price that hits your target margin. No signup; it runs in your browser and nothing is stored. Use it as a cost estimator for house, driveway, deck, roof and gutter jobs.
 
 House wash, siding (sq ft)
 Driveway / concrete (sq ft)
@@ -44,6 +44,8 @@ Example sizes match a sample house-plus-driveway-plus-gutters job. Leave a surfa
 Measure each surface (or use a site estimate you trust) and apply your price per square foot or linear foot. If that comes in below your minimum charge for that service, use the minimum — small jobs still take setup, travel and tank time. Add setup hours, then multiply crew hours by crew size and what each worker actually costs you (wage plus payroll costs, not just the hourly rate you pay out).
 
 Chemicals should follow the surface you are treating, and mileage should include the real round trip, not just the driveway. When the margin on the quote is below your target, raise the price to at least the “minimum price for target,” or decline the job. The example rates on this page are starting points from the Quoteloom workbook (house wash $0.20/sq ft with a $250 minimum, driveway $0.18 with a $150 minimum, deck $0.75 with a $200 minimum, roof soft wash $0.40 with a $400 minimum, gutters $1.50/linear ft with a $125 minimum). They are not market rates.
+
+Related guides: [how to price driveway and concrete cleaning](https://quoteloom.github.io/guides/how-to-price-driveway-concrete-cleaning/) · [how to price roof soft washing](https://quoteloom.github.io/guides/how-to-price-roof-soft-washing/).
 
 ## How it's calculated
 
@@ -92,6 +94,10 @@ No. The free calculator includes labor, chemicals and travel only, so you can se
 ### Is this pricing advice?
 
 No. It is a planning aid that uses only the numbers you enter, plus the example rates shown on the page. It is not a market survey, insurance quote or tax, legal or accounting advice.
+
+### Is power washing priced the same way as pressure washing?
+
+Many customers use “power washing” and “pressure washing” for the same job. They are not strictly the same. Angi, in “What Is Power Washing and When Should You Do It?” (updated 20 Jul 2026), writes: “Power washing is often used interchangeably with pressure washing, but they're not the same.” It also says a power washer “includes a heating element.” This calculator only uses the rates you enter, so if you run a hot-water machine, enter your own rate. It does not add a separate power-washing price. [Angi: What Is Power Washing and When Should You Do It?](https://www.angi.com/articles/what-is-power-washing.htm)
 
 ### What's the difference between a quote and an estimate?
 

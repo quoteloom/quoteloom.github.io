@@ -10,6 +10,10 @@ A homeowner who googles “how much to charge for pressure washing” usually la
 
 This guide walks through how to build a quote from the surface, a minimum charge, and the cost of doing the work — the same method as the [free Quoteloom pressure washing calculator](https://quoteloom.github.io/pressure-washing-price-calculator/). The rates in the worked example are starting points from that calculator, not a recommended price list for your city. Where a published 2026 range is cited, the source is linked.
 
+## Pressure washing vs power washing: does the price change?
+
+Customers often use the two names for the same job. Angi notes they “are often used interchangeably” with pressure washing, “but they're not the same,” and that a power washer “includes a heating element.” This guide and the [free calculator](https://quoteloom.github.io/pressure-washing-price-calculator/) do not add a separate power-washing rate. If you use a hot-water machine, enter your own rate. Source: [Angi, “What Is Power Washing and When Should You Do It?”](https://www.angi.com/articles/what-is-power-washing.htm) (updated 20 Jul 2026).
+
 ## What 2026 cost guides actually say
 
 Homeowners will often mention a number they saw online before you arrive. It helps to know what those pages currently show, and what they are measuring.
@@ -124,6 +128,7 @@ You can run this exact example — or substitute your own sizes and rates — in
 
 ## Sources
 
+- Angi, “What Is Power Washing and When Should You Do It?,” updated 20 Jul 2026. <https://www.angi.com/articles/what-is-power-washing.htm>. Cited for the distinction only: the terms are often used interchangeably but are not the same, and a power washer includes a heating element. No job prices from this article are quoted here.
 - Angi, “How Much Does It Cost to Pressure Wash a House? [2026 Data],” updated October 13, 2026. <https://www.angi.com/articles/how-much-does-it-cost-pressure-wash-house.htm>. Figures cited: $312 average from 51,092 verified projects; most jobs $213–$449; $0.10–$0.50 per sq ft; driveway $100–$250 or $0.20–$0.40 per sq ft.
 - HomeAdvisor, “How Much Does Pressure Washing Cost?,” updated June 17, 2026. <https://www.homeadvisor.com/cost/painting/powerwash-exterior-surfaces/>. Figures cited: $213–$449 typical, $312 average; $0.10–$0.50 per sq ft; $50–$100 per hour per crew member; about $100 minimum; concrete $0.20–$0.40 per sq ft; gutter and roof ranges as quoted above.
 
