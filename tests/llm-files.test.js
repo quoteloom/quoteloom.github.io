@@ -159,9 +159,18 @@ check("shared-head pages found", sharedHead === 61, sharedHead);
 const robots = read("robots.txt");
 check("robots keeps Allow /", /User-agent:\s*\*\s*\nAllow:\s*\/\s*$/m.test(robots) || /User-agent: \*\nAllow: \//.test(robots));
 check("robots keeps Sitemap", robots.includes("Sitemap: https://quoteloom.github.io/sitemap.xml"));
+check("robots has feed Sitemap line", robots.includes("Sitemap: https://quoteloom.github.io/feed.xml"));
+check("robots has rss Sitemap line", robots.includes("Sitemap: https://quoteloom.github.io/rss.xml"));
 check("robots references feed", /feed\.xml/.test(robots));
 check("robots references rss.xml", /rss\.xml/.test(robots));
 check("robots references llms.txt", /llms\.txt/.test(robots));
+
+const sitemapXml = read("sitemap.xml");
+const lastmods = [...sitemapXml.matchAll(/<lastmod>([^<]+)<\/lastmod>/g)].map((m) => m[1]);
+const locs = [...sitemapXml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
+const todayYmd = new Date().toLocaleDateString("en-CA", { timeZone: "America/Hermosillo" });
+check("sitemap loc and lastmod counts match", locs.length === lastmods.length && lastmods.length > 0);
+check("every sitemap lastmod is a valid date no later than today", lastmods.every((d) => /^\d{4}-\d{2}-\d{2}$/.test(d) && d <= todayYmd && d >= "2020-01-01"));
 
 // protected files still present
 check("verification html present", exists("google8ec85f707f9dffab.html"));

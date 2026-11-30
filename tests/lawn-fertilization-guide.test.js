@@ -95,7 +95,7 @@ check("no invented market fertilizer price range card", !/typical (market )?rate
 
 // Wiring
 const sitemap = read("sitemap.xml");
-check("sitemap lists the guide", sitemap.includes("https://quoteloom.github.io/guides/how-to-price-lawn-fertilization/") && sitemap.includes("<lastmod>2026-11-28</lastmod>"));
+check("sitemap lists the guide", /<loc>https:\/\/quoteloom.github.io\/guides\/how-to-price-lawn-fertilization\/<\/loc>\s*<lastmod>\d{4}-\d{2}-\d{2}<\/lastmod>/.test(sitemap));
 const guidesIndex = read("guides/index.html");
 check("guides index links the guide", guidesIndex.includes('href="/guides/how-to-price-lawn-fertilization/"'));
 const hub = read("home-services/index.html");
