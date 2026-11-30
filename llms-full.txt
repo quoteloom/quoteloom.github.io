@@ -1300,9 +1300,9 @@ El [Quoteloom Quote Maker](https://quoteloom.github.io/quote-maker/) (en inglés
 
 ## ¿Necesitas tarifas editables, gastos fijos y una bitácora?
 
-La hoja de cálculo de Quoteloom **House Cleaning Pricing & Profit Calculator** (en inglés, US$12; incluye también una versión en español en pesos MXN, con m², km e IVA opcional de 16%) te deja editar precios, mínimos y ritmos de producción para limpieza estándar, profunda y de entrada/salida, además de tus descuentos por frecuencia y extras. También prorratea equipo y gastos fijos, e incluye una bitácora de trabajos y una proyección a 12 meses.
+La hoja de cálculo de Quoteloom **Calculadora de precios para limpieza de casas (MXN)** (en español, en pesos MXN, con m², km e IVA opcional de 16%; US$12) te deja editar precios, mínimos y ritmos de producción para limpieza estándar, profunda y de entrada/salida, además de tus descuentos por frecuencia y extras. También prorratea equipo y gastos fijos, e incluye una bitácora de trabajos y una proyección a 12 meses.
 
-[Obtener la hoja de cálculo: US$12](https://quoteloom.gumroad.com/l/house-cleaning-calculator)
+[Obtener la hoja de cálculo: US$12](https://quoteloom.gumroad.com/l/calculadora-limpieza-casas-mxn)
 
 ¿Ofreces más de uno de estos servicios? El **Home Services Business Kit** incluye las calculadoras de lavado a presión, limpieza de casas y cuidado de jardines (US$36 si se compran por separado) más tarifas, plantillas de cotización y factura, un contrato de servicio de muestra, listas de verificación y guiones de seguimiento, por US$25. El contrato es una muestra y no es asesoría legal. Los archivos están en inglés.
 
@@ -1324,7 +1324,7 @@ Solo si el trabajo repetido de verdad ahorra tiempo y costo de venta. Los descue
 
 ### ¿Esto incluye gastos fijos y equipo?
 
-No. La calculadora gratuita solo incluye mano de obra, insumos y traslado. La hoja de cálculo también agrega un monto de equipo por trabajo, gastos fijos mensuales prorrateados, impuesto sobre ventas, una bitácora de trabajos y una proyección a 12 meses. Incluye la versión en inglés y una versión en español en pesos MXN.
+No. La calculadora gratuita solo incluye mano de obra, insumos y traslado. La hoja de cálculo también agrega un monto de equipo por trabajo, gastos fijos mensuales prorrateados, impuesto sobre ventas, una bitácora de trabajos y una proyección a 12 meses. La hoja de cálculo está en español y en pesos MXN.
 
 ### ¿Estas son tarifas recomendadas para mi ciudad o para México?
 

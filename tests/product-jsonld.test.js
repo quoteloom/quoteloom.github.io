@@ -11,6 +11,7 @@ const POLICY_URLS = new Set([
   "https://quoteloom.gumroad.com/l/window-gutter-cleaning-calculator",
   "https://quoteloom.gumroad.com/l/house-cleaning-calculator",
   "https://quoteloom.gumroad.com/l/lawn-care-calculator",
+  "https://quoteloom.gumroad.com/l/calculadora-limpieza-casas-mxn",
 ]);
 const SKIP = new Set(["google8ec85f707f9dffab.html"]);
 
