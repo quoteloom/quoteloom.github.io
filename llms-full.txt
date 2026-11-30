@@ -6549,7 +6549,7 @@ Other free calculators: [house flip](https://quoteloom.github.io/house-flip-calc
 
 ---
 
-## Rental Host OS (Notion template)
+## Airbnb and Short-Term Rental Host OS (Notion template)
 
 HTML: https://quoteloom.github.io/rental-host-os/
 
@@ -6557,13 +6557,15 @@ Source: https://quoteloom.github.io/rental-host-os/
 
 Notion template · one-time purchase
 
-# Rental Host OS
+# Airbnb and short-term rental Host OS for Notion
 
 A Notion workspace for short-term rental hosts and for people who also keep long-term rental properties: properties, guests and tenants, bookings, turnovers, expenses, maintenance, and a simple owner statement for a month.
 
 [Get Rental Host OS: US$29](https://quoteloom.gumroad.com/l/rental-host-os)
 
 A Free Notion plan is enough to use this template in a one-person workspace. It is a planning template, not property-management software, and not legal, tax, insurance, accounting or investment advice.
+
+Quoteloom is not affiliated with, endorsed by, or sponsored by Airbnb.
 
 ![Cover for the Quoteloom Rental Host OS Notion template, showing example April statement totals](https://quoteloom.github.io/assets/preview-rental-host-os.png)
 
