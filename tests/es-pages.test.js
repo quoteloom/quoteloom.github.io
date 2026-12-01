@@ -41,7 +41,7 @@ for (const [slug, spec] of Object.entries(pages)) {
   const es = fs.readFileSync(esPath, "utf8");
   const en = fs.readFileSync(enPath, "utf8");
   check(`${slug} es file`, fs.existsSync(esPath));
-  check(`${slug} lang es-MX`, /<html lang="es-MX">/.test(es));
+  check(`${slug} lang es-MX`, /<html lang="es-MX"[^>]*>/.test(es));
   check(`${slug} no aseo`, !/(^|[^a-záéíóúñü])aseo([^a-záéíóúñü]|$)/i.test(es));
   check(`${slug} no es-419`, !es.includes("es-419") && !en.includes("es-419"));
   for (const id of spec.ids) {
@@ -185,6 +185,56 @@ check("es index lists Checklist de limpieza para Airbnb", esIndex.includes("Chec
 check("es index title unchanged", pageTitle(esIndex) === "Herramientas en español | Quoteloom");
 check("es index h1 unchanged", pageH1(esIndex) === "Herramientas en español");
 check("es index title not cotizador", !/cotizador/i.test(pageTitle(esIndex)) && !/cuánto cobrar/i.test(pageTitle(esIndex)));
+
+const houseEn = fs.readFileSync(path.join(root, "house-cleaning-price-calculator", "index.html"), "utf8");
+const { execFileSync } = require("child_process");
+const houseEnDiff = execFileSync("git", ["-C", root, "diff", "--", "house-cleaning-price-calculator/index.html"], { encoding: "utf8" });
+check("house en HTML unchanged", houseEnDiff === "", houseEnDiff.slice(0, 200));
+
+check("house es data-currency MXN$", /<html lang="es-MX"[^>]*data-currency="MXN\$"/.test(houseEs));
+check("house es m2 label", houseEs.includes("Tamaño de la casa (m²)") && houseEs.includes(">Por m²<"));
+check("house es km label", houseEs.includes("Kilómetros de ida y vuelta (km)") && houseEs.includes("Costo por km (MXN$)"));
+check("house es MXN wage label", houseEs.includes("Costo laboral por hora-persona (MXN$)"));
+check("house es no ft² or miles labels", !houseEs.includes("(ft²)") && !houseEs.includes("Millas de") && !houseEs.includes("Costo por milla"));
+check("house es IVA toggle present", /id="iva"/.test(houseEs) && houseEs.includes("Aplicar IVA 16%") && /id="o-iva"/.test(houseEs) && /id="o-total"/.test(houseEs));
+check("house es IVA default off", /<input type="checkbox" id="iva">/.test(houseEs) && !/<input type="checkbox" id="iva"[^>]*checked/.test(houseEs));
+check("house es IVA not tax advice", /IVA de 16%[\s\S]{0,200}no asesoría fiscal/.test(houseEs));
+check("house es example defaults from MXN workbook", /id="sqft"[^>]*value="90"/.test(houseEs) && /id="miles"[^>]*value="20"/.test(houseEs) && /id="wage"[^>]*value="80"/.test(houseEs) && /id="cpm"[^>]*value="6"/.test(houseEs) && /id="fridge"[^>]*value="1"/.test(houseEs));
+check("house es data-scale hooks", /id="sqft"[^>]*data-scale="1"/.test(houseEs) && /id="miles"[^>]*data-scale="1"/.test(houseEs) && /id="cpm"[^>]*data-scale="1"/.test(houseEs));
+check("house es hc-catalog present", houseEs.includes('id="hc-catalog"') && houseEs.includes('"ppsf":25') && houseEs.includes('"base":800'));
+
+const faqLdMatch = houseEs.match(/<script type="application\/ld\+json">(\{"@context":"https:\/\/schema.org","@type":"FAQPage".*?})<\/script>/);
+check("house es FAQ JSON-LD present", !!faqLdMatch);
+const faqLd = faqLdMatch ? faqLdMatch[1] : "";
+check("house es FAQ JSON-LD no en inglés", !/en inglés/i.test(faqLd) && !/en ingles/i.test(faqLd), faqLd.slice(0, 120));
+check("house es FAQ JSON-LD names MXN product", faqLd.includes("https://quoteloom.gumroad.com/l/calculadora-limpieza-casas-mxn") && /producto aparte/i.test(faqLd));
+check("house es visible FAQ links MXN product", /Preguntas frecuentes[\s\S]*href="https:\/\/quoteloom.gumroad.com\/l\/calculadora-limpieza-casas-mxn"/.test(houseEs));
+check("house es CTA still MXN product", /<a class="cta" href="https:\/\/quoteloom.gumroad.com\/l\/calculadora-limpieza-casas-mxn" data-buy="house-cleaning"/.test(houseEs));
+
+check("house en still USD ft2 miles", houseEn.includes("Home size (sq ft)") && houseEn.includes("Round-trip miles") && houseEn.includes("Cost per mile ($)") && /value="1800"/.test(houseEn));
+check("house en no MXN or IVA toggle", !/data-currency="MXN/.test(houseEn) && !/id="iva"/.test(houseEn) && !houseEn.includes("id=\"hc-catalog\"") && !houseEn.includes("(m²)"));
+
+const hc = require(path.join(root, "assets", "house-cleaning.js"));
+check("IVA 1000 on is 160", hc.ivaAmount(1000, true) === 160);
+check("IVA 1000 + 160 is 1160", 1000 + hc.ivaAmount(1000, true) === 1160);
+check("IVA 1000 off is 0", hc.ivaAmount(1000, false) === 0);
+
+const mxnCatalog = JSON.parse(houseEs.match(/<script type="application\/json" id="hc-catalog">(\{.*?})<\/script>/)[1]);
+const mxnQuote = hc.houseClean({
+  service: "Standard clean", method: "Rooms", freq: "Biweekly",
+  sqft: 90, beds: 3, baths: 2, addons: [0, 1, 0, 0],
+  miles: 20, discountPct: 0, wage: 80, crew: 2, driveMin: 20, cpm: 6, targetPct: 30,
+  catalog: mxnCatalog
+});
+check("MXN workbook example quoted 1735", mxnQuote.quoted === 1735, mxnQuote.quoted);
+check("MXN example with IVA 2012.60", mxnQuote.quoted + hc.ivaAmount(mxnQuote.quoted, true) === 2012.6);
+
+const enDefault = hc.houseClean({
+  service: "Standard clean", method: "Rooms", freq: "Biweekly",
+  sqft: 1800, beds: 3, baths: 2, addons: [0, 1, 0, 0],
+  miles: 14, discountPct: 0, wage: 18, crew: 2, driveMin: 20, cpm: 0.65, targetPct: 30
+});
+check("EN default quoted unchanged without catalog", enDefault.quoted === 174.5, enDefault.quoted);
 
 console.log(`\n${n - fail}/${n} PASS`);
 process.exit(fail ? 1 : 0);

@@ -14,8 +14,25 @@
     { name: "Laundry (wash + fold)", unit: "load", price: 15, minutes: 20, supplies: 0.5 }
   ];
 
+  // Optional v.catalog (SERVICES / FREQ / ADDONS) is opt-in. When omitted, the
+  // English USD/sq-ft tables and houseClean() results stay the same.
+  function catalogOf(v) {
+    var c = v && v.catalog;
+    return {
+      SERVICES: (c && c.SERVICES) || SERVICES,
+      FREQ: (c && c.FREQ) || FREQ,
+      ADDONS: (c && c.ADDONS) || ADDONS
+    };
+  }
+
+  var IVA_RATE = 0.16;
+  function ivaAmount(quoted, on) {
+    return on ? (+quoted || 0) * IVA_RATE : 0;
+  }
+
   function houseClean(v) {
-    var sv = SERVICES[v.service] || SERVICES["Standard clean"];
+    var tab = catalogOf(v);
+    var sv = tab.SERVICES[v.service] || tab.SERVICES["Standard clean"];
     var sqft = +v.sqft || 0, beds = +v.beds || 0, baths = +v.baths || 0;
     var cleanH = sv.rate > 0 ? sqft / sv.rate : 0;
     var p;
@@ -23,11 +40,11 @@
     else if (v.method === "Rooms") p = sv.base + beds * sv.pbed + baths * sv.pbath;
     else p = cleanH * sv.hourly;
     p = Math.max(p, sv.minimum);
-    var fd = FREQ.hasOwnProperty(v.freq) ? FREQ[v.freq] : 0;
+    var fd = tab.FREQ.hasOwnProperty(v.freq) ? tab.FREQ[v.freq] : 0;
     var addons = v.addons || [0, 0, 0, 0];
     var aPrice = 0, aMin = 0, aSup = 0, i, q, a;
-    for (i = 0; i < ADDONS.length; i++) {
-      q = +addons[i] || 0; a = ADDONS[i];
+    for (i = 0; i < tab.ADDONS.length; i++) {
+      q = +addons[i] || 0; a = tab.ADDONS[i];
       aPrice += q * a.price; aMin += q * a.minutes; aSup += q * a.supplies;
     }
     var discount = Math.min(Math.max((+v.discountPct || 0) / 100, 0), 1);
@@ -80,7 +97,7 @@
   }
 
   if (typeof module !== "undefined" && module.exports) {
-    module.exports = { houseClean: houseClean, SERVICES: SERVICES, FREQ: FREQ, ADDONS: ADDONS, isEs: isEs, fmtNum: fmtNum, money: money };
+    module.exports = { houseClean: houseClean, SERVICES: SERVICES, FREQ: FREQ, ADDONS: ADDONS, IVA_RATE: IVA_RATE, ivaAmount: ivaAmount, isEs: isEs, fmtNum: fmtNum, money: money };
   }
   if (typeof window !== "undefined") {
     window.QuoteloomCalc = window.QuoteloomCalc || {};
@@ -118,15 +135,25 @@
   function val(id) { return document.getElementById(id).value; }
   function num(id) { return scaled(document.getElementById(id)); }
 
+  function pageCatalog() {
+    // Opt-in rate table for the ES/MXN page. Absent on the EN calculator.
+    var el = document.getElementById("hc-catalog");
+    if (!el) return null;
+    try { return JSON.parse(el.textContent); } catch (e) { return null; }
+  }
+
   function run() {
-    var r = houseClean({
+    var cat = pageCatalog();
+    var payload = {
       service: val("service"), method: val("method"), freq: val("freq"),
       sqft: num("sqft"), beds: num("beds"), baths: num("baths"),
       addons: [num("oven"), num("fridge"), num("windows"), num("laundry")],
       miles: num("miles"), discountPct: num("discountPct"), wage: num("wage"),
       crew: num("crew"), driveMin: num("driveMin"), cpm: num("cpm"),
       targetPct: num("targetPct"), fixedCost: 0
-    });
+    };
+    if (cat) payload.catalog = cat;
+    var r = houseClean(payload);
     document.getElementById("o-quoted").textContent = money(r.quoted);
     document.getElementById("o-onsite").textContent = fmtNum(r.onsite, 2) + " h";
     document.getElementById("o-labor").textContent = money(r.labor);
@@ -137,6 +164,19 @@
     document.getElementById("o-margin").textContent = fmtNum(r.margin * 100, 1) + "%";
     document.getElementById("o-min").textContent = r.minPrice === null ? t("na") : money(r.minPrice);
     document.getElementById("o-status").textContent = r.quoted <= 0 ? t("enterJob") : (r.meetsTarget ? t("meets") : t("below"));
+    // IVA 16% is opt-in: only runs when the ES page's toggle and output nodes exist.
+    var ivaEl = document.getElementById("iva");
+    var oIva = document.getElementById("o-iva");
+    var oTotal = document.getElementById("o-total");
+    if (ivaEl && oIva && oTotal) {
+      var iva = ivaAmount(r.quoted, ivaEl.checked);
+      oIva.textContent = money(iva);
+      oTotal.textContent = money(r.quoted + iva);
+      var ivaRow = document.getElementById("iva-row");
+      var totalRow = document.getElementById("total-row");
+      if (ivaRow) ivaRow.hidden = !ivaEl.checked;
+      if (totalRow) totalRow.hidden = !ivaEl.checked;
+    }
   }
 
   document.addEventListener("DOMContentLoaded", function () {
@@ -146,6 +186,11 @@
       el.addEventListener("input", run);
       el.addEventListener("change", run);
     });
+    var ivaEl = document.getElementById("iva");
+    if (ivaEl) {
+      ivaEl.addEventListener("change", run);
+      ivaEl.addEventListener("input", run);
+    }
     run();
   });
 })();

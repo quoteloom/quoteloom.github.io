@@ -85,7 +85,7 @@ Site pages for the paid workbooks and Notion templates. Some calculators also ha
 Spanish-language pages (español de México). Paid checkout and most workbooks stay in English.
 
 - [Herramientas en español](https://quoteloom.github.io/es/index.html.md): Index of Quoteloom tools that have a Spanish-language page.
-- [¿Cuánto cobrar por limpieza de casas? Cotizador gratis](https://quoteloom.github.io/es/house-cleaning-price-calculator/index.html.md): Calculadora gratuita para cotizar limpieza de casas: estándar, profunda o de entrada/salida, por pie cuadrado, por recámaras o por hora.
+- [¿Cuánto cobrar por limpieza de casas? Cotizador gratis](https://quoteloom.github.io/es/house-cleaning-price-calculator/index.html.md): Calculadora gratuita para cotizar limpieza de casas en MXN: estándar, profunda o de entrada/salida, por m², por recámaras o por hora, con IVA 16% opcional.
 - [¿Cuánto cobrar por lavado a presión? Cotizador gratis](https://quoteloom.github.io/es/pressure-washing-price-calculator/index.html.md): Calculadora gratuita para cotizar lavado a presión e hidrolavado: casa, entrada, deck, techo y canaletas.
 - [Calculadora Airbnb gratis: ingresos, ganancia y rentabilidad](https://quoteloom.github.io/es/airbnb-profit-calculator/index.html.md): Calculadora Airbnb gratis: ingresos, ganancia y rentabilidad de rentas de corta estancia.
 - [Checklist de limpieza para Airbnb en español (PDF imprimible gratis)](https://quoteloom.github.io/es/rental-turnover-checklist/index.html.md): Checklist de limpieza para Airbnb en español, imprimible y gratis, con un PDF de una página para descargar.
