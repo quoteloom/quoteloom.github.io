@@ -132,6 +132,7 @@ The Home Services Business Kit includes the pressure washing, house cleaning and
 
 ## Related guides
 
+- [How to price a house wash (soft wash vs pressure washing)](https://quoteloom.github.io/guides/how-to-price-house-washing/)
 - [How much to charge for pressure washing (2026 pricing guide)](https://quoteloom.github.io/guides/how-much-to-charge-for-pressure-washing/)
 - [How to price driveway and concrete cleaning](https://quoteloom.github.io/guides/how-to-price-driveway-concrete-cleaning/)
 - [How to bid residential and commercial window cleaning](https://quoteloom.github.io/guides/how-to-bid-window-cleaning/)

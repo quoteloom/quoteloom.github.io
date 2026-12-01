@@ -412,6 +412,12 @@ A method for measuring the surface you will clean, applying your own rate and mi
 
 [Read the guide](https://quoteloom.github.io/guides/pressure-washing-price-per-square-foot/)
 
+### How to price a house wash
+
+Price a house wash from measured wall area, not the listing’s living area, and see what siding makers say about soft wash vs pressure.
+
+[Read the guide](https://quoteloom.github.io/guides/how-to-price-house-washing/)
+
 ### How to price house cleaning jobs
 
 Price a visit by the room, the square foot or the hour, apply a frequency discount, and check paid time and travel against your target margin.

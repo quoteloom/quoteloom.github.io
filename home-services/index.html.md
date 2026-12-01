@@ -106,6 +106,10 @@ Build a quote from surface size, a minimum charge, labor, chemicals and mileage.
 
 Measure the surface you will clean, apply your rate and minimum, and know when square foot is the wrong unit.
 
+### [How to price a house wash](https://quoteloom.github.io/guides/how-to-price-house-washing/)
+
+Price from measured wall area, not listed living area, and follow the siding maker on soft wash vs pressure.
+
 ### [How to price roof soft washing](https://quoteloom.github.io/guides/how-to-price-roof-soft-washing/)
 
 Measure the roof along the slope, price per square foot with pitch and material adjustments, and when not to use high pressure.
