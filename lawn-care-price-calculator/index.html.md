@@ -50,6 +50,57 @@ Target check—
 
 Example: a quarter-acre lot on an 8-month contract with a 5% package discount. Trip count for travel is the highest visit count among the services (mowing, in the example). This page leaves out allocated monthly overhead, which the spreadsheet includes.
 
+## Christmas light installation quote (optional seasonal module)
+
+Many lawn crews hang lights once mowing stops. Measure the roofline, choose labor-only or lights-included, add trees and bushes, apply your job minimum, and decide whether January take-down and storage are billed as their own lines. This module does not change the lawn contract calculator above.
+
+**Every rate below is a PLACEHOLDER, not a market rate.** The 150-foot roofline, the per-foot rates, the add-on prices, the minimum, take-down and storage prices, hours and lights cost are example numbers so the form works. Replace each one with your own. The guide [How to price Christmas light installation](https://quoteloom.github.io/guides/how-to-price-christmas-light-installation/) links the published ranges so you can see what others report.
+
+Roofline to light (feet) - EXAMPLE measurement
+Whose lights go up?
+Labor onlyLights included
+Labor-only rate per foot ($) - PLACEHOLDER, set yours
+Lights-included rate per foot ($) - PLACEHOLDER, set yours
+Trees to wrap or light
+Price per tree ($) - PLACEHOLDER, set yours
+Bushes or shrubs
+Price per bush ($) - PLACEHOLDER, set yours
+Job minimum ($) - PLACEHOLDER, set yours
+January take-down billed?
+YesNo
+Take-down price ($) - PLACEHOLDER, set yours
+Off-season storage billed?
+NoYes
+Storage price ($) - PLACEHOLDER, set yours
+Install hours on site - PLACEHOLDER
+Take-down hours on site - PLACEHOLDER
+Crew size
+Labor cost per worker-hour ($)
+Your cost of lights per foot ($, lights-included only) - PLACEHOLDER
+Target margin (%)
+
+Install price (roofline + add-ons, minimum applied)—
+
+Tree and bush add-ons (included above)—
+
+January take-down—
+
+Storage—
+
+Total quote—
+
+Your cost (labor + lights)—
+
+Profit—
+
+Margin—
+
+Total needed for target margin—
+
+Target check—
+
+How it is calculated: install price = the larger of (roofline feet × the rate for labor-only or lights-included + trees × tree price + bushes × bush price) and your job minimum. Take-down and storage are added after the minimum, only when set to Yes. Your cost = (install hours + take-down hours if billed) × crew × labor cost per worker-hour, plus roofline feet × your lights cost if lights are included. Total needed for target margin = cost / (1 − target margin). A planning aid, not a bid for a particular house: measure the roofline before you commit to a number.
+
 ## How to price lawn care and seasonal contracts
 
 Convert the lot to square feet if you think in acres (one acre = 43,560 sq ft). Price each service as the greater of (square feet / 1,000 × your price per 1,000 sq ft) and your minimum for that stop, then multiply by the number of visits. A small yard can still take a full setup, which is why a minimum matters.

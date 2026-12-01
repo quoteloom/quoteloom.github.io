@@ -472,6 +472,12 @@ Price each visit from lot size, turn the season into a monthly contract, and che
 
 [Read the guide](https://quoteloom.github.io/guides/how-to-price-lawn-care-jobs/)
 
+### How to price Christmas light installation
+
+Price a light job from measured roofline, labor only or lights included, with tree and bush add-ons, a job minimum, take-down and storage.
+
+[Read the guide](https://quoteloom.github.io/guides/how-to-price-christmas-light-installation/)
+
 ### Rental property cash flow and cap rate
 
 Build NOI, cash flow, cap rate and cash-on-cash from rent, vacancy, expenses and the mortgage. Educational estimate, not financial advice.

@@ -140,6 +140,12 @@ Price each application from your own product, labor and drive costs, apply a mar
 
 [Read the guide](https://quoteloom.github.io/guides/how-to-price-lawn-fertilization/)
 
+### [How to price Christmas light installation](https://quoteloom.github.io/guides/how-to-price-christmas-light-installation/)
+
+Price a light job from measured roofline: labor only or lights included, tree and bush add-ons, a job minimum, January take-down and storage. Placeholder rates, not market rates.
+
+[Read the guide](https://quoteloom.github.io/guides/how-to-price-christmas-light-installation/)
+
 ### [How to calculate rental property cash flow and cap rate](https://quoteloom.github.io/guides/rental-property-cash-flow/)
 
 Build NOI, cash flow, cap rate and cash-on-cash from rent, vacancy, expenses and the mortgage, with a fully worked example. Not financial advice.

@@ -74,6 +74,7 @@ You can run the same inputs on the Fert Programs tab of the [lawn care workbook]
 - [Free quote and scope gap checker](https://quoteloom.github.io/quote-checker/) — a checklist of missing terms and a comparison to your own floor price.
 - [Home services calculators, guides and workbooks](https://quoteloom.github.io/home-services/) — the hub for this trade and the others.
 - [How to price lawn care and seasonal mowing contracts](https://quoteloom.github.io/guides/how-to-price-lawn-care-jobs/) — the companion guide for the mowing contract, not the fertilization program.
+- [How to price Christmas light installation](https://quoteloom.github.io/guides/how-to-price-christmas-light-installation/) — a separate winter job with its own pricing method.
 
 ## Sources
 

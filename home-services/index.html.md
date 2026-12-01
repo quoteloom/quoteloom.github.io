@@ -126,6 +126,10 @@ Price each visit from lot size, turn the season into a monthly contract, and che
 
 Price each application from your product, labor and drive costs, then an annual program price and a monthly installment from your own numbers.
 
+### [How to price Christmas light installation](https://quoteloom.github.io/guides/how-to-price-christmas-light-installation/)
+
+Measure the roofline, choose labor only or lights included, add trees and bushes, set a minimum, and decide how to bill take-down and storage.
+
 ### [How to bid residential and commercial window cleaning](https://quoteloom.github.io/guides/how-to-bid-window-cleaning/)
 
 Price glass per window, pane, hour or square foot, and add screens, tracks, hard water and height.

@@ -62,12 +62,43 @@
     };
   }
 
+  // Optional Christmas light installation module (separate from lawnCare, which is unchanged).
+  // Every rate is a placeholder the user sets; none is a market rate.
+  function christmasLights(v) {
+    function n(x) { x = +x; return isFinite(x) ? x : 0; }
+    var ft = n(v.roofFt);
+    var lightsIncluded = v.mode === "Lights included";
+    var rate = lightsIncluded ? n(v.rateLights) : n(v.rateLabor);
+    var base = ft * rate;
+    var addons = n(v.trees) * n(v.treePrice) + n(v.bushes) * n(v.bushPrice);
+    var before = base + addons;
+    var install = before > 0 ? Math.max(before, n(v.minimum)) : 0;
+    var takedownOn = v.takedown === "Yes", storageOn = v.storage === "Yes";
+    var takedown = takedownOn ? n(v.takedownPrice) : 0;
+    var storage = storageOn ? n(v.storagePrice) : 0;
+    var total = install + takedown + storage;
+    var lightsCost = lightsIncluded ? ft * n(v.lightsCostFt) : 0;
+    var hours = n(v.installHours) + (takedownOn ? n(v.takedownHours) : 0);
+    var labor = hours * n(v.crew) * n(v.wage);
+    var cost = lightsCost + labor;
+    var profit = total - cost;
+    var target = Math.min(Math.max(n(v.targetPct) / 100, 0), 0.99);
+    return {
+      rate: rate, base: base, addons: addons, installBeforeMin: before, install: install,
+      takedown: takedown, storage: storage, total: total,
+      lightsCost: lightsCost, hours: hours, labor: labor, cost: cost, profit: profit,
+      margin: total > 0 ? profit / total : 0,
+      minPrice: cost / (1 - target),
+      meetsTarget: total > 0 && profit / total >= target
+    };
+  }
+
   if (typeof module !== "undefined" && module.exports) {
-    module.exports = { lawnCare: lawnCare, SERVICES: SERVICES, SQFT_PER_ACRE: SQFT_PER_ACRE };
+    module.exports = { lawnCare: lawnCare, christmasLights: christmasLights, SERVICES: SERVICES, SQFT_PER_ACRE: SQFT_PER_ACRE };
   }
   if (typeof window !== "undefined") {
     window.QuoteloomCalc = window.QuoteloomCalc || {};
-    var api = { lawnCare: lawnCare, LC_SERVICES: SERVICES, SQFT_PER_ACRE: SQFT_PER_ACRE };
+    var api = { lawnCare: lawnCare, christmasLights: christmasLights, LC_SERVICES: SERVICES, SQFT_PER_ACRE: SQFT_PER_ACRE };
     for (var k in api) window.QuoteloomCalc[k] = api[k];
   }
   if (typeof document === "undefined") return;
@@ -100,6 +131,28 @@
     document.getElementById("o-status").textContent = r.contract <= 0 ? "Enter a lot and visits" : (r.meetsTarget ? "Meets target margin" : "Below target margin");
   }
 
+  var xmIds = ["xm-ft", "xm-mode", "xm-rate-labor", "xm-rate-lights", "xm-trees", "xm-tree-price", "xm-bushes", "xm-bush-price", "xm-min",
+    "xm-takedown", "xm-takedown-price", "xm-storage", "xm-storage-price", "xm-hours", "xm-td-hours", "xm-crew", "xm-wage", "xm-lights-cost", "xm-target"];
+  function runXmas() {
+    var r = christmasLights({
+      roofFt: num("xm-ft"), mode: val("xm-mode"), rateLabor: num("xm-rate-labor"), rateLights: num("xm-rate-lights"),
+      trees: num("xm-trees"), treePrice: num("xm-tree-price"), bushes: num("xm-bushes"), bushPrice: num("xm-bush-price"),
+      minimum: num("xm-min"), takedown: val("xm-takedown"), takedownPrice: num("xm-takedown-price"),
+      storage: val("xm-storage"), storagePrice: num("xm-storage-price"), installHours: num("xm-hours"), takedownHours: num("xm-td-hours"),
+      crew: num("xm-crew"), wage: num("xm-wage"), lightsCostFt: num("xm-lights-cost"), targetPct: num("xm-target")
+    });
+    document.getElementById("o-xm-install").textContent = money(r.install);
+    document.getElementById("o-xm-addons").textContent = money(r.addons);
+    document.getElementById("o-xm-takedown").textContent = money(r.takedown);
+    document.getElementById("o-xm-storage").textContent = money(r.storage);
+    document.getElementById("o-xm-total").textContent = money(r.total);
+    document.getElementById("o-xm-cost").textContent = money(r.cost);
+    document.getElementById("o-xm-profit").textContent = money(r.profit);
+    document.getElementById("o-xm-margin").textContent = (r.margin * 100).toFixed(1) + "%";
+    document.getElementById("o-xm-min").textContent = money(r.minPrice);
+    document.getElementById("o-xm-status").textContent = r.total <= 0 ? "Enter a roofline" : (r.meetsTarget ? "Meets target margin" : "Below target margin");
+  }
+
   document.addEventListener("DOMContentLoaded", function () {
     if (!document.getElementById("size")) return; // calculator form not on this page (e.g. the quote maker)
     ids.forEach(function (id) {
@@ -108,5 +161,13 @@
       el.addEventListener("change", run);
     });
     run();
+    if (document.getElementById("xm-ft")) { // optional Christmas lights module
+      xmIds.forEach(function (id) {
+        var el = document.getElementById(id);
+        el.addEventListener("input", runXmas);
+        el.addEventListener("change", runXmas);
+      });
+      runXmas();
+    }
   });
 })();

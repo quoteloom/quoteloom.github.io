@@ -78,6 +78,54 @@
  </div>
 </div></section>
 
+<section id="christmas-lights"><div class="wrap">
+ <h2>Christmas light installation quote (optional seasonal module)</h2>
+ <p>Many lawn crews hang lights once mowing stops. Measure the roofline, choose labor-only or lights-included, add trees and bushes, apply your job minimum, and decide whether January take-down and storage are billed as their own lines. This module does not change the lawn contract calculator above.</p>
+ <p class="note"><b>Every rate below is a PLACEHOLDER, not a market rate.</b> The 150-foot roofline, the per-foot rates, the add-on prices, the minimum, take-down and storage prices, hours and lights cost are example numbers so the form works. Replace each one with your own. The guide <a href="/guides/how-to-price-christmas-light-installation/">How to price Christmas light installation</a> links the published ranges so you can see what others report.</p>
+ <div class="calc">
+  <div class="fields">
+   <label>Roofline to light (feet) - EXAMPLE measurement<input id="xm-ft" type="number" inputmode="decimal" value="150" min="0" step="1"></label>
+   <label>Whose lights go up?
+    <select id="xm-mode"><option selected>Labor only</option><option>Lights included</option></select>
+   </label>
+   <label>Labor-only rate per foot ($) - PLACEHOLDER, set yours<input id="xm-rate-labor" type="number" inputmode="decimal" value="3" min="0" step="0.25"></label>
+   <label>Lights-included rate per foot ($) - PLACEHOLDER, set yours<input id="xm-rate-lights" type="number" inputmode="decimal" value="6" min="0" step="0.25"></label>
+   <label>Trees to wrap or light<input id="xm-trees" type="number" inputmode="decimal" value="2" min="0" step="1"></label>
+   <label>Price per tree ($) - PLACEHOLDER, set yours<input id="xm-tree-price" type="number" inputmode="decimal" value="100" min="0" step="5"></label>
+   <label>Bushes or shrubs<input id="xm-bushes" type="number" inputmode="decimal" value="4" min="0" step="1"></label>
+   <label>Price per bush ($) - PLACEHOLDER, set yours<input id="xm-bush-price" type="number" inputmode="decimal" value="15" min="0" step="1"></label>
+   <label>Job minimum ($) - PLACEHOLDER, set yours<input id="xm-min" type="number" inputmode="decimal" value="400" min="0" step="25"></label>
+   <label>January take-down billed?
+    <select id="xm-takedown"><option selected>Yes</option><option>No</option></select>
+   </label>
+   <label>Take-down price ($) - PLACEHOLDER, set yours<input id="xm-takedown-price" type="number" inputmode="decimal" value="150" min="0" step="5"></label>
+   <label>Off-season storage billed?
+    <select id="xm-storage"><option selected>No</option><option>Yes</option></select>
+   </label>
+   <label>Storage price ($) - PLACEHOLDER, set yours<input id="xm-storage-price" type="number" inputmode="decimal" value="75" min="0" step="5"></label>
+   <label>Install hours on site - PLACEHOLDER<input id="xm-hours" type="number" inputmode="decimal" value="6" min="0" step="0.5"></label>
+   <label>Take-down hours on site - PLACEHOLDER<input id="xm-td-hours" type="number" inputmode="decimal" value="3" min="0" step="0.5"></label>
+   <label>Crew size<input id="xm-crew" type="number" inputmode="decimal" value="2" min="0" step="1"></label>
+   <label>Labor cost per worker-hour ($)<input id="xm-wage" type="number" inputmode="decimal" value="20" min="0" step="0.5"></label>
+   <label>Your cost of lights per foot ($, lights-included only) - PLACEHOLDER<input id="xm-lights-cost" type="number" inputmode="decimal" value="1.5" min="0" step="0.05"></label>
+   <label>Target margin (%)<input id="xm-target" type="number" inputmode="decimal" value="30" min="0" step="1"></label>
+  </div>
+  <div class="results" aria-live="polite">
+   <div><span>Install price (roofline + add-ons, minimum applied)</span><strong id="o-xm-install">-</strong></div>
+   <div><span>Tree and bush add-ons (included above)</span><strong id="o-xm-addons">-</strong></div>
+   <div><span>January take-down</span><strong id="o-xm-takedown">-</strong></div>
+   <div><span>Storage</span><strong id="o-xm-storage">-</strong></div>
+   <div><span>Total quote</span><strong id="o-xm-total">-</strong></div>
+   <div><span>Your cost (labor + lights)</span><strong id="o-xm-cost">-</strong></div>
+   <div><span>Profit</span><strong id="o-xm-profit">-</strong></div>
+   <div><span>Margin</span><strong id="o-xm-margin">-</strong></div>
+   <div><span>Total needed for target margin</span><strong id="o-xm-min">-</strong></div>
+   <div><span>Target check</span><strong id="o-xm-status">-</strong></div>
+  </div>
+  <p class="note">How it is calculated: install price = the larger of (roofline feet &times; the rate for labor-only or lights-included + trees &times; tree price + bushes &times; bush price) and your job minimum. Take-down and storage are added after the minimum, only when set to Yes. Your cost = (install hours + take-down hours if billed) &times; crew &times; labor cost per worker-hour, plus roofline feet &times; your lights cost if lights are included. Total needed for target margin = cost / (1 &minus; target margin). A planning aid, not a bid for a particular house: measure the roofline before you commit to a number.</p>
+ </div>
+</div></section>
+
 <section><div class="wrap">
  <h2>How to price lawn care and seasonal contracts</h2>
  <p>Convert the lot to square feet if you think in acres (one acre = 43,560 sq ft). Price each service as the greater of (square feet / 1,000 &times; your price per 1,000 sq ft) and your minimum for that stop, then multiply by the number of visits. A small yard can still take a full setup, which is why a minimum matters.</p>
