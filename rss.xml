@@ -5,8 +5,15 @@
     <link>https://quoteloom.github.io/</link>
     <description>Guides and free calculators from Quoteloom. Planning tools, not financial, legal, insurance or tax advice.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 07:03:24 -0700</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 07:17:57 -0700</lastBuildDate>
     <atom:link href="https://quoteloom.github.io/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>¿Cuánto cobrar por limpieza de casas? Cotizador gratis</title>
+      <link>https://quoteloom.github.io/es/house-cleaning-price-calculator/</link>
+      <guid isPermaLink="true">https://quoteloom.github.io/es/house-cleaning-price-calculator/</guid>
+      <description>Calculadora gratuita para cotizar limpieza de casas en MXN: estándar, profunda o de entrada/salida, por m², por recámaras o por hora, con IVA 16% opcional. Ve mano de obra, insumos, traslado, ganancia y el precio mínimo para tu margen objetivo.</description>
+      <pubDate>Fri, 27 Nov 2026 17:37:33 -0700</pubDate>
+    </item>
     <item>
       <title>Owner-Operator Trucking: How to Calculate Cost Per Mile</title>
       <link>https://quoteloom.github.io/guides/how-to-calculate-trucking-cost-per-mile/</link>
@@ -24,13 +31,6 @@
       <pubDate>Sun, 22 Nov 2026 08:12:19 -0700</pubDate>
       <enclosure url="https://quoteloom.github.io/assets/pins/trucking-calc-01.png" length="85271" type="image/png" />
       <media:content url="https://quoteloom.github.io/assets/pins/trucking-calc-01.png" medium="image" type="image/png" />
-    </item>
-    <item>
-      <title>¿Cuánto cobrar por limpieza de casas? Cotizador gratis</title>
-      <link>https://quoteloom.github.io/es/house-cleaning-price-calculator/</link>
-      <guid isPermaLink="true">https://quoteloom.github.io/es/house-cleaning-price-calculator/</guid>
-      <description>Calculadora gratuita para cotizar limpieza de casas en MXN: estándar, profunda o de entrada/salida, por m², por recámaras o por hora, con IVA 16% opcional. Ve mano de obra, insumos, traslado, ganancia y el precio mínimo para tu margen objetivo.</description>
-      <pubDate>Fri, 27 Nov 2026 17:37:33 -0700</pubDate>
     </item>
     <item>
       <title>How Much to Charge for Pressure Washing (2026 Pricing Guide)</title>
