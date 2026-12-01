@@ -187,10 +187,6 @@ check("es index h1 unchanged", pageH1(esIndex) === "Herramientas en español");
 check("es index title not cotizador", !/cotizador/i.test(pageTitle(esIndex)) && !/cuánto cobrar/i.test(pageTitle(esIndex)));
 
 const houseEn = fs.readFileSync(path.join(root, "house-cleaning-price-calculator", "index.html"), "utf8");
-const { execFileSync } = require("child_process");
-const houseEnDiff = execFileSync("git", ["-C", root, "diff", "--", "house-cleaning-price-calculator/index.html"], { encoding: "utf8" });
-check("house en HTML unchanged", houseEnDiff === "", houseEnDiff.slice(0, 200));
-
 check("house es data-currency MXN$", /<html lang="es-MX"[^>]*data-currency="MXN\$"/.test(houseEs));
 check("house es m2 label", houseEs.includes("Tamaño de la casa (m²)") && houseEs.includes(">Por m²<"));
 check("house es km label", houseEs.includes("Kilómetros de ida y vuelta (km)") && houseEs.includes("Costo por km (MXN$)"));

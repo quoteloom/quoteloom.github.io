@@ -109,6 +109,7 @@ for (const file of pages) {
             check(`${ol} finite return window`, pol.returnPolicyCategory === "https://schema.org/MerchantReturnFiniteReturnWindow");
             check(`${ol} full refund and free return`, pol.refundType === "https://schema.org/FullRefund" && pol.returnFees === "https://schema.org/FreeReturn");
             check(`${ol} applicableCountry present`, typeof pol.applicableCountry === "string" && pol.applicableCountry.length === 2, pol.applicableCountry);
+            check(`${ol} has returnMethod`, pol.returnMethod === "https://schema.org/KeepProduct", pol.returnMethod);
           }
         } else {
           check(`${ol} does not invent a return policy`, pol == null, JSON.stringify(pol));
@@ -117,6 +118,48 @@ for (const file of pages) {
     }
   }
 }
+
+
+// Every MerchantReturnPolicy in site HTML must declare a returnMethod (GSC merchant listings).
+const { execFileSync } = require("child_process");
+function walkHtml(dir, acc = []) {
+  for (const ent of fs.readdirSync(dir, { withFileTypes: true })) {
+    if (ent.name === ".git") continue;
+    const fp = path.join(dir, ent.name);
+    if (ent.isDirectory()) walkHtml(fp, acc);
+    else if (ent.name.endsWith(".html")) acc.push(fp);
+  }
+  return acc;
+}
+let policiesSeen = 0;
+for (const file of walkHtml(root)) {
+  const html = fs.readFileSync(file, "utf8");
+  if (!html.includes("hasMerchantReturnPolicy") && !html.includes("MerchantReturnPolicy")) continue;
+  const blocks = [...html.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/gs)];
+  const rel = path.relative(root, file);
+  for (let i = 0; i < blocks.length; i++) {
+    let data;
+    try { data = JSON.parse(blocks[i][1]); }
+    catch (e) { check(`${rel} JSON-LD ${i} parses`, false, e.message); continue; }
+    check(`${rel} JSON-LD ${i} parses`, true);
+    const stack = [data];
+    while (stack.length) {
+      const o = stack.pop();
+      if (!o || typeof o !== "object") continue;
+      if (Array.isArray(o)) { stack.push(...o); continue; }
+      if (o["@type"] === "MerchantReturnPolicy" || o.returnPolicyCategory) {
+        policiesSeen++;
+        const method = o.returnMethod;
+        check(`${rel} policy has returnMethod`, typeof method === "string" && method.length > 0, method);
+        check(`${rel} returnMethod is KeepProduct`, method === "https://schema.org/KeepProduct", method);
+      }
+      for (const v of Object.values(o)) {
+        if (v && typeof v === "object") stack.push(v);
+      }
+    }
+  }
+}
+check("found MerchantReturnPolicy blocks", policiesSeen >= 14, policiesSeen);
 
 check("found Product JSON-LD", productCount >= 30, productCount);
 check("found Offers with shipping", offerCount >= 30, offerCount);
