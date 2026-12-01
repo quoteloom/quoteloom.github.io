@@ -114,6 +114,7 @@ You can run this exact example — or substitute your own sizes and rates — in
 
 ## Related guides
 
+- [How to price pressure washing and power washing per square foot](https://quoteloom.github.io/guides/pressure-washing-price-per-square-foot/)
 - [How to price driveway and concrete cleaning](https://quoteloom.github.io/guides/how-to-price-driveway-concrete-cleaning/)
 - [How to write a house cleaning or pressure washing quote](https://quoteloom.github.io/guides/how-to-write-a-cleaning-quote/)
 - [How to compare a finished job with the quote you sent](https://quoteloom.github.io/guides/how-to-compare-quoted-vs-actual-job-cost/)

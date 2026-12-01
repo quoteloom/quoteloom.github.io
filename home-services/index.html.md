@@ -102,6 +102,10 @@ Put scope, line items, exclusions and a validity date on the quote, with worked 
 
 Build a quote from surface size, a minimum charge, labor, chemicals and mileage.
 
+### [How to price pressure washing per square foot](https://quoteloom.github.io/guides/pressure-washing-price-per-square-foot/)
+
+Measure the surface you will clean, apply your rate and minimum, and know when square foot is the wrong unit.
+
 ### [How to price roof soft washing](https://quoteloom.github.io/guides/how-to-price-roof-soft-washing/)
 
 Measure the roof along the slope, price per square foot with pitch and material adjustments, and when not to use high pressure.

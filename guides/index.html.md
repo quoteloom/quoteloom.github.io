@@ -110,6 +110,12 @@ A cost-based way to quote house washes, driveways and gutters, plus the 2026 ran
 
 [Read the guide](https://quoteloom.github.io/guides/how-much-to-charge-for-pressure-washing/)
 
+### [How to price pressure washing (power washing) per square foot](https://quoteloom.github.io/guides/pressure-washing-price-per-square-foot/)
+
+A method for measuring the surface you will clean, applying your own rate and minimum, and knowing when square foot is the wrong unit.
+
+[Read the guide](https://quoteloom.github.io/guides/pressure-washing-price-per-square-foot/)
+
 ### [How to price house cleaning jobs](https://quoteloom.github.io/guides/how-to-price-house-cleaning-jobs/)
 
 Flat rate, rooms, square foot or hourly — then check the quote against paid time and travel.

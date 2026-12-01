@@ -406,6 +406,12 @@ Build a quote from surface size, a minimum charge, labor, chemicals and mileage,
 
 [Read the guide](https://quoteloom.github.io/guides/how-much-to-charge-for-pressure-washing/)
 
+### How to price pressure washing per square foot
+
+A method for measuring the surface you will clean, applying your own rate and minimum, and knowing when square foot is the wrong unit.
+
+[Read the guide](https://quoteloom.github.io/guides/pressure-washing-price-per-square-foot/)
+
 ### How to price house cleaning jobs
 
 Price a visit by the room, the square foot or the hour, apply a frequency discount, and check paid time and travel against your target margin.
