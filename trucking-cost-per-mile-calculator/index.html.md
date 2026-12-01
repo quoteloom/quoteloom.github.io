@@ -64,7 +64,7 @@ Example values shown; use your own. This page applies your average tolls per mil
 
 ## Need two scenarios, factoring or a flat-rate load?
 
-The Quoteloom **Trucking Cost-Per-Mile & Load Profit Calculator** spreadsheet lets you compare two scenarios side by side, enter tire-set cost and life, pay a driver per mile, as a percent of revenue or on an annual salary, include factoring, and price up to three loads at a per-mile or flat rate with trip-specific tolls.
+The Quoteloom **Trucking Cost-Per-Mile & Load Profit Calculator** spreadsheet lets you compare two scenarios side by side, enter tire-set cost and life, pay a driver per mile, as a percent of revenue or on an annual salary, include factoring, and price up to three loads at a per-mile or flat rate with trip-specific tolls, and estimate detention pay from the arrival and departure (or known wait), free time, rate, increment and rounding you enter.
 
 [Get the trucking cost-per-mile calculator: US$15](https://quoteloom.gumroad.com/l/trucking-cost-per-mile-calculator)
 
@@ -90,7 +90,7 @@ A solo owner-operator can leave driver pay at $0 and treat the calculator’s pr
 
 ### What is on this page versus the spreadsheet?
 
-This free calculator uses one set of annual costs, average tolls per mile, per-mile driver pay and one load with a per-mile rate. The Quoteloom spreadsheet adds two scenarios side by side, tire-set cost and life, percent-of-revenue or salary driver pay, factoring, flat-rate loads, trip-specific tolls and an annual profit view.
+This free calculator uses one set of annual costs, average tolls per mile, per-mile driver pay and one load with a per-mile rate. The Quoteloom spreadsheet adds two scenarios side by side, tire-set cost and life, percent-of-revenue or salary driver pay, factoring, flat-rate loads, trip-specific tolls and an annual profit view, and a Detention pay tab that estimates billable wait and detention pay from the times, free time, rate, increment and rounding you enter (estimate only; it does not determine whether detention is owed).
 
 ### Is this financial advice?
 

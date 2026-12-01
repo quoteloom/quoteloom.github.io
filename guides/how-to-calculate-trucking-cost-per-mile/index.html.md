@@ -88,7 +88,7 @@ The example load is 580 trip miles. Revenue = 500 × $2.40 = $1,200. Load cost =
 
 ## What to do with the number
 
-Cost per mile is a floor for planning, not a freight-rate quote. A load still has to clear that floor after deadhead and after any factoring or broker fee you actually pay (those percentage fees are in the spreadsheet, not on the free page). The model also leaves out income taxes, depreciation, fuel-tax credits and unpaid detention. If you collect a fuel surcharge, fold it into the rate you type and use a fuel price that matches the same period.
+Cost per mile is a floor for planning, not a freight-rate quote. A load still has to clear that floor after deadhead and after any factoring or broker fee you actually pay (those percentage fees are in the spreadsheet, not on the free page). Both the free calculator and the spreadsheet leave out income taxes, depreciation and fuel-tax credits. The free calculator also leaves out unpaid detention; the spreadsheet has a Detention pay tab that estimates billable wait from the times, free time, rate, increment and rounding you enter (estimate only; it does not determine whether detention is owed). If you collect a fuel surcharge, fold it into the rate you type and use a fuel price that matches the same period.
 
 Open the [free calculator](https://quoteloom.github.io/trucking-cost-per-mile-calculator/), replace the example with your books, IFTA miles and a real pump price, and run the next load both ways: as tendered, and at the break-even loaded rate. If you want two scenarios on one sheet, trip-level tolls, a flat rate, or factoring, the Quoteloom spreadsheet is built for that.
 
