@@ -5,8 +5,26 @@
     <link>https://quoteloom.github.io/</link>
     <description>Guides and free calculators from Quoteloom. Planning tools, not financial, legal, insurance or tax advice.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 16:48:58 -0700</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 07:03:24 -0700</lastBuildDate>
     <atom:link href="https://quoteloom.github.io/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Owner-Operator Trucking: How to Calculate Cost Per Mile</title>
+      <link>https://quoteloom.github.io/guides/how-to-calculate-trucking-cost-per-mile/</link>
+      <guid isPermaLink="true">https://quoteloom.github.io/guides/how-to-calculate-trucking-cost-per-mile/</guid>
+      <description>How to calculate trucking cost per mile from fixed and variable costs, fuel and deadhead, with a worked example and 2025–2026 figures from ATRI, EIA and BLS. Educational estimate; not financial advice.</description>
+      <pubDate>Sun, 22 Nov 2026 08:12:19 -0700</pubDate>
+      <enclosure url="https://quoteloom.github.io/assets/pins/trucking-guide-01.png" length="80499" type="image/png" />
+      <media:content url="https://quoteloom.github.io/assets/pins/trucking-guide-01.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>Free Trucking Cost-Per-Mile &amp; Load Profit Calculator</title>
+      <link>https://quoteloom.github.io/trucking-cost-per-mile-calculator/</link>
+      <guid isPermaLink="true">https://quoteloom.github.io/trucking-cost-per-mile-calculator/</guid>
+      <description>Free owner-operator trucking calculator: enter fixed costs, fuel price and MPG, maintenance, tires and a load to see cost per mile, break-even rate and load profit after deadhead. No signup, runs in your browser.</description>
+      <pubDate>Sun, 22 Nov 2026 08:12:19 -0700</pubDate>
+      <enclosure url="https://quoteloom.github.io/assets/pins/trucking-calc-01.png" length="85271" type="image/png" />
+      <media:content url="https://quoteloom.github.io/assets/pins/trucking-calc-01.png" medium="image" type="image/png" />
+    </item>
     <item>
       <title>¿Cuánto cobrar por limpieza de casas? Cotizador gratis</title>
       <link>https://quoteloom.github.io/es/house-cleaning-price-calculator/</link>
@@ -88,15 +106,6 @@
       <pubDate>Mon, 23 Nov 2026 08:41:56 -0700</pubDate>
       <enclosure url="https://quoteloom.github.io/assets/pins/window-cleaning-guide-01.png" length="88270" type="image/png" />
       <media:content url="https://quoteloom.github.io/assets/pins/window-cleaning-guide-01.png" medium="image" type="image/png" />
-    </item>
-    <item>
-      <title>Owner-Operator Trucking: How to Calculate Cost Per Mile</title>
-      <link>https://quoteloom.github.io/guides/how-to-calculate-trucking-cost-per-mile/</link>
-      <guid isPermaLink="true">https://quoteloom.github.io/guides/how-to-calculate-trucking-cost-per-mile/</guid>
-      <description>How to calculate trucking cost per mile from fixed and variable costs, fuel and deadhead, with a worked example and 2025–2026 figures from ATRI, EIA and BLS. Educational estimate; not financial advice.</description>
-      <pubDate>Sun, 22 Nov 2026 08:12:19 -0700</pubDate>
-      <enclosure url="https://quoteloom.github.io/assets/pins/trucking-guide-01.png" length="80499" type="image/png" />
-      <media:content url="https://quoteloom.github.io/assets/pins/trucking-guide-01.png" medium="image" type="image/png" />
     </item>
     <item>
       <title>How to check if a trucking load covers your cost after deadhead</title>
@@ -375,15 +384,6 @@
       <pubDate>Fri, 20 Nov 2026 18:40:34 -0700</pubDate>
       <enclosure url="https://quoteloom.github.io/assets/pins/rental-calc-01.png" length="91094" type="image/png" />
       <media:content url="https://quoteloom.github.io/assets/pins/rental-calc-01.png" medium="image" type="image/png" />
-    </item>
-    <item>
-      <title>Free Trucking Cost-Per-Mile &amp; Load Profit Calculator</title>
-      <link>https://quoteloom.github.io/trucking-cost-per-mile-calculator/</link>
-      <guid isPermaLink="true">https://quoteloom.github.io/trucking-cost-per-mile-calculator/</guid>
-      <description>Free owner-operator trucking calculator: enter fixed costs, fuel price and MPG, maintenance, tires and a load to see cost per mile, break-even rate and load profit after deadhead. No signup, runs in your browser.</description>
-      <pubDate>Sun, 22 Nov 2026 08:12:19 -0700</pubDate>
-      <enclosure url="https://quoteloom.github.io/assets/pins/trucking-calc-01.png" length="85271" type="image/png" />
-      <media:content url="https://quoteloom.github.io/assets/pins/trucking-calc-01.png" medium="image" type="image/png" />
     </item>
     <item>
       <title>Free Window Cleaning Quote &amp; Estimate Calculator</title>
