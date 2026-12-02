@@ -1,8 +1,8 @@
 Source: https://quoteloom.github.io/airbnb-profit-calculator/
 
-# Free Airbnb profit calculator for short-term rentals
+# Free Airbnb income and profit calculator for short-term rentals
 
-Enter an average nightly rate, occupancy, fees and your monthly housing payment to estimate annual cash flow, cash-on-cash return and the occupancy you would need to break even. No signup; everything runs in your browser and nothing is stored.
+Nightly rate × occupancy is the income starting point. This page then subtracts fees and costs to estimate cash flow, cash-on-cash return and the occupancy you would need to break even. No signup; everything runs in your browser and nothing is stored.
 
 Quoteloom is not affiliated with, endorsed by, or sponsored by Airbnb.
 
@@ -82,6 +82,10 @@ A free printable [vacation rental turnover checklist](https://quoteloom.github.i
 ### How do I estimate Airbnb or short-term rental profit?
 
 Start with the nightly rate and occupancy you actually expect, not a best-case month. Multiply occupied nights by the rate, add cleaning fees you charge guests, then subtract platform fees, lodging tax you remit, cleaning and supply costs, and your monthly housing payment, utilities and other fixed costs. The result is estimated cash flow, not a guarantee.
+
+### How do I calculate Airbnb income or revenue?
+
+Occupied nights are 365 times the occupancy you enter. Lodging is occupied nights times your nightly rate, and cleaning-fee bookings are stays times the guest cleaning fee you charge (stays equal occupied nights divided by average length of stay). That booking total is the income starting point. The calculator then subtracts platform and payment fees, lodging tax you remit, cleaning and supply costs, any co-host or manager percentage, and your monthly housing payment, utilities and other fixed costs. The result is estimated cash flow, not a tax figure and not a separate revenue line.
 
 ### What occupancy should I assume?
 

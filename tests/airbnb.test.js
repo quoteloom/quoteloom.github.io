@@ -23,8 +23,17 @@ function check(name, cond) {
 }
 const enCalc = read("airbnb-profit-calculator/index.html");
 const enList = read("rental-turnover-checklist/index.html");
-check("en calc title", /<title>Free Airbnb Profit Calculator: Cash Flow and Occupancy \| Quoteloom<\/title>/.test(enCalc));
-check("en calc h1", /<h1>Free Airbnb profit calculator for short-term rentals<\/h1>/.test(enCalc));
+check("en calc title", /<title>Free Airbnb Income and Profit Calculator \| Quoteloom<\/title>/.test(enCalc));
+check("en calc h1", /<h1>Free Airbnb income and profit calculator for short-term rentals<\/h1>/.test(enCalc));
+check("en calc og:title", enCalc.includes('content="Free Airbnb Income and Profit Calculator"'));
+check("en calc meta and og:description", enCalc.includes('content="Free Airbnb income and profit calculator. Enter nightly rate, occupancy and fees to see cash flow and break-even occupancy. No signup."') && (enCalc.match(/content="Free Airbnb income and profit calculator\. Enter nightly rate, occupancy and fees to see cash flow and break-even occupancy\. No signup."/g) || []).length >= 2);
+check("en calc intro starts with income starting point", /Nightly rate &times; occupancy is the income starting point/.test(enCalc) && /subtracts fees and costs to estimate cash flow/.test(enCalc));
+check("en calc income FAQ visible", /<h3>How do I calculate Airbnb income or revenue\?<\/h3>/.test(enCalc) && /The result is estimated cash flow, not a tax figure/.test(enCalc));
+const incomeFaq = enCalc.match(/<h3>How do I calculate Airbnb income or revenue\?<\/h3>\s*<p>([^<]*)<\/p>/);
+check("en calc income FAQ has no invented numbers", incomeFaq && !/\$\d/.test(incomeFaq[1]) && !/\b\d{2,}%/.test(incomeFaq[1]));
+const abFaq = [...enCalc.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/gs)].map((m) => JSON.parse(m[1])).find((d) => d["@type"] === "FAQPage");
+check("en calc income FAQ in FAQPage", abFaq && abFaq.mainEntity.some((q) => q.name === "How do I calculate Airbnb income or revenue?" && /estimated cash flow, not a tax figure/.test(q.acceptedAnswer.text) && !/\$\d/.test(q.acceptedAnswer.text)));
+check("en calc does not add a revenue output line", !/id="[^"]*revenue/i.test(enCalc));
 check("en calc not-affiliated line", enCalc.includes("Quoteloom is not affiliated with, endorsed by, or sponsored by Airbnb."));
 check("en calc platform default stays 15", /id="platform"[^>]*value="15"/.test(enCalc));
 check("en checklist title", /<title>Free Airbnb Cleaning Checklist for Turnovers \(Printable PDF\) \| Quoteloom<\/title>/.test(enList));

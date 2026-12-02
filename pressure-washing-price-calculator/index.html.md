@@ -45,7 +45,7 @@ Measure each surface (or use a site estimate you trust) and apply your price per
 
 Chemicals should follow the surface you are treating, and mileage should include the real round trip, not just the driveway. When the margin on the quote is below your target, raise the price to at least the “minimum price for target,” or decline the job. The example rates on this page are starting points from the Quoteloom workbook (house wash $0.20/sq ft with a $250 minimum, driveway $0.18 with a $150 minimum, deck $0.75 with a $200 minimum, roof soft wash $0.40 with a $400 minimum, gutters $1.50/linear ft with a $125 minimum). They are not market rates.
 
-Related guides: [how to price pressure washing per square foot](https://quoteloom.github.io/guides/pressure-washing-price-per-square-foot/) · [how to price a house wash](https://quoteloom.github.io/guides/how-to-price-house-washing/) · [how to price driveway and concrete cleaning](https://quoteloom.github.io/guides/how-to-price-driveway-concrete-cleaning/) · [how to price roof soft washing](https://quoteloom.github.io/guides/how-to-price-roof-soft-washing/).
+Related guides: [how to price pressure washing (power washing)](https://quoteloom.github.io/guides/how-much-to-charge-for-pressure-washing/) · [how to price pressure washing per square foot](https://quoteloom.github.io/guides/pressure-washing-price-per-square-foot/) · [how to price a house wash](https://quoteloom.github.io/guides/how-to-price-house-washing/) · [how to price driveway and concrete cleaning](https://quoteloom.github.io/guides/how-to-price-driveway-concrete-cleaning/) · [how to price roof soft washing](https://quoteloom.github.io/guides/how-to-price-roof-soft-washing/).
 
 ## How it's calculated
 
@@ -108,5 +108,9 @@ An estimate is an approximate price that can change if the job is different on s
 ### Is the price this calculator shows a firm quote?
 
 No. Treat it as a starting estimate until you have seen the job and agreed the scope. Once you are ready to offer a firm price, you can put those numbers on a quote. The Quote Maker's PDF prints as a QUOTE; it does not produce an estimate document.
+
+### What are typical pressure washing contractor rates?
+
+This calculator does not publish typical contractor rates or a market-rate table. You enter your own prices per unit, service minimums, labor, chemical and travel costs. For the method of setting those rates from your own numbers, see how to price pressure washing (power washing). [Read the 2027 pricing guide](https://quoteloom.github.io/guides/how-much-to-charge-for-pressure-washing/).
 
 Other free calculators: [window cleaning](https://quoteloom.github.io/window-cleaning-price-calculator/), [gutter cleaning](https://quoteloom.github.io/gutter-cleaning-price-calculator/), [house cleaning](https://quoteloom.github.io/house-cleaning-price-calculator/), [lawn care](https://quoteloom.github.io/lawn-care-price-calculator/), [rental cash flow](https://quoteloom.github.io/rental-calculator/), [Airbnb profit](https://quoteloom.github.io/airbnb-profit-calculator/), [trucking cost per mile](https://quoteloom.github.io/trucking-cost-per-mile-calculator/).

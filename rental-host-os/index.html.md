@@ -4,7 +4,7 @@ Notion template · one-time purchase
 
 # Airbnb and short-term rental Host OS for Notion
 
-A Notion workspace for short-term rental hosts and for people who also keep long-term rental properties: properties, guests and tenants, bookings, turnovers, expenses, maintenance, and a simple owner statement for a month.
+Airbnb and short-term rental hosts can use this Notion workspace, including if they also keep long-term rental properties: properties, guests and tenants, bookings, turnovers, expenses, maintenance, and a simple owner statement for a month.
 
 [Get Rental Host OS: US$29](https://quoteloom.gumroad.com/l/rental-host-os)
 
