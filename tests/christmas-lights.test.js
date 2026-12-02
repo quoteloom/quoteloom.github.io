@@ -52,13 +52,21 @@ r = christmasLights(Object.assign({}, D, { mode: "anything else" }));
 check("unknown mode behaves as labor only", near(r.rate, 3));
 check("christmasLights exported to window API source", /christmasLights: christmasLights/.test(read("assets/lawn-care.js")));
 
-// 3. Placeholder labeling; no market-rate claim; no paid-workbook claim.
+// 3. Placeholder labeling; no market-rate claim; paid workbook now includes the Christmas tab.
 const sec = html.slice(html.indexOf('<section id="christmas-lights">'), html.indexOf("</section>", html.indexOf('<section id="christmas-lights">')));
 check("module section present", sec.length > 500);
 for (const id of ["xm-rate-labor", "xm-rate-lights", "xm-tree-price", "xm-bush-price", "xm-min", "xm-takedown-price", "xm-storage-price"])
   check(`label for ${id} says PLACEHOLDER`, new RegExp(`<label>[^<]*PLACEHOLDER[^<]*<input id="${id}"`).test(sec));
 check("section says not a market rate", /PLACEHOLDER, not a market rate/.test(sec));
-check("page does not claim paid workbook has the Christmas tab", !/(workbook|spreadsheet|\btab\b)[^.]{0,80}christmas|christmas[^.]{0,80}(workbook|spreadsheet|\btab\b)/i.test(html.replace(/<[^>]+>/g, " ")));
+check("paid blurb says US$12 workbook includes Christmas Lights tab (7 tabs)", /US\$12 workbook has 7 tabs, including a Christmas Lights tab/i.test(html));
+check("visible FAQ confirms the paid Christmas Lights tab", /Does the US\$12 workbook include a Christmas Lights tab\?/.test(html) && /paid Lawn Care Pricing/.test(html) && /has 7 tabs, including a Christmas Lights tab/.test(html));
+const lawnLds = [...html.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/gs)].map((m) => JSON.parse(m[1]));
+const lawnProd = lawnLds.find((d) => d["@type"] === "Product" && /Lawn Care/.test(d.name || ""));
+check("lawn Product JSON-LD still USD 12.00", lawnProd && lawnProd.offers && lawnProd.offers.price === "12.00" && lawnProd.offers.priceCurrency === "USD");
+check("lawn Product JSON-LD description mentions Christmas Lights tab and 7 tabs", lawnProd && /Christmas Lights tab/.test(lawnProd.description) && /7 tabs/.test(lawnProd.description));
+const lawnFaq = lawnLds.find((d) => d["@type"] === "FAQPage");
+check("FAQ JSON-LD includes the Christmas Lights tab question", lawnFaq && lawnFaq.mainEntity.some((q) => /Christmas Lights tab/.test(q.name) && /7 tabs/.test(q.acceptedAnswer.text)));
+check("buy button stays a static a.cta with data-buy", /<a class="cta" href="https:\/\/quoteloom.gumroad.com\/l\/lawn-care-calculator" data-buy="lawn-care"/.test(html));
 check("module links to the guide", sec.includes('href="/guides/how-to-price-christmas-light-installation/"'));
 
 // 4. Guide.
@@ -77,7 +85,12 @@ check("guide worked example numbers", ["$710.00", "$860.00", "$514.29", "$1,310.
 check("guide labels placeholders, not market rates", /not market rates/.test(g) && /placeholder/i.test(g));
 check("guide links to lawn calculator module", g.includes('href="/lawn-care-price-calculator/#christmas-lights"'));
 check("guide links to lawn guides", g.includes("/guides/how-to-price-lawn-care-jobs/") && g.includes("/guides/how-to-price-lawn-fertilization/"));
-check("guide has no Gumroad buy link and no paid-workbook claim", !/gumroad\.com|data-buy/i.test(g) && !/(workbook|spreadsheet)[^.]{0,80}christmas|christmas[^.]{0,80}(workbook|spreadsheet)/i.test(g.replace(/<[^>]+>/g, " ")));
+check("guide mentions US$12 workbook Christmas Lights tab (7 tabs)", /US\$12 lawn-care workbook includes a Christmas Lights tab \(7 tabs/.test(g));
+check("guide buy button is a static a.cta with data-buy=lawn-care", /<a class="cta" href="https:\/\/quoteloom.gumroad.com\/l\/lawn-care-calculator" data-buy="lawn-care"/.test(g));
+const home = read("index.html");
+const homeProd = [...home.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/gs)].map((m) => JSON.parse(m[1])).find((d) => d["@type"] === "Product" && /Lawn Care/.test(d.name || ""));
+check("homepage lawn Product JSON-LD still USD 12.00 and mentions the tab", homeProd && homeProd.offers.price === "12.00" && homeProd.offers.priceCurrency === "USD" && /Christmas Lights tab/.test(homeProd.description) && /7 tabs/.test(homeProd.description));
+check("homepage visible blurb mentions 7 tabs and Christmas Lights", /US\$12 workbook has 7 tabs, including a Fertilization/.test(home) && /Christmas Lights tab/.test(home));
 check("lawn guides link back", read("guides/how-to-price-lawn-care-jobs/index.html").includes("/guides/how-to-price-christmas-light-installation/") && read("guides/how-to-price-lawn-fertilization/index.html").includes("/guides/how-to-price-christmas-light-installation/"));
 for (const hub of ["guides/index.html", "home-services/index.html", "index.html"])
   check(`card on ${hub}`, read(hub).includes('href="/guides/how-to-price-christmas-light-installation/"'));

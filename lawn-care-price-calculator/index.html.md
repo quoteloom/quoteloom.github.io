@@ -125,7 +125,7 @@ The free [Quoteloom Quote Maker](https://quoteloom.github.io/quote-maker/) adds 
 
 ## Need editable rates, overhead and a job log?
 
-The Quoteloom **Lawn Care Pricing & Profit Calculator** spreadsheet lets you edit prices, minimums, production rates, materials and disposal fees for each service, allocate monthly overhead, and keep a job log plus a seasonal 12-month projection. A Fertilization & Treatment Programs tab prices a program from your own product cost, coverage, labor, drive time, overhead percentage, target margin and minimum charge, and shows the cost and price per application, the annual program price, a monthly installment and the profit per round and per year.
+The Quoteloom **Lawn Care Pricing & Profit Calculator** spreadsheet lets you edit prices, minimums, production rates, materials and disposal fees for each service, allocate monthly overhead, and keep a job log plus a seasonal 12-month projection. A Fertilization & Treatment Programs tab prices a program from your own product cost, coverage, labor, drive time, overhead percentage, target margin and minimum charge, and shows the cost and price per application, the annual program price, a monthly installment and the profit per round and per year. The US$12 workbook has 7 tabs, including a Christmas Lights tab that quotes a light job from roofline feet, labor-only or lights-included, tree and bush add-ons, a job minimum, January take-down and storage.
 
 [Get the spreadsheet: US$12](https://quoteloom.gumroad.com/l/lawn-care-calculator)
 
@@ -151,7 +151,11 @@ Either can work. A seasonal contract with a monthly payment smooths revenue and 
 
 ### Does this include monthly overhead?
 
-No. The free calculator includes crew labor, equipment time, travel, materials and disposal fees. The Quoteloom spreadsheet also allocates monthly overhead across your yearly visits and includes a job log and a 12-month projection.
+No. The free calculator includes crew labor, equipment time, travel, materials and disposal fees. The Quoteloom spreadsheet also allocates monthly overhead across your yearly visits and includes a job log and a 12-month projection. The US$12 workbook has 7 tabs, including a Christmas Lights tab.
+
+### Does the US$12 workbook include a Christmas Lights tab?
+
+Yes. The paid Lawn Care Pricing & Profit Calculator has 7 tabs, including a Christmas Lights tab for quoting a light job from roofline feet, labor-only or lights-included, tree and bush add-ons, a job minimum, January take-down and storage. Every rate in that tab is a placeholder you replace. The free calculator on this page has a matching Christmas light module.
 
 ### Are the example prices typical rates?
 

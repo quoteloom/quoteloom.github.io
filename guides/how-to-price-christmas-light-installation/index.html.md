@@ -49,6 +49,10 @@ Zarla’s advice is to build them into the package price or list them as separat
 
 [Open the free Christmas light module](https://quoteloom.github.io/lawn-care-price-calculator/#christmas-lights)
 
+The US$12 lawn-care workbook includes a Christmas Lights tab (7 tabs in all) with the same fields, so you can keep the quote in the spreadsheet. Every rate in that tab is a placeholder you replace.
+
+[Get the lawn care spreadsheet: US$12](https://quoteloom.gumroad.com/l/lawn-care-calculator)
+
 ## Questions
 
 ### How much should I charge per foot to hang Christmas lights?

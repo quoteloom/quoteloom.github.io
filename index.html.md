@@ -92,7 +92,7 @@ See time on site, labor (wage × hours × crew), supplies, travel, overhead, pro
 
 Price each visit by lot size in square feet or acres for mowing, edging, trimming, leaf cleanup, fertilizing and aeration, with your own minimums. Turn it into a seasonal contract with visit counts, a contract discount and a monthly payment.
 
-See crew labor, fuel and equipment per hour, travel, materials, disposal fees, overhead, profit, margin and the minimum contract price for your target margin. Includes a job log and a seasonal 12-month projection.
+See crew labor, fuel and equipment per hour, travel, materials, disposal fees, overhead, profit, margin and the minimum contract price for your target margin. Includes a job log and a seasonal 12-month projection. The US$12 workbook has 7 tabs, including a Fertilization & Treatment Programs tab and a Christmas Lights tab.
 
 [Try the free lawn care pricing calculator](https://quoteloom.github.io/lawn-care-price-calculator/)
 
