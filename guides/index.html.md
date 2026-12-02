@@ -140,6 +140,12 @@ Price each visit from lot size, turn the season into a monthly contract, and che
 
 [Read the guide](https://quoteloom.github.io/guides/how-to-price-lawn-care-jobs/)
 
+### [January rate review for recurring home-service work](https://quoteloom.github.io/guides/january-rate-review/)
+
+Compare a current recurring rate with a proposed rate using your visits and an owner-entered assumption about clients leaving. Two editable notice drafts; not legal advice.
+
+[Read the guide](https://quoteloom.github.io/guides/january-rate-review/)
+
 ### [How to price lawn fertilization and treatment programs](https://quoteloom.github.io/guides/how-to-price-lawn-fertilization/)
 
 Price each application from your own product, labor and drive costs, apply a margin and a minimum, and turn it into an annual or monthly program price.

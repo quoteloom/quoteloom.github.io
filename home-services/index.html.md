@@ -126,6 +126,10 @@ Measure every slab, price per square foot or by tier, and add stain treatment se
 
 Price each visit from lot size, turn the season into a monthly contract, and check labor and travel against your margin.
 
+### [January rate review for recurring home-service work](https://quoteloom.github.io/guides/january-rate-review/)
+
+Compare a current recurring rate with a proposed rate using your visits and an owner-entered assumption about clients leaving. Two editable notice drafts; not legal advice.
+
 ### [How to price lawn fertilization and treatment programs](https://quoteloom.github.io/guides/how-to-price-lawn-fertilization/)
 
 Price each application from your product, labor and drive costs, then an annual program price and a monthly installment from your own numbers.

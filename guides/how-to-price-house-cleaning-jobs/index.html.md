@@ -95,6 +95,7 @@ As with the pressure washing guide, this simplified model does not allocate equi
 
 ## Related guides
 
+- [January rate review for recurring home-service work](https://quoteloom.github.io/guides/january-rate-review/)
 - [How to price a move-out or deep cleaning without underbidding](https://quoteloom.github.io/guides/how-to-price-move-out-deep-cleaning/)
 - [How to write a house cleaning or pressure washing quote](https://quoteloom.github.io/guides/how-to-write-a-cleaning-quote/)
 - [How to compare a finished job with the quote you sent](https://quoteloom.github.io/guides/how-to-compare-quoted-vs-actual-job-cost/)

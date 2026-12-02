@@ -84,6 +84,7 @@ A cheaper weekly mow that omits edging, trimming, fertilizer and cleanup is a di
 
 ## Related guides
 
+- [January rate review for recurring home-service work](https://quoteloom.github.io/guides/january-rate-review/)
 - [How to price lawn fertilization and treatment programs](https://quoteloom.github.io/guides/how-to-price-lawn-fertilization/)
 - [How to price Christmas light installation](https://quoteloom.github.io/guides/how-to-price-christmas-light-installation/) (a winter add-on for lawn crews)
 - [How much to charge for pressure washing (2026 pricing guide)](https://quoteloom.github.io/guides/how-much-to-charge-for-pressure-washing/)

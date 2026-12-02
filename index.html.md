@@ -430,6 +430,12 @@ Price a visit by the room, the square foot or the hour, apply a frequency discou
 
 [Read the guide](https://quoteloom.github.io/guides/how-to-price-house-cleaning-jobs/)
 
+### January rate review for recurring home-service work
+
+Compare a current recurring rate with a proposed rate, using visits per month and an assumption you type about clients leaving. Two editable notice drafts; not legal advice.
+
+[Read the guide](https://quoteloom.github.io/guides/january-rate-review/)
+
 ### How to bid window cleaning
 
 Price residential and storefront glass per window, pane, hour or square foot, add screens, tracks, hard water and height, and check the bid against labor and travel.
