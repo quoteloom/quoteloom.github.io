@@ -102,6 +102,10 @@ Put scope, line items, exclusions and a validity date on the quote, with worked 
 
 Price from the surface, your rate and a minimum, and plan 2027 rates with numbers you enter.
 
+### [How to write a pressure washing business plan](https://quoteloom.github.io/guides/pressure-washing-business-plan/)
+
+Build the plan from your own rates in the free calculator, the 2027 rate planner, and the house-wash, per-square-foot and roof guides. Planning aid, not loan advice.
+
 ### [How to price pressure washing per square foot](https://quoteloom.github.io/guides/pressure-washing-price-per-square-foot/)
 
 Measure the surface you will clean, apply your rate and minimum, and know when square foot is the wrong unit.

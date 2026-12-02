@@ -44,6 +44,8 @@ Every rate, name, address and total shown is an example, not a market rate and n
 5. **Bill it** with the invoice template, then log the job to see real profit per job.
 6. **Follow up** with a thank-you and, only if the job went well, a review request.
 
+Writing the plan around those numbers? Start with [how to write a pressure washing business plan](https://quoteloom.github.io/guides/pressure-washing-business-plan/), which fills services and rates from the free calculator and the 2027 rate planner.
+
 Want to try the math first? The [free pressure washing pricing calculator](https://quoteloom.github.io/pressure-washing-price-calculator/) runs in your browser, and the [pressure washing pricing guide](https://quoteloom.github.io/guides/how-much-to-charge-for-pressure-washing/) explains the formulas. The [Quote Maker](https://quoteloom.github.io/quote-maker/) and [Invoice Maker](https://quoteloom.github.io/invoice-maker/) make free PDFs.
 
 ## Pressure washing only, or three trades?

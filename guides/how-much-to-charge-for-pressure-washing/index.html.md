@@ -144,6 +144,7 @@ With the example figures as shipped (2,400 sq ft at $0.20, a $250 minimum, 2.35 
 
 ## Related guides
 
+- [How to write a pressure washing business plan (using your own rates)](https://quoteloom.github.io/guides/pressure-washing-business-plan/)
 - [How to price pressure washing and power washing per square foot](https://quoteloom.github.io/guides/pressure-washing-price-per-square-foot/)
 - [How to price a house wash (soft wash vs pressure washing)](https://quoteloom.github.io/guides/how-to-price-house-washing/)
 - [Free pressure washing price calculator](https://quoteloom.github.io/pressure-washing-price-calculator/)

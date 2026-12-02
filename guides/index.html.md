@@ -110,6 +110,12 @@ Price from the surface, your rate and a minimum, and plan 2027 rates with number
 
 [Read the guide](https://quoteloom.github.io/guides/how-much-to-charge-for-pressure-washing/)
 
+### [How to write a pressure washing business plan](https://quoteloom.github.io/guides/pressure-washing-business-plan/)
+
+Build the plan from your own rates in the free calculator, the 2027 rate planner, and the house-wash, per-square-foot and roof guides. Planning aid, not loan advice.
+
+[Read the guide](https://quoteloom.github.io/guides/pressure-washing-business-plan/)
+
 ### [How to price pressure washing (power washing) per square foot](https://quoteloom.github.io/guides/pressure-washing-price-per-square-foot/)
 
 A method for measuring the surface you will clean, applying your own rate and minimum, and knowing when square foot is the wrong unit.

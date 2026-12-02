@@ -25,7 +25,7 @@ check("og:title and og:description", g.includes(`<meta property="og:title" conte
 const lds = [...g.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/gs)].map((m) => JSON.parse(m[1]));
 const art = lds.find((d) => d["@type"] === "Article");
 const bc = lds.find((d) => d["@type"] === "BreadcrumbList");
-check("Article headline and dateModified", art && art.headline === TITLE && art.datePublished === "2026-11-21" && art.dateModified === "2026-12-01");
+check("Article headline and dateModified", art && art.headline === TITLE && art.datePublished === "2026-11-21" && art.dateModified === "2026-12-02");
 check("Breadcrumb last item uses new title, same URL", bc && bc.itemListElement[2].name === TITLE && bc.itemListElement[2].item.endsWith("/guides/how-much-to-charge-for-pressure-washing/"));
 check("no invented 2027 market rate", !/2027 (national )?average|typical 2027|2027 rates? (are|is) \$/i.test(g) && /does not publish a 2027 market rate/.test(g));
 check("2026 cited ranges still attributed, not relabeled as 2027", /What 2026 cost guides actually say/.test(g) && /Angi/i.test(g) && /HomeAdvisor/i.test(g) && !/Angi[^.]{0,40}2027|2027[^.]{0,40}Angi/.test(g));

@@ -5,15 +5,8 @@
     <link>https://quoteloom.github.io/</link>
     <description>Guides and free calculators from Quoteloom. Planning tools, not financial, legal, insurance or tax advice.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 20:07:10 -0700</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 05:55:27 -0700</lastBuildDate>
     <atom:link href="https://quoteloom.github.io/rss.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>¿Cuánto cobrar por lavado a presión? Cotizador gratis</title>
-      <link>https://quoteloom.github.io/es/pressure-washing-price-calculator/</link>
-      <guid isPermaLink="true">https://quoteloom.github.io/es/pressure-washing-price-calculator/</guid>
-      <description>Calculadora gratuita para cotizar lavado a presión e hidrolavado: casa, entrada, deck, techo y canaletas. Ve cotización, mano de obra, químicos, traslado, ganancia y el precio mínimo para tu margen. Incluye la equivalencia del ejemplo de hidrolavado por m².</description>
-      <pubDate>Fri, 27 Nov 2026 17:37:33 -0700</pubDate>
-    </item>
     <item>
       <title>How to Price Pressure Washing (Power Washing): 2027 Rate Planning</title>
       <link>https://quoteloom.github.io/guides/how-much-to-charge-for-pressure-washing/</link>
@@ -24,13 +17,11 @@
       <media:content url="https://quoteloom.github.io/assets/pins/pressure-washing-guide-01.png" medium="image" type="image/png" />
     </item>
     <item>
-      <title>Free Pressure Washing (Power Washing) Pricing and Cost Estimate Calculator</title>
-      <link>https://quoteloom.github.io/pressure-washing-price-calculator/</link>
-      <guid isPermaLink="true">https://quoteloom.github.io/pressure-washing-price-calculator/</guid>
-      <description>Free pressure washing (power washing) pricing and cost estimate calculator: enter house, driveway, deck, roof and gutter sizes to see a starting price, labor, chemical and travel cost, profit and the minimum for your target margin. Confirm on site. No signup.</description>
-      <pubDate>Fri, 20 Nov 2026 20:14:14 -0700</pubDate>
-      <enclosure url="https://quoteloom.github.io/assets/pins/pressure-washing-calc-01.png" length="73496" type="image/png" />
-      <media:content url="https://quoteloom.github.io/assets/pins/pressure-washing-calc-01.png" medium="image" type="image/png" />
+      <title>How to Write a Pressure Washing Business Plan (Using Your Own Rates)</title>
+      <link>https://quoteloom.github.io/guides/pressure-washing-business-plan/</link>
+      <guid isPermaLink="true">https://quoteloom.github.io/guides/pressure-washing-business-plan/</guid>
+      <description>Build a pressure washing or cleaning business plan from your own rates: the free calculator, the 2027 rate planner, and the house-wash, per-square-foot and roof guides. Planning aid, not loan advice.</description>
+      <pubDate>Wed, 02 Dec 2026 05:55:27 -0700</pubDate>
     </item>
     <item>
       <title>How to Price Christmas Light Installation: Roofline Feet, Lights Included, Take-Down and Storage</title>
@@ -38,6 +29,31 @@
       <guid isPermaLink="true">https://quoteloom.github.io/guides/how-to-price-christmas-light-installation/</guid>
       <description>Price a Christmas light job from measured roofline: labor-only vs lights-included, tree and bush add-ons, a job minimum, January take-down and storage. Use your own rates.</description>
       <pubDate>Tue, 01 Dec 2026 16:54:09 -0700</pubDate>
+    </item>
+    <item>
+      <title>Free Lawn Care Pricing Calculator</title>
+      <link>https://quoteloom.github.io/lawn-care-price-calculator/</link>
+      <guid isPermaLink="true">https://quoteloom.github.io/lawn-care-price-calculator/</guid>
+      <description>Free lawn care pricing calculator: enter lot size and seasonal visit counts for mowing, edging, trimming, leaf cleanup, fertilizing and aeration to see the contract total, monthly payment, labor, fuel, profit and the minimum contract price for your target margin.</description>
+      <pubDate>Fri, 20 Nov 2026 20:14:14 -0700</pubDate>
+      <enclosure url="https://quoteloom.github.io/assets/pins/lawn-care-calc-01.png" length="66920" type="image/png" />
+      <media:content url="https://quoteloom.github.io/assets/pins/lawn-care-calc-01.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>¿Cuánto cobrar por lavado a presión? Cotizador gratis</title>
+      <link>https://quoteloom.github.io/es/pressure-washing-price-calculator/</link>
+      <guid isPermaLink="true">https://quoteloom.github.io/es/pressure-washing-price-calculator/</guid>
+      <description>Calculadora gratuita para cotizar lavado a presión e hidrolavado: casa, entrada, deck, techo y canaletas. Ve cotización, mano de obra, químicos, traslado, ganancia y el precio mínimo para tu margen. Incluye la equivalencia del ejemplo de hidrolavado por m².</description>
+      <pubDate>Fri, 27 Nov 2026 17:37:33 -0700</pubDate>
+    </item>
+    <item>
+      <title>Free Pressure Washing (Power Washing) Pricing and Cost Estimate Calculator</title>
+      <link>https://quoteloom.github.io/pressure-washing-price-calculator/</link>
+      <guid isPermaLink="true">https://quoteloom.github.io/pressure-washing-price-calculator/</guid>
+      <description>Free pressure washing (power washing) pricing and cost estimate calculator: enter house, driveway, deck, roof and gutter sizes to see a starting price, labor, chemical and travel cost, profit and the minimum for your target margin. Confirm on site. No signup.</description>
+      <pubDate>Fri, 20 Nov 2026 20:14:14 -0700</pubDate>
+      <enclosure url="https://quoteloom.github.io/assets/pins/pressure-washing-calc-01.png" length="73496" type="image/png" />
+      <media:content url="https://quoteloom.github.io/assets/pins/pressure-washing-calc-01.png" medium="image" type="image/png" />
     </item>
     <item>
       <title>How to Price Lawn Care and Seasonal Mowing Contracts</title>
@@ -54,15 +70,6 @@
       <guid isPermaLink="true">https://quoteloom.github.io/guides/how-to-price-lawn-fertilization/</guid>
       <description>Price a lawn fertilization or treatment program from your own product, labor and drive costs: cost and price per application, a minimum charge, and an annual or monthly program price. Worked example, not a rate card.</description>
       <pubDate>Sat, 28 Nov 2026 23:30:06 -0700</pubDate>
-    </item>
-    <item>
-      <title>Free Lawn Care Pricing Calculator</title>
-      <link>https://quoteloom.github.io/lawn-care-price-calculator/</link>
-      <guid isPermaLink="true">https://quoteloom.github.io/lawn-care-price-calculator/</guid>
-      <description>Free lawn care pricing calculator: enter lot size and seasonal visit counts for mowing, edging, trimming, leaf cleanup, fertilizing and aeration to see the contract total, monthly payment, labor, fuel, profit and the minimum contract price for your target margin.</description>
-      <pubDate>Fri, 20 Nov 2026 20:14:14 -0700</pubDate>
-      <enclosure url="https://quoteloom.github.io/assets/pins/lawn-care-calc-01.png" length="66920" type="image/png" />
-      <media:content url="https://quoteloom.github.io/assets/pins/lawn-care-calc-01.png" medium="image" type="image/png" />
     </item>
     <item>
       <title>¿Cuánto cobrar por limpieza de casas? Cotizador gratis</title>
