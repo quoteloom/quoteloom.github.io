@@ -188,6 +188,29 @@
   }
 
   /* ---------- PDF ---------- */
+
+  function isEsPage() {
+    return (document.documentElement.getAttribute("lang") || "").toLowerCase().indexOf("es") === 0;
+  }
+  function downloadCsv() {
+    readBiz();
+    var t = recalc();
+    if (!t.lines.length) { msg("a-msg", isEsPage() ? "Agrega al menos una partida primero." : "Add at least one line item first.", true); return; }
+    var text = Q.buildQuoteCsv({
+      biz: biz,
+      customer: { name: $("c-name").value.trim(), phone: $("c-phone").value.trim(), email: $("c-email").value.trim(), address: $("c-address").value.trim(), job: $("c-job").value.trim() },
+      number: $("m-number").value.trim(), date: $("m-date").value.trim(),
+      taxLabel: $("t-taxlabel").value.trim(), quote: t, lang: document.documentElement.getAttribute("lang") || "en"
+    });
+    var blob = new Blob([text], { type: "text/csv;charset=utf-8" });
+    var a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = Q.quoteCsvFilename($("m-number").value.trim(), $("c-name").value.trim());
+    document.body.appendChild(a); a.click(); document.body.removeChild(a);
+    setTimeout(function () { URL.revokeObjectURL(a.href); }, 0);
+    msg("a-msg", isEsPage() ? "CSV descargado. No se subió nada." : "CSV downloaded. Nothing was uploaded.");
+  }
+
   function downloadPdf() {
     readBiz();
     var t = recalc();
@@ -241,6 +264,7 @@
     $("i-add").addEventListener("click", function () { items.push({ desc: "", qty: 1, unit: "job", rate: "", min: "" }); renderItems(); });
     $("i-clear").addEventListener("click", function () { if (!items.length || confirm("Remove all line items?")) { items = []; renderItems(); } });
     $("a-pdf").addEventListener("click", downloadPdf);
+    if ($("a-csv")) { if (isEsPage()) $("a-csv").textContent = "Exportar CSV"; $("a-csv").addEventListener("click", downloadCsv); }
     $("a-next").addEventListener("click", nextQuote);
     $("a-sample").addEventListener("click", loadSample);
     $("tpl-save").addEventListener("click", saveTemplate);

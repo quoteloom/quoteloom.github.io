@@ -138,10 +138,90 @@
             function () { return { ok: false, reason: "Could not reach Gumroad. Check your connection and try again.", network: false, offline: true }; });
   }
 
+
+  /* CSV export (client-side). Escape RFC 4180 specials and neutralize Excel formula injection. */
+  function csvEscape(value) {
+    var s = value == null ? "" : String(value);
+    if (/^\s*[=+\-@\t\r]/.test(s)) s = "'" + s;
+    if (/[",\r\n]/.test(s)) s = '"' + s.replace(/"/g, '""') + '"';
+    return s;
+  }
+  function csvRow(cells) {
+    return cells.map(csvEscape).join(",");
+  }
+  function csvMoney(x) { return round2(x).toFixed(2); }
+  function csvLabels(lang) {
+    var es = String(lang || "").toLowerCase().indexOf("es") === 0;
+    return es ? {
+      quoteNumber: "Número de cotización", quoteDate: "Fecha",
+      businessName: "Nombre del negocio", businessContact: "Contacto", businessPhone: "Teléfono del negocio",
+      businessEmail: "Correo del negocio", businessWebsite: "Sitio web", businessAddress: "Dirección del negocio",
+      businessLicense: "Licencia / seguro",
+      customerName: "Cliente", customerPhone: "Teléfono del cliente", customerEmail: "Correo del cliente",
+      jobAddress: "Dirección del trabajo", jobDescription: "Descripción del trabajo",
+      subtotal: "Subtotal", discount: "Descuento", tax: "Impuesto", total: "Total", deposit: "Anticipo", balance: "Saldo",
+      taxLabel: "Etiqueta de impuesto",
+      description: "Descripción", qty: "Cantidad", unit: "Unidad", unitPrice: "Precio unitario", lineTotal: "Importe"
+    } : {
+      quoteNumber: "Quote number", quoteDate: "Quote date",
+      businessName: "Business name", businessContact: "Contact", businessPhone: "Business phone",
+      businessEmail: "Business email", businessWebsite: "Website", businessAddress: "Business address",
+      businessLicense: "License / insurance",
+      customerName: "Customer name", customerPhone: "Customer phone", customerEmail: "Customer email",
+      jobAddress: "Job address", jobDescription: "Job description",
+      subtotal: "Subtotal", discount: "Discount", tax: "Tax", total: "Total", deposit: "Deposit", balance: "Balance",
+      taxLabel: "Tax label",
+      description: "Description", qty: "Qty", unit: "Unit", unitPrice: "Unit price", lineTotal: "Line total"
+    };
+  }
+  /* Build a UTF-8 CSV (with BOM) for the current quote. `quote` is a computeQuote() result. */
+  function buildQuoteCsv(input) {
+    var L = input.labels || csvLabels(input.lang);
+    var biz = input.biz || {}, cust = input.customer || {}, q = input.quote || computeQuote({ items: [] });
+    var rows = [];
+    function kv(k, v) { rows.push(csvRow([k, v == null ? "" : v])); }
+    kv(L.quoteNumber, input.number || "");
+    kv(L.quoteDate, input.date || "");
+    kv(L.businessName, biz.name || "");
+    kv(L.businessContact, biz.contact || "");
+    kv(L.businessPhone, biz.phone || "");
+    kv(L.businessEmail, biz.email || "");
+    kv(L.businessWebsite, biz.website || "");
+    kv(L.businessAddress, biz.address || "");
+    kv(L.businessLicense, biz.license || "");
+    kv(L.customerName, cust.name || "");
+    kv(L.customerPhone, cust.phone || "");
+    kv(L.customerEmail, cust.email || "");
+    kv(L.jobAddress, cust.address || "");
+    kv(L.jobDescription, cust.job || "");
+    kv(L.subtotal, csvMoney(q.subtotal));
+    kv(L.discount, csvMoney(q.discount));
+    kv(L.taxLabel, input.taxLabel || "");
+    kv(L.tax, csvMoney(q.tax));
+    kv(L.total, csvMoney(q.total));
+    kv(L.deposit, csvMoney(q.deposit));
+    kv(L.balance, csvMoney(q.balance));
+    rows.push("");
+    rows.push(csvRow([L.description, L.qty, L.unit, L.unitPrice, L.lineTotal]));
+    (q.lines || []).forEach(function (l) {
+      var qty = isFinite(l.qty) ? String(l.qty) : "";
+      var rate = isFinite(l.rate) ? String(l.rate) : "";
+      rows.push(csvRow([l.desc || "", qty, l.unit || "", rate, csvMoney(l.total)]));
+    });
+    return "\uFEFF" + rows.join("\r\n") + "\r\n";
+  }
+  function quoteCsvFilename(number, customer) {
+    var num = String(number || "quote").replace(/[^A-Za-z0-9_-]+/g, "-").replace(/^-+|-+$/g, "") || "quote";
+    var cust = String(customer || "").replace(/[^A-Za-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+    return "quoteloom-" + num + (cust ? "-" + cust : "") + ".csv";
+  }
+
   var api = { FREE_TEMPLATE_LIMIT: FREE_TEMPLATE_LIMIT, LICENSE_RECHECK_MS: LICENSE_RECHECK_MS, LICENSE_GRACE_MS: LICENSE_GRACE_MS,
               round2: round2, lineTotal: lineTotal, computeQuote: computeQuote, pressureWashItems: pressureWashItems,
               houseCleanItems: houseCleanItems, lawnCareItems: lawnCareItems, quoteNumber: quoteNumber, addDays: addDays,
-              canSaveTemplate: canSaveTemplate, evaluateLicense: evaluateLicense, licenseState: licenseState, verifyLicense: verifyLicense };
+              canSaveTemplate: canSaveTemplate, evaluateLicense: evaluateLicense, licenseState: licenseState, verifyLicense: verifyLicense,
+              csvEscape: csvEscape, csvRow: csvRow, csvLabels: csvLabels, csvMoney: csvMoney,
+              buildQuoteCsv: buildQuoteCsv, quoteCsvFilename: quoteCsvFilename };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   if (root) root.QuoteCore = api;
 })(typeof window !== "undefined" ? window : null);

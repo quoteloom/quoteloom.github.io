@@ -103,6 +103,63 @@ eq("state recheck", Q.licenseState({ key: "k", ok: true, checkedAt: now - 5 * da
 eq("state stale", Q.licenseState({ key: "k", ok: true, checkedAt: now - 20 * day, lastOkAt: now - 20 * day }, now), "expired-check");
 eq("state invalid", Q.licenseState({ key: "k", ok: false }, now), "invalid");
 
+// CSV export
+eq("csv escape plain", Q.csvEscape("House wash"), "House wash");
+eq("csv escape comma", Q.csvEscape("wash, driveway"), '"wash, driveway"');
+eq("csv escape quotes", Q.csvEscape('He said "go"'), '"He said ""go"""');
+eq("csv escape newline", Q.csvEscape("line1\nline2"), '"line1\nline2"');
+eq("csv escape crlf", Q.csvEscape("line1\r\nline2"), '"line1\r\nline2"');
+eq("csv injection equals", Q.csvEscape("=1+1"), "'=1+1");
+eq("csv injection plus", Q.csvEscape("+cmd"), "'+cmd");
+eq("csv injection minus", Q.csvEscape("-2+3"), "'-2+3");
+eq("csv injection at", Q.csvEscape("@SUM(A1)"), "'@SUM(A1)");
+eq("csv injection tab", Q.csvEscape("\t=1+1"), "'\t=1+1");
+eq("csv injection leading space equals", Q.csvEscape(" =1+1"), "' =1+1");
+eq("csv injection plus comma quoted", Q.csvEscape("+x,y"), "\"'+x,y\"");
+eq("csv money", Q.csvMoney(662.48), "662.48");
+eq("csv money rounds", Q.csvMoney(50.489), "50.49");
+
+const qCsv = Q.computeQuote({ items: [{ desc: "House wash (siding)", qty: 2400, unit: "sq ft", rate: 0.2, min: 250 }, { desc: "Driveway / concrete", qty: 600, unit: "sq ft", rate: 0.18, min: 150 }, { desc: 'Add-on, "special"', qty: 1, unit: "job", rate: 49.99 }],
+  discountPct: 10, taxPct: 8.25, depositPct: 25 });
+eq("csv q totals match q1 subtotal", qCsv.subtotal, q1.subtotal);
+eq("csv q totals match q1 discount", qCsv.discount, q1.discount);
+eq("csv q totals match q1 tax", qCsv.tax, q1.tax);
+eq("csv q totals match q1 total", qCsv.total, q1.total);
+eq("csv q totals match q1 deposit", qCsv.deposit, q1.deposit);
+eq("csv q totals match q1 balance", qCsv.balance, q1.balance);
+
+const csv = Q.buildQuoteCsv({
+  biz: { name: "Acme Wash", contact: "Alex", phone: "+1-555-0100", email: "hello@example.com", website: "example.com", address: "123 Main, Suite 4", license: "Insured" },
+  customer: { name: "Jordan Sample", phone: "555-0101", email: "jordan@example.com", address: "456 Oak St", job: "Spring house wash" },
+  number: "Q-20261202-007", date: "2026-12-02", taxLabel: "Sales tax", quote: qCsv, lang: "en"
+});
+eq("csv has utf-8 bom", csv.charCodeAt(0), 0xFEFF);
+const body = csv.slice(1);
+eq("csv uses crlf", body.includes("\r\n"), true);
+eq("csv quote number", body.includes("Quote number,Q-20261202-007"), true);
+eq("csv quote date", body.includes("Quote date,2026-12-02"), true);
+eq("csv business", body.includes("Business name,Acme Wash"), true);
+eq("csv customer", body.includes("Customer name,Jordan Sample"), true);
+eq("csv phone injection-safe", body.includes("Business phone,'+1-555-0100"), true);
+eq("csv totals match on-screen values", body.includes("Subtotal," + Q.csvMoney(qCsv.subtotal)) && body.includes("Discount," + Q.csvMoney(qCsv.discount)) && body.includes("Tax," + Q.csvMoney(qCsv.tax)) && body.includes("Total," + Q.csvMoney(qCsv.total)) && body.includes("Deposit," + Q.csvMoney(qCsv.deposit)) && body.includes("Balance," + Q.csvMoney(qCsv.balance)), true);
+eq("csv first line item", body.includes("House wash (siding),2400,sq ft,0.2," + Q.csvMoney(qCsv.lines[0].total)), true);
+eq("csv escaped description", body.includes('"Add-on, ""special""",1,job,49.99,' + Q.csvMoney(qCsv.lines[2].total)), true);
+eq("csv filename", Q.quoteCsvFilename("Q-20261202-007", "Jordan Sample"), "quoteloom-Q-20261202-007-Jordan-Sample.csv");
+eq("csv filename sanitizes", Q.quoteCsvFilename("Q/2026 02", "O'Neil & Co"), "quoteloom-Q-2026-02-O-Neil-Co.csv");
+eq("csv filename fallback", Q.quoteCsvFilename("", ""), "quoteloom-quote.csv");
+
+const csvEs = Q.buildQuoteCsv({ quote: qCsv, lang: "es-MX", number: "C-1", date: "2026-12-02" });
+eq("csv spanish labels", csvEs.includes("Número de cotización,C-1") && csvEs.includes("Fecha,2026-12-02") && csvEs.includes("Descripción,Cantidad,Unidad,Precio unitario,Importe"), true);
+eq("csv spanish still has bom and totals", csvEs.charCodeAt(0) === 0xFEFF && csvEs.includes("Total," + Q.csvMoney(qCsv.total)), true);
+
+const fs = require("fs");
+const path = require("path");
+const html = fs.readFileSync(path.join(__dirname, "../quote-maker/index.html"), "utf8");
+eq("page has Export CSV button", /<button type="button" class="btn" id="a-csv">Export CSV<\/button>/.test(html), true);
+eq("page FAQ mentions CSV export is free", /Can I export a quote as a CSV\?/.test(html) && /part of the free Quote Maker/.test(html) && /Nothing is uploaded/.test(html), true);
+eq("page does not reserve CSV for Pro", !/CSV[^.]{0,80}Pro only|Pro[^.]{0,80}CSV export/.test(html), true);
+
+
 // verifyLicense request shape (mock fetch)
 (async () => {
   let seen;

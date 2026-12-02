@@ -38,7 +38,7 @@
 <div class="hero"><div class="wrap" style="display:block">
  <span class="pill">Free · works in your browser · no signup</span>
  <h1>Quote Maker: branded PDF quotes from your job estimate</h1>
- <p>Add your logo and contact details once, build the line items from our pressure washing, house cleaning or lawn care calculators (or type your own rates), and download a clean PDF quote to send your customer.</p>
+ <p>Add your logo and contact details once, build the line items from our pressure washing, house cleaning or lawn care calculators (or type your own rates), and download a clean PDF quote or export a CSV of the current quote (business and customer fields, line items and totals) to send or keep in a spreadsheet. The CSV is built in your browser; nothing is uploaded.</p>
  <p class="note" style="color:#c9d8e6">Everything you type stays in this browser (saved in its local storage). Nothing is uploaded to us.</p>
 </div></div>
 
@@ -152,6 +152,7 @@
 
  <div class="qm-actions">
   <button type="button" class="cta" id="a-pdf">Download PDF quote</button>
+  <button type="button" class="btn" id="a-csv">Export CSV</button>
   <button type="button" class="btn" id="a-next">Start next quote</button>
   <button type="button" class="link" id="a-sample">Load sample data</button>
   <p class="note" id="a-msg"></p>
@@ -204,6 +205,9 @@
   <p>Yes. You can make and download as many PDF quotes as you like. Free quotes include a small "Made with Quoteloom" line at the bottom and you can keep one saved template. Pro removes the line, unlocks unlimited templates and lets you pick a brand color.</p>
   <h3>Where is my data stored?</h3>
   <p>In your browser's local storage on this device. Quoteloom has no server and no database, so we never see your customers or prices. Clearing your browser data removes it, and it does not sync to your other devices. If you activate Pro, your license key is sent to Gumroad (our payment provider) to check it.</p>
+  <h3>Can I export a quote as a CSV?</h3>
+  <p>Yes. Export CSV downloads the current quote in your browser: business and customer fields, quote number and date, each line item (description, quantity, unit, unit price and line total), plus subtotal, discount, tax, total, deposit and balance. Commas, quotes and line breaks are escaped, cells that could be treated as a spreadsheet formula are neutralized, and the file is UTF-8 with a BOM so Excel opens accented text. Nothing is uploaded. This export is part of the free Quote Maker; it is not a separate paid file.</p>
+
   <h3>Where do the calculator prices come from?</h3>
   <p>The "start from a calculator" lines use the example rates from our free <a href="/pressure-washing-price-calculator/">pressure washing</a>, <a href="/house-cleaning-price-calculator/">house cleaning</a> and <a href="/lawn-care-price-calculator/">lawn care</a> calculators. They are not market rates. Replace them with what you actually charge.</p>
   <h3>Is the quote a contract?</h3>
