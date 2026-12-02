@@ -310,7 +310,7 @@ Enter fixed costs, fuel price and MPG, and one load to estimate cost per mile, a
 
 Plain-language walkthroughs of pricing, quotes, turnover checklists and job tracking, with worked examples. Published price ranges are included only when we can link a source.
 
-### How to price snow removal
+### Snow removal pricing: per push vs a seasonal contract
 
 Compare per-visit and seasonal pricing, then check labor, equipment and travel against a target margin. Illustration only, not a typical price.
 

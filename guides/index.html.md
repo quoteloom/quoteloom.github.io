@@ -8,7 +8,7 @@ How-to pricing and cost guides from Quoteloom: pressure washing, house cleaning,
 
 These guides use the same formulas as the free Quoteloom calculators, with worked examples. Published price ranges are included only when we can link a source. Example rates in the calculators are starting points, not recommended market prices.
 
-### [How to price snow removal per push vs a seasonal contract](https://quoteloom.github.io/guides/how-to-price-snow-removal/)
+### [Snow removal pricing: per push vs a seasonal contract](https://quoteloom.github.io/guides/how-to-price-snow-removal/)
 
 Compare per-visit and seasonal pricing, then check labor, equipment and travel against a target margin. Angi 2026 ranges; illustration only.
 

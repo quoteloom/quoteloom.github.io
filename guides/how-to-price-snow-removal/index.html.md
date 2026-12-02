@@ -1,12 +1,12 @@
 Source: https://quoteloom.github.io/guides/how-to-price-snow-removal/
 
-[Home](https://quoteloom.github.io/) · [Guides](https://quoteloom.github.io/guides/) · How to price snow removal
+[Home](https://quoteloom.github.io/) · [Guides](https://quoteloom.github.io/guides/) · Snow removal pricing: per push vs a seasonal contract
 
-# How to price residential snow removal per push vs a seasonal contract
+# Snow removal pricing: per push vs a seasonal contract
 
 Published 2026-11-27 · Quoteloom
 
-Snow work is sold two ways. A **per-push** or per-visit price is paid each time you clear the driveway. A **seasonal contract** is one price for the winter, often with a trigger depth and a stated number of visits, or with “unlimited” visits that shift the weather risk to you. This page shows how to compare the two, then checks an illustration against labor, equipment time, travel and a target margin.
+Snow work is sold two ways. A **per-push** or per-visit price is paid each time you clear the driveway. A **seasonal contract** is one price for the winter, often with a trigger depth and a stated number of visits, or with “unlimited” visits that shift the weather risk to you. This page shows how to compare the two, then checks an illustration against labor, equipment time, travel and a target margin. Your own pricing uses *your* per-push rate × *your* estimated visits, or *your* seasonal flat, plus *your* minimum. Do not copy a typical price from a table.
 
 The [free lawn care calculator](https://quoteloom.github.io/lawn-care-price-calculator/) does not have a snow-removal line. Its default services are mowing, edging, trimming, leaf cleanup, fertilizing and aeration. The cost check below still uses that calculator’s example defaults for wage, crew size, equipment time, setup, mileage and a 30% target margin, because the arithmetic is the same: visits × your price, minus labor, equipment and travel. On-site time and visit counts are labeled illustrations, not measured production rates. Planning aid only; not pricing, tax, legal or safety advice.
 
@@ -59,6 +59,8 @@ Open the [lawn care price calculator](https://quoteloom.github.io/lawn-care-pric
 
 [Open the free lawn care calculator](https://quoteloom.github.io/lawn-care-price-calculator/)
 
+When the price is set, the free [Quote Maker](https://quoteloom.github.io/quote-maker/) turns it into a PDF quote. It is not a snow-removal calculator.
+
 The Lawn Care Pricing & Profit Calculator spreadsheet lets you edit prices, minimums, production rates and a seasonal projection, and it allocates monthly overhead. US$12. Planning tool only; example numbers in the file are sample data, not market rates, and the default services are lawn services, not snow.
 
 [About the spreadsheet](https://quoteloom.github.io/lawn-care-price-calculator/)
@@ -86,6 +88,7 @@ No. It is a planning layout with a worked example. It is not a market rate, not 
 - [How to price lawn care and seasonal mowing contracts](https://quoteloom.github.io/guides/how-to-price-lawn-care-jobs/)
 - [Free lawn care pricing calculator](https://quoteloom.github.io/lawn-care-price-calculator/)
 - [How to set a minimum charge and a walk-away price](https://quoteloom.github.io/guides/minimum-charge-walk-away-price/)
+- [Free Quote Maker](https://quoteloom.github.io/quote-maker/)
 - [How to write a handyman or contractor estimate](https://quoteloom.github.io/guides/how-to-write-a-handyman-or-contractor-estimate/)
 
 ## Sources

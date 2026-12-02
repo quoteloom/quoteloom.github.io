@@ -154,7 +154,7 @@ Packages by vehicle size, a condition surcharge, add-ons, travel fees, minimums 
 
 Tell a spray sealant apart from a professional coating, then check hours, product, travel and a target margin.
 
-### [How to price residential snow removal](https://quoteloom.github.io/guides/how-to-price-snow-removal/)
+### [Snow removal pricing: per push vs a seasonal contract](https://quoteloom.github.io/guides/how-to-price-snow-removal/)
 
 Compare per-push and seasonal pricing, then check labor, equipment and travel against a target margin.
 
