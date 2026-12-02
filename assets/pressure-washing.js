@@ -68,12 +68,33 @@
     return (x < 0 ? "-" : "") + cur + fmtNum(Math.abs(x), 2);
   }
 
+
+  // Optional one-surface rate planner for the pricing guide. Not used by the free calculator.
+  // Every rate is a number the user enters; defaults on the page are labeled placeholders.
+  function ratePlan(v) {
+    var size = +v.size || 0, rate = +v.rate || 0, min = +v.minimum || 0;
+    var hours = +v.hours || 0, crew = +v.crew || 0, wage = +v.wage || 0;
+    var chem = +v.chem || 0, travel = +v.travel || 0;
+    var target = Math.min(Math.max((+v.targetPct || 0) / 100, 0), 0.99);
+    var quote = size > 0 ? Math.max(size * rate, min) : 0;
+    var cost = hours * crew * wage + chem + travel;
+    var profit = quote - cost;
+    return {
+      quote: quote,
+      cost: cost,
+      profit: profit,
+      margin: quote > 0 ? profit / quote : 0,
+      minPrice: target < 1 ? cost / (1 - target) : null,
+      meetsTarget: quote > 0 && profit / quote >= target
+    };
+  }
+
   if (typeof module !== "undefined" && module.exports) {
-    module.exports = { pressureWash: pressureWash, SERVICES: SERVICES, isEs: isEs, fmtNum: fmtNum, money: money };
+    module.exports = { pressureWash: pressureWash, ratePlan: ratePlan, SERVICES: SERVICES, isEs: isEs, fmtNum: fmtNum, money: money };
   }
   if (typeof window !== "undefined") {
     window.QuoteloomCalc = window.QuoteloomCalc || {};
-    var api = { pressureWash: pressureWash, PW_SERVICES: SERVICES };
+    var api = { pressureWash: pressureWash, ratePlan: ratePlan, PW_SERVICES: SERVICES };
     for (var k in api) window.QuoteloomCalc[k] = api[k];
   }
   if (typeof document === "undefined") return;
@@ -125,9 +146,34 @@
     document.getElementById("o-status").textContent = r.quoted <= 0 ? t("enterSize") : (r.meetsTarget ? t("meets") : t("below"));
   }
 
+
+  var rpIds = ["rp-size", "rp-rate", "rp-min", "rp-hours", "rp-crew", "rp-wage", "rp-chem", "rp-travel", "rp-target"];
+  function runRatePlan() {
+    var r = ratePlan({
+      size: num("rp-size"), rate: num("rp-rate"), minimum: num("rp-min"),
+      hours: num("rp-hours"), crew: num("rp-crew"), wage: num("rp-wage"),
+      chem: num("rp-chem"), travel: num("rp-travel"), targetPct: num("rp-target")
+    });
+    document.getElementById("o-rp-quote").textContent = money(r.quote);
+    document.getElementById("o-rp-cost").textContent = money(r.cost);
+    document.getElementById("o-rp-profit").textContent = money(r.profit);
+    document.getElementById("o-rp-margin").textContent = fmtNum(r.margin * 100, 1) + "%";
+    document.getElementById("o-rp-min").textContent = r.minPrice === null ? t("na") : money(r.minPrice);
+    document.getElementById("o-rp-status").textContent = r.quote <= 0 ? t("enterSize") : (r.meetsTarget ? t("meets") : t("below"));
+  }
+
   document.addEventListener("DOMContentLoaded", function () {
-    if (!document.getElementById("house")) return; // calculator form not on this page (e.g. the quote maker)
-    ids.forEach(function (id) { document.getElementById(id).addEventListener("input", run); });
-    run();
+    if (document.getElementById("house")) {
+      ids.forEach(function (id) { document.getElementById(id).addEventListener("input", run); });
+      run();
+    }
+    if (document.getElementById("rp-size")) { // optional rate planner on the pricing guide
+      rpIds.forEach(function (id) {
+        var el = document.getElementById(id);
+        el.addEventListener("input", runRatePlan);
+        el.addEventListener("change", runRatePlan);
+      });
+      runRatePlan();
+    }
   });
 })();

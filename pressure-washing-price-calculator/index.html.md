@@ -75,7 +75,9 @@ Offer more than one of these services? The **Home Services Business Kit** includ
 
 [Get the Home Services Business Kit: US$25](https://quoteloom.gumroad.com/l/home-services-calculator-bundle)
 
-[Read the 2026 pressure washing pricing guide](https://quoteloom.github.io/guides/how-much-to-charge-for-pressure-washing/) · [How to price pressure washing per square foot](https://quoteloom.github.io/guides/pressure-washing-price-per-square-foot/) · [How to price a house wash](https://quoteloom.github.io/guides/how-to-price-house-washing/)
+Looking up how to price pressure washing or power washing? The [pricing guide](https://quoteloom.github.io/guides/how-much-to-charge-for-pressure-washing/) uses this calculator’s formula and has a short 2027 rate planner that uses only the rates you enter.
+
+[Read the pressure washing pricing guide](https://quoteloom.github.io/guides/how-much-to-charge-for-pressure-washing/) · [How to price pressure washing per square foot](https://quoteloom.github.io/guides/pressure-washing-price-per-square-foot/) · [How to price a house wash](https://quoteloom.github.io/guides/how-to-price-house-washing/)
 
 ## Frequently asked questions
 

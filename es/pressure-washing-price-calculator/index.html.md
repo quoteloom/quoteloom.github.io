@@ -73,7 +73,7 @@ El **Pressure Washing Business Starter Kit** de Quoteloom (US$12) incluye una ho
 
 [Obtener el Home Services Business Kit: US$25](https://quoteloom.gumroad.com/l/home-services-calculator-bundle)
 
-[Leer la guía 2026 de precios de lavado a presión (EN)](https://quoteloom.github.io/guides/how-much-to-charge-for-pressure-washing/)
+[Leer la guía de precios de lavado a presión (EN)](https://quoteloom.github.io/guides/how-much-to-charge-for-pressure-washing/)
 
 ## Preguntas frecuentes
 

@@ -1,12 +1,12 @@
 Source: https://quoteloom.github.io/guides/how-much-to-charge-for-pressure-washing/
 
-[Home](https://quoteloom.github.io/) · [Guides](https://quoteloom.github.io/guides/) · How much to charge for pressure washing (2026 pricing guide)
+[Home](https://quoteloom.github.io/) · [Guides](https://quoteloom.github.io/guides/) · How to price pressure washing (power washing): 2027 rate planning
 
-# How much to charge for pressure washing (2026 pricing guide)
+# How to price pressure washing (power washing): 2027 rate planning
 
 Published 2026-11-21 · Quoteloom
 
-A homeowner who googles “how much to charge for pressure washing” usually lands on a national average and tries to work backwards from it. That number is useful as a sanity check. It is a weak way to set *your* price. Two 2,000-square-foot houses are not the same job: one is a single-story vinyl wash you can reach from the ground; the other is a two-story house plus a stained driveway, 180 feet of gutters, and a 25-mile round trip. If you quote both at the same “average house” price, one of them is probably a loser.
+Someone searching “how to price pressure washing,” “how much to charge for pressure washing,” or “power washing” usually lands on a national average and tries to work backwards from it. That number is useful as a sanity check. It is a weak way to set *your* price. Two 2,000-square-foot houses are not the same job: one is a single-story vinyl wash you can reach from the ground; the other is a two-story house plus a stained driveway, 180 feet of gutters, and a 25-mile round trip. If you quote both at the same “average house” price, one of them is probably a loser.
 
 This guide walks through how to build a quote from the surface, a minimum charge, and the cost of doing the work — the same method as the [free Quoteloom pressure washing calculator](https://quoteloom.github.io/pressure-washing-price-calculator/). The rates in the worked example are starting points from that calculator, not a recommended price list for your city. Where a published 2026 range is cited, the source is linked.
 
@@ -106,6 +106,36 @@ Labor cost should be what a worker-hour truly costs you, including payroll taxes
 
 You can run this exact example — or substitute your own sizes and rates — in the free calculator. It runs in your browser; nothing is stored.
 
+## Set your rates for 2027
+
+January is when many operators reset the rates they will quote all year. This planner does not publish a 2027 market rate. It applies the same formula already on this page — the greater of (size × *your* rate) and *your* minimum, then cost, profit, margin, and the floor for your target — to numbers you type. Replace every starting figure. They are the labeled example rates from the worked example above, not a recommended 2027 price list.
+
+For a full job with more than one surface, travel on its own line, and production rates, use the [free calculator](https://quoteloom.github.io/pressure-washing-price-calculator/). For how to measure a house or a roof, see [how to price a house wash](https://quoteloom.github.io/guides/how-to-price-house-washing/), [pricing per square foot](https://quoteloom.github.io/guides/pressure-washing-price-per-square-foot/), and [how to price roof soft washing](https://quoteloom.github.io/guides/how-to-price-roof-soft-washing/).
+
+Typical job size (sq ft) — EXAMPLE measurement
+Your rate per sq ft ($) — PLACEHOLDER, set yours
+Your job minimum ($) — PLACEHOLDER, set yours
+Hours on the job, including setup — EXAMPLE
+Crew size
+Labor cost per worker-hour ($) — EXAMPLE
+Chemicals for this job ($) — EXAMPLE
+Travel for this job ($) — EXAMPLE
+Target margin (%)
+
+Starting quote (rate × size, or the minimum)—
+
+Job cost (labor + chemicals + travel)—
+
+Profit—
+
+Margin—
+
+Floor for the target margin—
+
+Target check—
+
+With the example figures as shipped (2,400 sq ft at $0.20, a $250 minimum, 2.35 hours, a two-person crew at $22, $48 of chemicals and $16.80 of travel, 35% target), the starting quote is $480.00, cost is $168.20, profit is $311.80, margin rounds to 65.0%, and the floor for the target is $258.77. Those dollars are the arithmetic on the placeholders, not a 2027 market rate. A planning aid, not a bid for a particular house.
+
 **Price the job, then check the margin.** The free calculator uses the formulas in this guide (labor, chemicals, and travel; no allocated overhead). The Starter Kit spreadsheet adds equipment, overhead, a job log, and a seasonal projection, and the kit also has a rate card, quote and invoice templates, job checklists, a sample service agreement (not legal advice) and follow-up scripts.
 
 [Open the free pressure washing calculator](https://quoteloom.github.io/pressure-washing-price-calculator/)
@@ -115,6 +145,8 @@ You can run this exact example — or substitute your own sizes and rates — in
 ## Related guides
 
 - [How to price pressure washing and power washing per square foot](https://quoteloom.github.io/guides/pressure-washing-price-per-square-foot/)
+- [How to price a house wash (soft wash vs pressure washing)](https://quoteloom.github.io/guides/how-to-price-house-washing/)
+- [Free pressure washing price calculator](https://quoteloom.github.io/pressure-washing-price-calculator/)
 - [How to price driveway and concrete cleaning](https://quoteloom.github.io/guides/how-to-price-driveway-concrete-cleaning/)
 - [How to write a house cleaning or pressure washing quote](https://quoteloom.github.io/guides/how-to-write-a-cleaning-quote/)
 - [How to compare a finished job with the quote you sent](https://quoteloom.github.io/guides/how-to-compare-quoted-vs-actual-job-cost/)

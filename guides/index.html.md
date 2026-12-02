@@ -104,9 +104,9 @@ A simple client–job–quote–invoice workflow for a small service business, w
 
 [Read the guide](https://quoteloom.github.io/guides/track-jobs-quotes-invoices-in-notion/)
 
-### [How much to charge for pressure washing (2026 pricing guide)](https://quoteloom.github.io/guides/how-much-to-charge-for-pressure-washing/)
+### [How to price pressure washing (power washing)](https://quoteloom.github.io/guides/how-much-to-charge-for-pressure-washing/)
 
-A cost-based way to quote house washes, driveways and gutters, plus the 2026 ranges homeowners already see.
+Price from the surface, your rate and a minimum, and plan 2027 rates with numbers you enter. Cited 2026 ranges are what customers may see, not your price list.
 
 [Read the guide](https://quoteloom.github.io/guides/how-much-to-charge-for-pressure-washing/)
 

@@ -98,9 +98,9 @@ Estimate cleaner-hours from size and condition, list inside appliances and windo
 
 Put scope, line items, exclusions and a validity date on the quote, with worked examples.
 
-### [How much to charge for pressure washing](https://quoteloom.github.io/guides/how-much-to-charge-for-pressure-washing/)
+### [How to price pressure washing (power washing)](https://quoteloom.github.io/guides/how-much-to-charge-for-pressure-washing/)
 
-Build a quote from surface size, a minimum charge, labor, chemicals and mileage.
+Price from the surface, your rate and a minimum, and plan 2027 rates with numbers you enter.
 
 ### [How to price pressure washing per square foot](https://quoteloom.github.io/guides/pressure-washing-price-per-square-foot/)
 

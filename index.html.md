@@ -400,9 +400,9 @@ A simple client–job–quote–invoice workflow for a small service business, w
 
 [Read the guide](https://quoteloom.github.io/guides/track-jobs-quotes-invoices-in-notion/)
 
-### How much to charge for pressure washing
+### How to price pressure washing (power washing)
 
-Build a quote from surface size, a minimum charge, labor, chemicals and mileage, and check it against a 2026 range from Angi and HomeAdvisor.
+Price from the surface, your rate and a minimum, and plan 2027 rates with numbers you enter. Cited 2026 ranges are what customers may see, not your price list.
 
 [Read the guide](https://quoteloom.github.io/guides/how-much-to-charge-for-pressure-washing/)
 
