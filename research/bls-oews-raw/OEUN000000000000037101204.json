@@ -1,0 +1,27 @@
+{
+  "status": "REQUEST_SUCCEEDED",
+  "responseTime": 18,
+  "message": [
+    "No Data Available for Series OEUN000000000000037101204 Year: 2023",
+    "No Data Available for Series OEUN000000000000037101204 Year: 2024"
+  ],
+  "Results": {
+    "series": [
+      {
+        "seriesID": "OEUN000000000000037101204",
+        "data": [
+          {
+            "year": "2025",
+            "period": "A01",
+            "periodName": "Annual",
+            "latest": "true",
+            "value": "60960",
+            "footnotes": [
+              {}
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

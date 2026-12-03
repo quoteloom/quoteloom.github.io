@@ -140,6 +140,12 @@ Price each visit from lot size, turn the season into a monthly contract, and che
 
 [Read the guide](https://quoteloom.github.io/guides/how-to-price-lawn-care-jobs/)
 
+### [BLS OEWS wages and lawn-care pricing](https://quoteloom.github.io/guides/lawn-care-bls-wages-and-pricing/)
+
+Official May 2025 national wages for landscaping and groundskeeping workers, used as a labor-cost floor, then hourly, flat and per-area pricing. Not a recommended price list.
+
+[Read the guide](https://quoteloom.github.io/guides/lawn-care-bls-wages-and-pricing/)
+
 ### [January rate review for recurring home-service work](https://quoteloom.github.io/guides/january-rate-review/)
 
 Compare a current recurring rate with a proposed rate using your visits and an owner-entered assumption about clients leaving. Two editable notice drafts; not legal advice.

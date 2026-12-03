@@ -1,0 +1,13 @@
+occupation_code,occupation_title,measure,value,unit,series_id,reference_period,release_date,source,source_url
+37-3011,"Landscaping and groundskeeping workers",Employment,952640,workers,OEUN000000000000037301101,May 2025,2026-05-15,BLS OEWS Table 1 and Public API,https://www.bls.gov/news.release/ocwage.t01.htm
+37-3011,"Landscaping and groundskeeping workers","Mean wages, Hourly",20.33,USD per hour,OEUN000000000000037301103,May 2025,2026-05-15,BLS OEWS Table 1 and Public API,https://www.bls.gov/news.release/ocwage.t01.htm
+37-3011,"Landscaping and groundskeeping workers","Mean wages, Annual",42290,USD per year,OEUN000000000000037301104,May 2025,2026-05-15,BLS OEWS Table 1 and Public API,https://www.bls.gov/news.release/ocwage.t01.htm
+37-3011,"Landscaping and groundskeeping workers",Median hourly wages,18.82,USD per hour,OEUN000000000000037301108,May 2025,2026-05-15,BLS OEWS Table 1 and Public API,https://www.bls.gov/news.release/ocwage.t01.htm
+37-1012,"First-line supervisors of landscaping, lawn service, and groundskeeping workers",Employment,130760,workers,OEUN000000000000037101201,May 2025,2026-05-15,BLS OEWS Table 1 and Public API,https://www.bls.gov/news.release/ocwage.t01.htm
+37-1012,"First-line supervisors of landscaping, lawn service, and groundskeeping workers","Mean wages, Hourly",29.31,USD per hour,OEUN000000000000037101203,May 2025,2026-05-15,BLS OEWS Table 1 and Public API,https://www.bls.gov/news.release/ocwage.t01.htm
+37-1012,"First-line supervisors of landscaping, lawn service, and groundskeeping workers","Mean wages, Annual",60960,USD per year,OEUN000000000000037101204,May 2025,2026-05-15,BLS OEWS Table 1 and Public API,https://www.bls.gov/news.release/ocwage.t01.htm
+37-1012,"First-line supervisors of landscaping, lawn service, and groundskeeping workers",Median hourly wages,28.09,USD per hour,OEUN000000000000037101208,May 2025,2026-05-15,BLS OEWS Table 1 and Public API,https://www.bls.gov/news.release/ocwage.t01.htm
+00-0000,All occupations,Employment,155495730,workers,,May 2025,2026-05-15,BLS OEWS Table 1,https://www.bls.gov/news.release/ocwage.t01.htm
+00-0000,All occupations,"Mean wages, Hourly",33.54,USD per hour,,May 2025,2026-05-15,BLS OEWS Table 1,https://www.bls.gov/news.release/ocwage.t01.htm
+00-0000,All occupations,"Mean wages, Annual",69770,USD per year,,May 2025,2026-05-15,BLS OEWS Table 1,https://www.bls.gov/news.release/ocwage.t01.htm
+00-0000,All occupations,Median hourly wages,24.51,USD per hour,,May 2025,2026-05-15,BLS OEWS Table 1,https://www.bls.gov/news.release/ocwage.t01.htm

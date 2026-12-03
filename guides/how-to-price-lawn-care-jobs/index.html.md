@@ -84,6 +84,7 @@ A cheaper weekly mow that omits edging, trimming, fertilizer and cleanup is a di
 
 ## Related guides
 
+- [BLS OEWS wages and lawn-care pricing: hourly, flat, and per area](https://quoteloom.github.io/guides/lawn-care-bls-wages-and-pricing/)
 - [January rate review for recurring home-service work](https://quoteloom.github.io/guides/january-rate-review/)
 - [How to price lawn fertilization and treatment programs](https://quoteloom.github.io/guides/how-to-price-lawn-fertilization/)
 - [How to price Christmas light installation](https://quoteloom.github.io/guides/how-to-price-christmas-light-installation/) (a winter add-on for lawn crews)
