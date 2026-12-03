@@ -117,7 +117,7 @@ The seasonal comparison applies this one visit — this depth, this salt line, t
 
 When you are ready to send a number, paste the lines into the [free Quote Maker](https://quoteloom.github.io/quote-maker/) and download a branded PDF. That document prints as a QUOTE; confirm the driveway, trigger and salt on site before you treat it as firm.
 
-Related: [snow removal pricing: per push vs a seasonal contract](https://quoteloom.github.io/guides/how-to-price-snow-removal/) · [how to set a minimum charge and a walk-away price](https://quoteloom.github.io/guides/minimum-charge-walk-away-price/) · [lawn care pricing calculator](https://quoteloom.github.io/lawn-care-price-calculator/) · [home services tools](https://quoteloom.github.io/home-services/).
+Related: [snow removal pricing: per push vs a seasonal contract](https://quoteloom.github.io/guides/how-to-price-snow-removal/) · [how to set a minimum charge and a walk-away price](https://quoteloom.github.io/guides/minimum-charge-walk-away-price/) · [lawn care pricing calculator](https://quoteloom.github.io/lawn-care-price-calculator/) · [home services tools](https://quoteloom.github.io/home-services/) · [year-end records checklist](https://quoteloom.github.io/guides/home-service-year-end-records-checklist/).
 
 ## Frequently asked questions
 

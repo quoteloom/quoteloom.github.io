@@ -135,7 +135,7 @@ Offer more than one of these services? The **Home Services Business Kit** includ
 
 [Read the guide on pricing lawn care contracts](https://quoteloom.github.io/guides/how-to-price-lawn-care-jobs/)
 
-[January rate review for recurring work](https://quoteloom.github.io/guides/january-rate-review/)
+[January rate review for recurring work](https://quoteloom.github.io/guides/january-rate-review/) · [year-end records checklist](https://quoteloom.github.io/guides/home-service-year-end-records-checklist/)
 
 [BLS OEWS wages and lawn-care pricing](https://quoteloom.github.io/guides/lawn-care-bls-wages-and-pricing/)
 

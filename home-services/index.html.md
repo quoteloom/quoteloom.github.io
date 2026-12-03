@@ -138,6 +138,10 @@ Official May 2025 national wages for landscaping and groundskeeping workers, use
 
 Compare a current recurring rate with a proposed rate using your visits and an owner-entered assumption about clients leaving. Two editable notice drafts; not legal advice.
 
+### [Home-service year-end records checklist for tax season](https://quoteloom.github.io/guides/home-service-year-end-records-checklist/)
+
+Gather invoices, deposits, receipts, a mileage log and equipment records, and compare quoted vs actual cost by job. General record-keeping information, not tax or legal advice.
+
 ### [How to price lawn fertilization and treatment programs](https://quoteloom.github.io/guides/how-to-price-lawn-fertilization/)
 
 Price each application from your product, labor and drive costs, then an annual program price and a monthly installment from your own numbers.

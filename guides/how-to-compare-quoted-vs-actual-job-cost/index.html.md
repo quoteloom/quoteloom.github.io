@@ -83,5 +83,6 @@ No. It is a planning layout with a worked example that reuses numbers already sh
 - [How to price house cleaning jobs](https://quoteloom.github.io/guides/how-to-price-house-cleaning-jobs/)
 - [How to track jobs, quotes and invoices in Notion](https://quoteloom.github.io/guides/track-jobs-quotes-invoices-in-notion/)
 - [How to set minimum charges and a walk-away price](https://quoteloom.github.io/guides/minimum-charge-walk-away-price/)
+- [Home-service year-end records checklist for tax season](https://quoteloom.github.io/guides/home-service-year-end-records-checklist/)
 
 This is a planning aid, not pricing, tax, legal, insurance or accounting advice, and not a guarantee of sales or profit. Example rates and actuals are not market rates. Do not invent deadlines, scarcity or reviews, and do not offer a discount in exchange for a review.

@@ -98,7 +98,7 @@ Activate Pro Remove key from this browser
 
 ## Related guides
 
-For the quote that comes before the invoice, see [how to write a house cleaning or pressure washing quote](https://quoteloom.github.io/guides/how-to-write-a-cleaning-quote/). To keep clients, jobs, quotes and invoices in one Notion workspace, see [how to track jobs, quotes and invoices in Notion](https://quoteloom.github.io/guides/track-jobs-quotes-invoices-in-notion/).
+For the quote that comes before the invoice, see [how to write a house cleaning or pressure washing quote](https://quoteloom.github.io/guides/how-to-write-a-cleaning-quote/). To keep clients, jobs, quotes and invoices in one Notion workspace, see [how to track jobs, quotes and invoices in Notion](https://quoteloom.github.io/guides/track-jobs-quotes-invoices-in-notion/). For a year-end file of invoices, deposits and job costs, see the [home-service year-end records checklist](https://quoteloom.github.io/guides/home-service-year-end-records-checklist/).
 
 ## Frequently asked questions
 

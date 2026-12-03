@@ -5,12 +5,75 @@
   <link href="https://quoteloom.github.io/feed.xml" rel="self" type="application/atom+xml" />
   <link href="https://quoteloom.github.io/" rel="alternate" type="text/html" />
   <id>https://quoteloom.github.io/feed.xml</id>
-  <updated>2026-12-03T07:02:16-07:00</updated>
+  <updated>2026-12-03T16:56:22-07:00</updated>
   <author>
     <name>Quoteloom</name>
     <email>31xzskvm+quoteloom@mail.grokbot.com</email>
   </author>
   <rights>© 2026 Quoteloom</rights>
+  <entry>
+    <title>Home-Service Year-End Records Checklist for Tax Season</title>
+    <link href="https://quoteloom.github.io/guides/home-service-year-end-records-checklist/" rel="alternate" type="text/html" />
+    <link href="https://quoteloom.github.io/guides/home-service-year-end-records-checklist/index.html.md" rel="alternate" type="text/markdown" />
+    <id>https://quoteloom.github.io/guides/home-service-year-end-records-checklist/</id>
+    <published>2026-12-03T16:56:22-07:00</published>
+    <updated>2026-12-03T16:56:22-07:00</updated>
+    <summary>A year-end records checklist for home-service operators: invoices, deposits, receipts, mileage and equipment records. General record-keeping information, not tax or legal advice.</summary>
+  </entry>
+  <entry>
+    <title>How to compare a finished service job with the quote you sent</title>
+    <link href="https://quoteloom.github.io/guides/how-to-compare-quoted-vs-actual-job-cost/" rel="alternate" type="text/html" />
+    <link href="https://quoteloom.github.io/guides/how-to-compare-quoted-vs-actual-job-cost/index.html.md" rel="alternate" type="text/markdown" />
+    <id>https://quoteloom.github.io/guides/how-to-compare-quoted-vs-actual-job-cost/</id>
+    <published>2026-11-27T13:29:48-07:00</published>
+    <updated>2026-12-03T16:56:22-07:00</updated>
+    <summary>After a cleaning or pressure-washing job, compare the quote you sent with the labor, materials and travel you actually spent. Includes a worked $866.40 example and a variance check. Planning aid, not pricing advice.</summary>
+  </entry>
+  <entry>
+    <title>January Rate Review for Recurring Home-Service Work (Using Your Own Numbers)</title>
+    <link href="https://quoteloom.github.io/guides/january-rate-review/" rel="alternate" type="text/html" />
+    <link href="https://quoteloom.github.io/guides/january-rate-review/index.html.md" rel="alternate" type="text/markdown" />
+    <id>https://quoteloom.github.io/guides/january-rate-review/</id>
+    <published>2026-12-02T11:51:35-07:00</published>
+    <updated>2026-12-03T16:56:22-07:00</updated>
+    <summary>Compare a current recurring rate with a proposed rate using visits per month and an owner-entered assumption about how many clients might leave. Includes two editable notice templates. Not legal advice; no typical raise or cancellation rate.</summary>
+  </entry>
+  <entry>
+    <title>Free House Cleaning Pricing Calculator</title>
+    <link href="https://quoteloom.github.io/house-cleaning-price-calculator/" rel="alternate" type="text/html" />
+    <link href="https://quoteloom.github.io/house-cleaning-price-calculator/index.html.md" rel="alternate" type="text/markdown" />
+    <id>https://quoteloom.github.io/house-cleaning-price-calculator/</id>
+    <published>2026-11-20T20:14:14-07:00</published>
+    <updated>2026-12-03T16:56:22-07:00</updated>
+    <summary>Free house cleaning pricing calculator: price a standard, deep or move-out clean by square foot, rooms or the hour, add frequency discounts and extras, and see labor, supplies, travel, profit and the minimum price for your target margin.</summary>
+  </entry>
+  <entry>
+    <title>Free Lawn Care Pricing Calculator</title>
+    <link href="https://quoteloom.github.io/lawn-care-price-calculator/" rel="alternate" type="text/html" />
+    <link href="https://quoteloom.github.io/lawn-care-price-calculator/index.html.md" rel="alternate" type="text/markdown" />
+    <id>https://quoteloom.github.io/lawn-care-price-calculator/</id>
+    <published>2026-11-20T20:14:14-07:00</published>
+    <updated>2026-12-03T16:56:22-07:00</updated>
+    <summary>Free lawn care pricing calculator: enter lot size and seasonal visit counts for mowing, edging, trimming, leaf cleanup, fertilizing and aeration to see the contract total, monthly payment, labor, fuel, profit and the minimum contract price for your target margin.</summary>
+  </entry>
+  <entry>
+    <title>Free Pressure Washing (Power Washing) Pricing and Cost Estimate Calculator</title>
+    <link href="https://quoteloom.github.io/pressure-washing-price-calculator/" rel="alternate" type="text/html" />
+    <link href="https://quoteloom.github.io/pressure-washing-price-calculator/index.html.md" rel="alternate" type="text/markdown" />
+    <id>https://quoteloom.github.io/pressure-washing-price-calculator/</id>
+    <published>2026-11-20T20:14:14-07:00</published>
+    <updated>2026-12-03T16:56:22-07:00</updated>
+    <summary>Free pressure washing (power washing) estimate and cost calculator. Enter surface sizes and your rates for a quote. No signup.</summary>
+  </entry>
+  <entry>
+    <title>Free Snow Removal Price Calculator</title>
+    <link href="https://quoteloom.github.io/snow-removal-price-calculator/" rel="alternate" type="text/html" />
+    <link href="https://quoteloom.github.io/snow-removal-price-calculator/index.html.md" rel="alternate" type="text/markdown" />
+    <id>https://quoteloom.github.io/snow-removal-price-calculator/</id>
+    <published>2026-12-03T07:02:16-07:00</published>
+    <updated>2026-12-03T16:56:22-07:00</updated>
+    <summary>Free snow removal price calculator. Enter your per-push or per-sq-ft rates, depth surcharges, salt, a minimum and a seasonal contract to compare. No signup.</summary>
+  </entry>
   <entry>
     <title>Snow Removal Pricing: Per Push vs a Seasonal Contract</title>
     <link href="https://quoteloom.github.io/guides/how-to-price-snow-removal/" rel="alternate" type="text/html" />
@@ -19,24 +82,6 @@
     <published>2026-11-27T15:49:53-07:00</published>
     <updated>2026-12-03T07:02:16-07:00</updated>
     <summary>Snow removal pricing for a per-push visit vs a seasonal contract, with Angi 2026 homeowner ranges and a cost check that uses the lawn care calculator’s example labor, equipment and travel defaults. Planning aid only, not a market rate.</summary>
-  </entry>
-  <entry>
-    <title>Free Snow Removal Price Calculator</title>
-    <link href="https://quoteloom.github.io/snow-removal-price-calculator/" rel="alternate" type="text/html" />
-    <link href="https://quoteloom.github.io/snow-removal-price-calculator/index.html.md" rel="alternate" type="text/markdown" />
-    <id>https://quoteloom.github.io/snow-removal-price-calculator/</id>
-    <published>2026-12-03T07:02:16-07:00</published>
-    <updated>2026-12-03T07:02:16-07:00</updated>
-    <summary>Free snow removal price calculator. Enter your per-push or per-sq-ft rates, depth surcharges, salt, a minimum and a seasonal contract to compare. No signup.</summary>
-  </entry>
-  <entry>
-    <title>How to compare a finished service job with the quote you sent</title>
-    <link href="https://quoteloom.github.io/guides/how-to-compare-quoted-vs-actual-job-cost/" rel="alternate" type="text/html" />
-    <link href="https://quoteloom.github.io/guides/how-to-compare-quoted-vs-actual-job-cost/index.html.md" rel="alternate" type="text/markdown" />
-    <id>https://quoteloom.github.io/guides/how-to-compare-quoted-vs-actual-job-cost/</id>
-    <published>2026-11-27T13:29:48-07:00</published>
-    <updated>2026-12-02T18:57:08-07:00</updated>
-    <summary>After a cleaning or pressure-washing job, compare the quote you sent with the labor, materials and travel you actually spent. Includes a worked $866.40 example and a variance check. Planning aid, not pricing advice.</summary>
   </entry>
   <entry>
     <title>How to Price Driveway and Concrete Cleaning (2026 Guide)</title>
@@ -93,15 +138,6 @@
     <summary>A simple Notion workflow for a one-person or small home-service business: clients, jobs, quotes and invoices, with a worked $866.40 example and links to the free Quote Maker and Invoice Maker. Planning aid, not field-service software.</summary>
   </entry>
   <entry>
-    <title>Free Pressure Washing (Power Washing) Pricing and Cost Estimate Calculator</title>
-    <link href="https://quoteloom.github.io/pressure-washing-price-calculator/" rel="alternate" type="text/html" />
-    <link href="https://quoteloom.github.io/pressure-washing-price-calculator/index.html.md" rel="alternate" type="text/markdown" />
-    <id>https://quoteloom.github.io/pressure-washing-price-calculator/</id>
-    <published>2026-11-20T20:14:14-07:00</published>
-    <updated>2026-12-02T18:57:08-07:00</updated>
-    <summary>Free pressure washing (power washing) estimate and cost calculator. Enter surface sizes and your rates for a quote. No signup.</summary>
-  </entry>
-  <entry>
     <title>How to Price Lawn Care and Seasonal Mowing Contracts</title>
     <link href="https://quoteloom.github.io/guides/how-to-price-lawn-care-jobs/" rel="alternate" type="text/html" />
     <link href="https://quoteloom.github.io/guides/how-to-price-lawn-care-jobs/index.html.md" rel="alternate" type="text/markdown" />
@@ -120,15 +156,6 @@
     <summary>Use May 2025 BLS OEWS national wages for landscaping and groundskeeping workers as a labor-cost floor, then compare hourly, flat, and per-area (per sq ft, per acre, or per visit) pricing in the free lawn-care calculator. A mean wage is not a recommended customer price.</summary>
   </entry>
   <entry>
-    <title>Free Lawn Care Pricing Calculator</title>
-    <link href="https://quoteloom.github.io/lawn-care-price-calculator/" rel="alternate" type="text/html" />
-    <link href="https://quoteloom.github.io/lawn-care-price-calculator/index.html.md" rel="alternate" type="text/markdown" />
-    <id>https://quoteloom.github.io/lawn-care-price-calculator/</id>
-    <published>2026-11-20T20:14:14-07:00</published>
-    <updated>2026-12-02T17:01:34-07:00</updated>
-    <summary>Free lawn care pricing calculator: enter lot size and seasonal visit counts for mowing, edging, trimming, leaf cleanup, fertilizing and aeration to see the contract total, monthly payment, labor, fuel, profit and the minimum contract price for your target margin.</summary>
-  </entry>
-  <entry>
     <title>Free Airbnb Income and Profit Calculator</title>
     <link href="https://quoteloom.github.io/airbnb-profit-calculator/" rel="alternate" type="text/html" />
     <link href="https://quoteloom.github.io/airbnb-profit-calculator/index.html.md" rel="alternate" type="text/markdown" />
@@ -145,24 +172,6 @@
     <published>2026-11-21T08:36:40-07:00</published>
     <updated>2026-12-02T11:51:35-07:00</updated>
     <summary>Price a house cleaning visit by the room, the square foot or the hour, apply a frequency discount, and check labor, supplies and travel against your target margin. Includes a worked example and 2026 ranges from Angi and HomeAdvisor.</summary>
-  </entry>
-  <entry>
-    <title>January Rate Review for Recurring Home-Service Work (Using Your Own Numbers)</title>
-    <link href="https://quoteloom.github.io/guides/january-rate-review/" rel="alternate" type="text/html" />
-    <link href="https://quoteloom.github.io/guides/january-rate-review/index.html.md" rel="alternate" type="text/markdown" />
-    <id>https://quoteloom.github.io/guides/january-rate-review/</id>
-    <published>2026-12-02T11:51:35-07:00</published>
-    <updated>2026-12-02T11:51:35-07:00</updated>
-    <summary>Compare a current recurring rate with a proposed rate using visits per month and an owner-entered assumption about how many clients might leave. Includes two editable notice templates. Not legal advice; no typical raise or cancellation rate.</summary>
-  </entry>
-  <entry>
-    <title>Free House Cleaning Pricing Calculator</title>
-    <link href="https://quoteloom.github.io/house-cleaning-price-calculator/" rel="alternate" type="text/html" />
-    <link href="https://quoteloom.github.io/house-cleaning-price-calculator/index.html.md" rel="alternate" type="text/markdown" />
-    <id>https://quoteloom.github.io/house-cleaning-price-calculator/</id>
-    <published>2026-11-20T20:14:14-07:00</published>
-    <updated>2026-12-02T11:51:35-07:00</updated>
-    <summary>Free house cleaning pricing calculator: price a standard, deep or move-out clean by square foot, rooms or the hour, add frequency discounts and extras, and see labor, supplies, travel, profit and the minimum price for your target margin.</summary>
   </entry>
   <entry>
     <title>How to Price Pressure Washing (Power Washing): 2027 Rate Planning</title>

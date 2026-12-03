@@ -170,3 +170,5 @@ An estimate is an approximate price that can change if the job is different on s
 ### Does the PDF say estimate or quote?
 
 The PDF prints as a QUOTE. This tool does not produce an estimate document. If the price is still approximate and may change on site, say that in your terms; when you send the PDF, you are sending a quote for the agreed scope.
+
+To file copies of quotes and invoices with deposits and job-cost notes at year end, see the [home-service year-end records checklist](https://quoteloom.github.io/guides/home-service-year-end-records-checklist/). It is general record-keeping information, not tax advice.

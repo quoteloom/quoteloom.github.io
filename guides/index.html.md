@@ -152,6 +152,12 @@ Compare a current recurring rate with a proposed rate using your visits and an o
 
 [Read the guide](https://quoteloom.github.io/guides/january-rate-review/)
 
+### [Home-service year-end records checklist for tax season](https://quoteloom.github.io/guides/home-service-year-end-records-checklist/)
+
+Gather invoices, deposits, receipts, a mileage log and equipment records, and compare quoted vs actual cost by job. General record-keeping information, not tax or legal advice.
+
+[Read the guide](https://quoteloom.github.io/guides/home-service-year-end-records-checklist/)
+
 ### [How to price lawn fertilization and treatment programs](https://quoteloom.github.io/guides/how-to-price-lawn-fertilization/)
 
 Price each application from your own product, labor and drive costs, apply a margin and a minimum, and turn it into an annual or monthly program price.

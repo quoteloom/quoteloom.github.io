@@ -442,6 +442,12 @@ Compare a current recurring rate with a proposed rate, using visits per month an
 
 [Read the guide](https://quoteloom.github.io/guides/january-rate-review/)
 
+### Home-service year-end records checklist for tax season
+
+Gather invoices, deposits, receipts, a mileage log and equipment records, and compare quoted vs actual cost by job. General record-keeping information, not tax or legal advice.
+
+[Read the guide](https://quoteloom.github.io/guides/home-service-year-end-records-checklist/)
+
 ### How to bid window cleaning
 
 Price residential and storefront glass per window, pane, hour or square foot, add screens, tracks, hard water and height, and check the bid against labor and travel.

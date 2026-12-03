@@ -88,7 +88,7 @@ Offer more than one of these services? The **Home Services Business Kit** includ
 
 [Read the guide on pricing house cleaning jobs](https://quoteloom.github.io/guides/how-to-price-house-cleaning-jobs/)
 
-[January rate review for recurring work](https://quoteloom.github.io/guides/january-rate-review/)
+[January rate review for recurring work](https://quoteloom.github.io/guides/january-rate-review/) · [year-end records checklist](https://quoteloom.github.io/guides/home-service-year-end-records-checklist/)
 
 [More about the spreadsheet](https://quoteloom.github.io/#house-cleaning)
 

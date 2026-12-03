@@ -79,6 +79,7 @@ No. They are short, factual drafts you can edit. A sample message does not chang
 - [Free house cleaning pricing calculator](https://quoteloom.github.io/house-cleaning-price-calculator/)
 - [Free lawn care pricing calculator](https://quoteloom.github.io/lawn-care-price-calculator/)
 - [Free Quote Maker](https://quoteloom.github.io/quote-maker/)
+- [Home-service year-end records checklist for tax season](https://quoteloom.github.io/guides/home-service-year-end-records-checklist/)
 
 ## Sources
 
