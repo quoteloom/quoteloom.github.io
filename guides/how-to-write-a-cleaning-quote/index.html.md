@@ -15,7 +15,7 @@ This guide is about the document, not the first-time pricing math. You still nee
 Write the quote after you know the work, the travel, and a floor you will not go below. If you have not priced the visit yet, start with the matching guide and calculator:
 
 - [How to price house cleaning jobs](https://quoteloom.github.io/guides/how-to-price-house-cleaning-jobs/) · [Free house cleaning calculator](https://quoteloom.github.io/house-cleaning-price-calculator/)
-- [How much to charge for pressure washing](https://quoteloom.github.io/guides/how-much-to-charge-for-pressure-washing/) · [Free pressure washing calculator](https://quoteloom.github.io/pressure-washing-price-calculator/)
+- [How much to charge for pressure washing](https://quoteloom.github.io/guides/how-much-to-charge-for-pressure-washing/) · [Free pressure washing estimate calculator](https://quoteloom.github.io/pressure-washing-price-calculator/)
 - [How to set a minimum charge and a walk-away price](https://quoteloom.github.io/guides/minimum-charge-walk-away-price/)
 
 Those pages also cite 2026 homeowner-facing ranges from Angi and HomeAdvisor, which are national figures, not your rate. Use your own times and costs.

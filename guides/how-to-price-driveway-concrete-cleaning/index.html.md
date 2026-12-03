@@ -121,7 +121,7 @@ Labor cost should be what a worker-hour really costs you, not just the wage. The
 8. **Using wage instead of full labor cost.** Payroll costs and drive time belong in the cost.
 9. **Forgetting the round trip.** Charge travel on the real round-trip miles.
 
-**Check the margin before you send the number.** The free [pressure washing calculator](https://quoteloom.github.io/pressure-washing-price-calculator/) has a driveway / concrete line using Quoteloom’s example rate ($0.18 per sq ft, $150 minimum) and shows labor, chemicals, travel, profit and the minimum price for your target margin. It has no lines for stain treatment or sealing: add those by hand. Nothing is stored.
+**Check the margin before you send the number.** The free [pressure washing estimate calculator](https://quoteloom.github.io/pressure-washing-price-calculator/) has a driveway / concrete line using Quoteloom’s example rate ($0.18 per sq ft, $150 minimum) and shows labor, chemicals, travel, profit and the minimum price for your target margin. It has no lines for stain treatment or sealing: add those by hand. Nothing is stored.
 
 The Pressure Washing Business Starter Kit includes a spreadsheet where you edit prices, minimums, production rates and chemical costs (it adds equipment, overhead, a job log and a seasonal projection), plus a rate card, quote and invoice templates, job checklists, a sample service agreement (not legal advice) and follow-up scripts.
 

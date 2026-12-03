@@ -120,7 +120,7 @@ Now a small roof: a one-story house with a 900 sq ft footprint at 4/12 pitch is 
 8. **Using wage instead of full labor cost.** Payroll costs and drive time belong in the cost.
 9. **Promising permanent results.** ARMA says the effect is temporary. Say so, and offer a maintenance visit.
 
-**Check the margin before you send the number.** The free [pressure washing calculator](https://quoteloom.github.io/pressure-washing-price-calculator/) has a roof soft wash line using Quoteloom’s example rate ($0.40 per sq ft, $400 minimum) and shows labor, chemicals, travel, profit and the minimum price for your target margin. It does not adjust for pitch, stories or material: enter the sloped roof area and add surcharges by hand. Nothing is stored.
+**Check the margin before you send the number.** The free [pressure washing estimate calculator](https://quoteloom.github.io/pressure-washing-price-calculator/) has a roof soft wash line using Quoteloom’s example rate ($0.40 per sq ft, $400 minimum) and shows labor, chemicals, travel, profit and the minimum price for your target margin. It does not adjust for pitch, stories or material: enter the sloped roof area and add surcharges by hand. Nothing is stored.
 
 The Pressure Washing Business Starter Kit includes a spreadsheet that adds equipment, overhead, a job log and a seasonal projection, plus a rate card, quote and invoice templates, job checklists, a sample service agreement (not legal advice) and follow-up scripts.
 

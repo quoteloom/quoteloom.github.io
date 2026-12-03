@@ -36,7 +36,7 @@ Actual profit, if you still invoice the agreed **$866.40**: 866.40 − 372.30 = 
 
 Cost variance: 372.30 − 311.30 = **$61.00** over the plan. Profit is **$61.00** lower than the $555.10 you saw on the cost check ($45.00 + $16.00). The job is still profitable in this illustration. It is less profitable than the quote-time check said, which is the point of writing the actuals down.
 
-You can run the same three-column review on a house-cleaning visit. The quote-writing guide’s cleaning example is a **$174.50** biweekly clean with a fridge add-on and a planned cost of **$103.90**. If actual labor and supplies came in higher, subtract them from $174.50 the same way. Use the [pressure washing calculator](https://quoteloom.github.io/pressure-washing-price-calculator/) or the [house cleaning calculator](https://quoteloom.github.io/house-cleaning-price-calculator/) for the planned column, then replace those cost lines with what you recorded.
+You can run the same three-column review on a house-cleaning visit. The quote-writing guide’s cleaning example is a **$174.50** biweekly clean with a fridge add-on and a planned cost of **$103.90**. If actual labor and supplies came in higher, subtract them from $174.50 the same way. Use the [pressure washing estimate calculator](https://quoteloom.github.io/pressure-washing-price-calculator/) or the [house cleaning calculator](https://quoteloom.github.io/house-cleaning-price-calculator/) for the planned column, then replace those cost lines with what you recorded.
 
 ## Where to keep the quote and the actuals
 

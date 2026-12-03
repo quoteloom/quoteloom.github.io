@@ -92,7 +92,7 @@ Do not invent deadlines or fake scarcity to push a customer over your price. A c
 5. **Discounting price instead of scope.** Cut the work, not the margin.
 6. **Never revisiting the numbers.** Recalculate when fuel, wages, overhead or job volume change.
 
-**Check the minimum and the margin with your own numbers.** The free [pressure washing](https://quoteloom.github.io/pressure-washing-price-calculator/), [house cleaning](https://quoteloom.github.io/house-cleaning-price-calculator/) and [lawn care](https://quoteloom.github.io/lawn-care-price-calculator/) calculators show labor, supplies, travel, profit and the minimum price for your target margin on a job or seasonal contract. Nothing is stored.
+**Check the minimum and the margin with your own numbers.** The free [pressure washing estimate calculator](https://quoteloom.github.io/pressure-washing-price-calculator/), [house cleaning](https://quoteloom.github.io/house-cleaning-price-calculator/) and [lawn care](https://quoteloom.github.io/lawn-care-price-calculator/) calculators show labor, supplies, travel, profit and the minimum price for your target margin on a job or seasonal contract. Nothing is stored.
 
 **Put the minimum on every quote.** The free [Quote Maker](https://quoteloom.github.io/quote-maker/) makes a branded PDF quote in your browser with your logo, line items and notes such as your minimum service charge. Free, no signup. [Quote Maker Pro](https://quoteloom.gumroad.com/l/quote-maker-pro) is US$7/month.
 

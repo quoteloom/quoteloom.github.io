@@ -111,7 +111,7 @@ The EPA defines an illicit discharge to an MS4 as any discharge that is not comp
 - [How to price roof soft washing](https://quoteloom.github.io/guides/how-to-price-roof-soft-washing/) (a roof is a different job)
 - [How to price driveway and concrete cleaning](https://quoteloom.github.io/guides/how-to-price-driveway-concrete-cleaning/)
 - [How to price gutter cleaning per linear foot](https://quoteloom.github.io/guides/how-to-price-gutter-cleaning/)
-- [Free pressure washing calculator](https://quoteloom.github.io/pressure-washing-price-calculator/)
+- [Free pressure washing estimate calculator](https://quoteloom.github.io/pressure-washing-price-calculator/)
 - [Pressure Washing Business Starter Kit](https://quoteloom.github.io/pressure-washing-business-starter-kit/)
 
 ## Sources

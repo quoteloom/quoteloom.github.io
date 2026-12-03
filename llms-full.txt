@@ -2656,7 +2656,7 @@ Actual profit, if you still invoice the agreed **$866.40**: 866.40 − 372.30 = 
 
 Cost variance: 372.30 − 311.30 = **$61.00** over the plan. Profit is **$61.00** lower than the $555.10 you saw on the cost check ($45.00 + $16.00). The job is still profitable in this illustration. It is less profitable than the quote-time check said, which is the point of writing the actuals down.
 
-You can run the same three-column review on a house-cleaning visit. The quote-writing guide’s cleaning example is a **$174.50** biweekly clean with a fridge add-on and a planned cost of **$103.90**. If actual labor and supplies came in higher, subtract them from $174.50 the same way. Use the [pressure washing calculator](https://quoteloom.github.io/pressure-washing-price-calculator/) or the [house cleaning calculator](https://quoteloom.github.io/house-cleaning-price-calculator/) for the planned column, then replace those cost lines with what you recorded.
+You can run the same three-column review on a house-cleaning visit. The quote-writing guide’s cleaning example is a **$174.50** biweekly clean with a fridge add-on and a planned cost of **$103.90**. If actual labor and supplies came in higher, subtract them from $174.50 the same way. Use the [pressure washing estimate calculator](https://quoteloom.github.io/pressure-washing-price-calculator/) or the [house cleaning calculator](https://quoteloom.github.io/house-cleaning-price-calculator/) for the planned column, then replace those cost lines with what you recorded.
 
 ## Where to keep the quote and the actuals
 
@@ -3156,7 +3156,7 @@ Labor cost should be what a worker-hour really costs you, not just the wage. The
 8. **Using wage instead of full labor cost.** Payroll costs and drive time belong in the cost.
 9. **Forgetting the round trip.** Charge travel on the real round-trip miles.
 
-**Check the margin before you send the number.** The free [pressure washing calculator](https://quoteloom.github.io/pressure-washing-price-calculator/) has a driveway / concrete line using Quoteloom’s example rate ($0.18 per sq ft, $150 minimum) and shows labor, chemicals, travel, profit and the minimum price for your target margin. It has no lines for stain treatment or sealing: add those by hand. Nothing is stored.
+**Check the margin before you send the number.** The free [pressure washing estimate calculator](https://quoteloom.github.io/pressure-washing-price-calculator/) has a driveway / concrete line using Quoteloom’s example rate ($0.18 per sq ft, $150 minimum) and shows labor, chemicals, travel, profit and the minimum price for your target margin. It has no lines for stain treatment or sealing: add those by hand. Nothing is stored.
 
 The Pressure Washing Business Starter Kit includes a spreadsheet where you edit prices, minimums, production rates and chemical costs (it adds equipment, overhead, a job log and a seasonal projection), plus a rate card, quote and invoice templates, job checklists, a sample service agreement (not legal advice) and follow-up scripts.
 
@@ -3573,7 +3573,7 @@ The EPA defines an illicit discharge to an MS4 as any discharge that is not comp
 - [How to price roof soft washing](https://quoteloom.github.io/guides/how-to-price-roof-soft-washing/) (a roof is a different job)
 - [How to price driveway and concrete cleaning](https://quoteloom.github.io/guides/how-to-price-driveway-concrete-cleaning/)
 - [How to price gutter cleaning per linear foot](https://quoteloom.github.io/guides/how-to-price-gutter-cleaning/)
-- [Free pressure washing calculator](https://quoteloom.github.io/pressure-washing-price-calculator/)
+- [Free pressure washing estimate calculator](https://quoteloom.github.io/pressure-washing-price-calculator/)
 - [Pressure Washing Business Starter Kit](https://quoteloom.github.io/pressure-washing-business-starter-kit/)
 
 ## Sources
@@ -4185,7 +4185,7 @@ Now a small roof: a one-story house with a 900 sq ft footprint at 4/12 pitch is 
 8. **Using wage instead of full labor cost.** Payroll costs and drive time belong in the cost.
 9. **Promising permanent results.** ARMA says the effect is temporary. Say so, and offer a maintenance visit.
 
-**Check the margin before you send the number.** The free [pressure washing calculator](https://quoteloom.github.io/pressure-washing-price-calculator/) has a roof soft wash line using Quoteloom’s example rate ($0.40 per sq ft, $400 minimum) and shows labor, chemicals, travel, profit and the minimum price for your target margin. It does not adjust for pitch, stories or material: enter the sloped roof area and add surcharges by hand. Nothing is stored.
+**Check the margin before you send the number.** The free [pressure washing estimate calculator](https://quoteloom.github.io/pressure-washing-price-calculator/) has a roof soft wash line using Quoteloom’s example rate ($0.40 per sq ft, $400 minimum) and shows labor, chemicals, travel, profit and the minimum price for your target margin. It does not adjust for pitch, stories or material: enter the sloped roof area and add surcharges by hand. Nothing is stored.
 
 The Pressure Washing Business Starter Kit includes a spreadsheet that adds equipment, overhead, a job log and a seasonal projection, plus a rate card, quote and invoice templates, job checklists, a sample service agreement (not legal advice) and follow-up scripts.
 
@@ -4830,7 +4830,7 @@ This guide is about the document, not the first-time pricing math. You still nee
 Write the quote after you know the work, the travel, and a floor you will not go below. If you have not priced the visit yet, start with the matching guide and calculator:
 
 - [How to price house cleaning jobs](https://quoteloom.github.io/guides/how-to-price-house-cleaning-jobs/) · [Free house cleaning calculator](https://quoteloom.github.io/house-cleaning-price-calculator/)
-- [How much to charge for pressure washing](https://quoteloom.github.io/guides/how-much-to-charge-for-pressure-washing/) · [Free pressure washing calculator](https://quoteloom.github.io/pressure-washing-price-calculator/)
+- [How much to charge for pressure washing](https://quoteloom.github.io/guides/how-much-to-charge-for-pressure-washing/) · [Free pressure washing estimate calculator](https://quoteloom.github.io/pressure-washing-price-calculator/)
 - [How to set a minimum charge and a walk-away price](https://quoteloom.github.io/guides/minimum-charge-walk-away-price/)
 
 Those pages also cite 2026 homeowner-facing ranges from Angi and HomeAdvisor, which are national figures, not your rate. Use your own times and costs.
@@ -5327,7 +5327,7 @@ Do not invent deadlines or fake scarcity to push a customer over your price. A c
 5. **Discounting price instead of scope.** Cut the work, not the margin.
 6. **Never revisiting the numbers.** Recalculate when fuel, wages, overhead or job volume change.
 
-**Check the minimum and the margin with your own numbers.** The free [pressure washing](https://quoteloom.github.io/pressure-washing-price-calculator/), [house cleaning](https://quoteloom.github.io/house-cleaning-price-calculator/) and [lawn care](https://quoteloom.github.io/lawn-care-price-calculator/) calculators show labor, supplies, travel, profit and the minimum price for your target margin on a job or seasonal contract. Nothing is stored.
+**Check the minimum and the margin with your own numbers.** The free [pressure washing estimate calculator](https://quoteloom.github.io/pressure-washing-price-calculator/), [house cleaning](https://quoteloom.github.io/house-cleaning-price-calculator/) and [lawn care](https://quoteloom.github.io/lawn-care-price-calculator/) calculators show labor, supplies, travel, profit and the minimum price for your target margin on a job or seasonal contract. Nothing is stored.
 
 **Put the minimum on every quote.** The free [Quote Maker](https://quoteloom.github.io/quote-maker/) makes a branded PDF quote in your browser with your logo, line items and notes such as your minimum service charge. Free, no signup. [Quote Maker Pro](https://quoteloom.gumroad.com/l/quote-maker-pro) is US$7/month.
 
@@ -5999,7 +5999,7 @@ Optional, but useful: a services-and-rates list you quote from, a checklist for 
 ## A simple path through a job
 
 1. **Inquiry.** Add or update the client. Note how they found you, if you care about that later.
-2. **Price the work.** Use your rate list and, if you want a cost check, the free [pressure washing](https://quoteloom.github.io/pressure-washing-price-calculator/), [house cleaning](https://quoteloom.github.io/house-cleaning-price-calculator/) or [lawn care](https://quoteloom.github.io/lawn-care-price-calculator/) calculator. Write a walk-away number before you talk price; see [minimum charges and walk-away prices](https://quoteloom.github.io/guides/minimum-charge-walk-away-price/).
+2. **Price the work.** Use your rate list and, if you want a cost check, the free [pressure washing estimate calculator](https://quoteloom.github.io/pressure-washing-price-calculator/), [house cleaning](https://quoteloom.github.io/house-cleaning-price-calculator/) or [lawn care](https://quoteloom.github.io/lawn-care-price-calculator/) calculator. Write a walk-away number before you talk price; see [minimum charges and walk-away prices](https://quoteloom.github.io/guides/minimum-charge-walk-away-price/).
 3. **Send a quote.** Put the scope, exclusions, line items, total and a validity date on a PDF. [How to write a house cleaning or pressure washing quote](https://quoteloom.github.io/guides/how-to-write-a-cleaning-quote/) covers the document. Log the same totals in Notion as a quote row, status Sent.
 4. **Book the job.** When they accept, mark the quote Accepted, add a job with the date, and (if you take a deposit) record it.
 5. **Do the work, then invoice.** Invoice the same lines you quoted unless you agreed a change. The Invoice Maker can import a Quote Maker draft in the same browser. Log the invoice in Notion, with amount paid and amount due.
@@ -6953,7 +6953,11 @@ HTML: https://quoteloom.github.io/pressure-washing-price-calculator/
 
 Source: https://quoteloom.github.io/pressure-washing-price-calculator/
 
+[Home](https://quoteloom.github.io/) · [Home services](https://quoteloom.github.io/home-services/) · Pressure washing estimate calculator
+
 # Free pressure washing and power washing pricing and cost estimate calculator
+
+Last reviewed: December 2026 · Quoteloom
 
 Enter the job sizes, a discount if you offer one, and your labor and travel costs. You get a quote, hours, labor, chemicals, mileage, profit and the minimum price that hits your target margin. No signup; it runs in your browser and nothing is stored. Use it as a cost estimator for house, driveway, deck, roof and gutter jobs.
 
@@ -6998,7 +7002,34 @@ Measure each surface (or use a site estimate you trust) and apply your price per
 
 Chemicals should follow the surface you are treating, and mileage should include the real round trip, not just the driveway. When the margin on the quote is below your target, raise the price to at least the “minimum price for target,” or decline the job. The example rates on this page are starting points from the Quoteloom workbook (house wash $0.20/sq ft with a $250 minimum, driveway $0.18 with a $150 minimum, deck $0.75 with a $200 minimum, roof soft wash $0.40 with a $400 minimum, gutters $1.50/linear ft with a $125 minimum). They are not market rates.
 
-Related guides: [how to price pressure washing (power washing)](https://quoteloom.github.io/guides/how-much-to-charge-for-pressure-washing/) · [how to price pressure washing per square foot](https://quoteloom.github.io/guides/pressure-washing-price-per-square-foot/) · [how to price a house wash](https://quoteloom.github.io/guides/how-to-price-house-washing/) · [how to price driveway and concrete cleaning](https://quoteloom.github.io/guides/how-to-price-driveway-concrete-cleaning/) · [how to price roof soft washing](https://quoteloom.github.io/guides/how-to-price-roof-soft-washing/).
+Related guides: [how to price pressure washing (power washing)](https://quoteloom.github.io/guides/how-much-to-charge-for-pressure-washing/) · [how to price pressure washing per square foot](https://quoteloom.github.io/guides/pressure-washing-price-per-square-foot/) · [how to price a house wash](https://quoteloom.github.io/guides/how-to-price-house-washing/) · [how to price driveway and concrete cleaning](https://quoteloom.github.io/guides/how-to-price-driveway-concrete-cleaning/) · [how to price roof soft washing](https://quoteloom.github.io/guides/how-to-price-roof-soft-washing/) · [how to write a pressure washing business plan](https://quoteloom.github.io/guides/pressure-washing-business-plan/).
+
+## What goes into a pressure washing estimate
+
+Every figure this calculator prints comes from the formula in its own script, not from a survey of what other companies charge. You enter surface sizes and, if you change the defaults, your own prices, plus a discount, mileage, setup time, crew size, labor cost and a target margin.
+
+The five services are house wash (siding), driveway or concrete, deck, roof soft wash and gutter cleaning. A surface left at size 0 is skipped and does not add a minimum. A discount applies to the subtotal only; it does not change hours, chemicals or travel. Setup hours are added once when any work is on the job. Labor should use the loaded cost of an hour, not only the cash wage. Travel should use the real round trip. This free page’s job cost is labor + chemicals + travel; it does not add equipment wear or allocated monthly overhead. The minimum price for your target is the cost-based floor in that list. None of those steps invents a market rate. The starting prices, minimums, production rates and chemical costs are labeled examples from the Quoteloom workbook. Replace every one of them. They are not a recommended 2026 or 2027 price list.
+
+## Worked example: the default house, driveway and gutter job
+
+These are the calculator’s own default inputs, labeled as examples, not a job we surveyed. Deck and roof stay at 0 and are skipped. The other defaults are a 5% discount, 24 round-trip miles at $0.70 per mile, 0.75 setup hours, a two-person crew at $22 per worker-hour and a 35% target margin.
+
+- House wash: 2,400 sq ft × $0.20 = $480.00 (above the $250 minimum). Hours = 2,400 ÷ 1,500 = 1.6. Chemicals = $48.00.
+- Driveway / concrete: 900 sq ft × $0.18 = $162.00 (above the $150 minimum). Hours = 900 ÷ 800 = 1.125. Chemicals = $9.00.
+- Gutters: 180 linear ft × $1.50 = $270.00 (above the $125 minimum). Hours = 180 ÷ 100 = 1.8. Chemicals = $5.40.
+
+Subtotal = $480.00 + $162.00 + $270.00 = **$912.00**. After a 5% discount the **quoted price is $866.40**. Crew hours = 1.6 + 1.125 + 1.8 + 0.75 setup = 5.275 hours, which the results panel rounds to **5.28**. Labor = 5.275 × 2 × $22 = **$232.10**. Chemicals = $48.00 + $9.00 + $5.40 = **$62.40**. Travel = 24 × $0.70 = **$16.80**. Job cost = $232.10 + $62.40 + $16.80 = **$311.30** (equipment and overhead are not included on this free page). Profit = $866.40 − $311.30 = **$555.10**. Margin = $555.10 ÷ $866.40 = **64.1%**. The minimum price for a 35% target is $311.30 ÷ 0.65 = **$478.92**. The example quote meets the target on these inputs. A test in this site’s repository checks that these figures match the published formula for these inputs, as arithmetic, not as a typical price.
+
+## Common estimating mistakes
+
+- **Measuring the wrong surface.** Price a house-wash line from the wall or siding area you will actually clean, not from the home’s listed living area. See the [house-wash guide](https://quoteloom.github.io/guides/how-to-price-house-washing/), the [per-square-foot guide](https://quoteloom.github.io/guides/pressure-washing-price-per-square-foot/) and the [roof soft-wash guide](https://quoteloom.github.io/guides/how-to-price-roof-soft-washing/).
+- **Leaving a surface at 0 when you will do the work, or filling one in when you will not.** Size 0 skips that service and its minimum.
+- **Treating the example rates as a market table.** The starting prices and minimums are placeholders. This page does not publish typical contractor rates. For a method that uses only rates you enter, see the [2027 pricing guide](https://quoteloom.github.io/guides/how-much-to-charge-for-pressure-washing/).
+- **Ignoring the service minimum, a thin discount, a cash-wage labor figure, or a one-way mileage.** Labor is hours × crew size × the labor cost you enter. Travel is miles × cost per mile. The minimum price for your target is job cost ÷ (1 − target). Confirm sizes on site. This free calculator includes labor, chemicals and travel only. The [Quote Maker](https://quoteloom.github.io/quote-maker/) can turn your numbers into a PDF quote.
+
+## Methodology and limitations
+
+The calculator is a static page that runs in your browser. The formula lives in `assets/pressure-washing.js`. It does not look up city averages, call a server or store your inputs. The model includes the five services, a discount on the subtotal, setup hours added once when there is work, labor, chemicals and mileage. It does not include equipment wear, allocated monthly overhead, sales tax, a deposit or a job log. The minimum-price line is a cost-based floor for the target you type, not a legal or trade-association rate. The same method is described in the [guide on how to price pressure washing (power washing)](https://quoteloom.github.io/guides/how-much-to-charge-for-pressure-washing/) and in the [pressure washing business plan guide](https://quoteloom.github.io/guides/pressure-washing-business-plan/). This page is a planning aid, not pricing, tax, legal or accounting advice, and not a market survey. There is no named individual author. Last reviewed: December 2026.
 
 ## How it's calculated
 
@@ -7031,6 +7062,10 @@ Offer more than one of these services? The **Home Services Business Kit** includ
 Looking up how to price pressure washing or power washing? The [pricing guide](https://quoteloom.github.io/guides/how-much-to-charge-for-pressure-washing/) uses this calculator’s formula and has a short 2027 rate planner that uses only the rates you enter.
 
 [Read the pressure washing pricing guide](https://quoteloom.github.io/guides/how-much-to-charge-for-pressure-washing/) · [How to price pressure washing per square foot](https://quoteloom.github.io/guides/pressure-washing-price-per-square-foot/) · [How to price a house wash](https://quoteloom.github.io/guides/how-to-price-house-washing/)
+
+## Other free tools
+
+Use the estimate in the [free Quote Maker](https://quoteloom.github.io/quote-maker/) to build a branded PDF quote, or check missing terms with the [quote and scope gap checker](https://quoteloom.github.io/quote-checker/). Other free calculators on this site include [house cleaning](https://quoteloom.github.io/house-cleaning-price-calculator/), [lawn care](https://quoteloom.github.io/lawn-care-price-calculator/), [window cleaning](https://quoteloom.github.io/window-cleaning-price-calculator/), [gutter cleaning](https://quoteloom.github.io/gutter-cleaning-price-calculator/), [commercial cleaning bids](https://quoteloom.github.io/commercial-cleaning-bid-calculator/), [mobile detailing](https://quoteloom.github.io/mobile-detailing-price-calculator/) and the [Invoice Maker](https://quoteloom.github.io/invoice-maker/).
 
 ## Frequently asked questions
 
@@ -7065,8 +7100,6 @@ No. Treat it as a starting estimate until you have seen the job and agreed the s
 ### What are typical pressure washing contractor rates?
 
 This calculator does not publish typical contractor rates or a market-rate table. You enter your own prices per unit, service minimums, labor, chemical and travel costs. For the method of setting those rates from your own numbers, see how to price pressure washing (power washing). [Read the 2027 pricing guide](https://quoteloom.github.io/guides/how-much-to-charge-for-pressure-washing/).
-
-Other free calculators: [window cleaning](https://quoteloom.github.io/window-cleaning-price-calculator/), [gutter cleaning](https://quoteloom.github.io/gutter-cleaning-price-calculator/), [house cleaning](https://quoteloom.github.io/house-cleaning-price-calculator/), [lawn care](https://quoteloom.github.io/lawn-care-price-calculator/), [rental cash flow](https://quoteloom.github.io/rental-calculator/), [Airbnb profit](https://quoteloom.github.io/airbnb-profit-calculator/), [trucking cost per mile](https://quoteloom.github.io/trucking-cost-per-mile-calculator/).
 
 
 
