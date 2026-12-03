@@ -5,8 +5,92 @@
     <link>https://quoteloom.github.io/</link>
     <description>Guides and free calculators from Quoteloom. Planning tools, not financial, legal, insurance or tax advice.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 17:01:34 -0700</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 07:02:16 -0700</lastBuildDate>
     <atom:link href="https://quoteloom.github.io/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Snow Removal Pricing: Per Push vs a Seasonal Contract</title>
+      <link>https://quoteloom.github.io/guides/how-to-price-snow-removal/</link>
+      <guid isPermaLink="true">https://quoteloom.github.io/guides/how-to-price-snow-removal/</guid>
+      <description>Snow removal pricing for a per-push visit vs a seasonal contract, with Angi 2026 homeowner ranges and a cost check that uses the lawn care calculator’s example labor, equipment and travel defaults. Planning aid only, not a market rate.</description>
+      <pubDate>Fri, 27 Nov 2026 15:49:53 -0700</pubDate>
+    </item>
+    <item>
+      <title>Free Snow Removal Price Calculator</title>
+      <link>https://quoteloom.github.io/snow-removal-price-calculator/</link>
+      <guid isPermaLink="true">https://quoteloom.github.io/snow-removal-price-calculator/</guid>
+      <description>Free snow removal price calculator. Enter your per-push or per-sq-ft rates, depth surcharges, salt, a minimum and a seasonal contract to compare. No signup.</description>
+      <pubDate>Thu, 03 Dec 2026 07:02:16 -0700</pubDate>
+    </item>
+    <item>
+      <title>How to compare a finished service job with the quote you sent</title>
+      <link>https://quoteloom.github.io/guides/how-to-compare-quoted-vs-actual-job-cost/</link>
+      <guid isPermaLink="true">https://quoteloom.github.io/guides/how-to-compare-quoted-vs-actual-job-cost/</guid>
+      <description>After a cleaning or pressure-washing job, compare the quote you sent with the labor, materials and travel you actually spent. Includes a worked $866.40 example and a variance check. Planning aid, not pricing advice.</description>
+      <pubDate>Fri, 27 Nov 2026 13:29:48 -0700</pubDate>
+      <enclosure url="https://quoteloom.github.io/assets/pins/quoted-vs-actual-guide-01.png" length="90489" type="image/png" />
+      <media:content url="https://quoteloom.github.io/assets/pins/quoted-vs-actual-guide-01.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>How to Price Driveway and Concrete Cleaning (2026 Guide)</title>
+      <link>https://quoteloom.github.io/guides/how-to-price-driveway-concrete-cleaning/</link>
+      <guid isPermaLink="true">https://quoteloom.github.io/guides/how-to-price-driveway-concrete-cleaning/</guid>
+      <description>Quote driveway and concrete cleaning per square foot or per job: measure the area, pick surface cleaner or wand, price oil and rust stains as add-ons, offer sealing, set a minimum, charge travel, and check a worked example. 2026 ranges cited from Angi and Concrete Network.</description>
+      <pubDate>Fri, 27 Nov 2026 07:43:25 -0700</pubDate>
+      <enclosure url="https://quoteloom.github.io/assets/pins/driveway-concrete-guide-01.png" length="84160" type="image/png" />
+      <media:content url="https://quoteloom.github.io/assets/pins/driveway-concrete-guide-01.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>How to Price a House Wash: Soft Wash vs Pressure, Stories, and What Square Feet Means</title>
+      <link>https://quoteloom.github.io/guides/how-to-price-house-washing/</link>
+      <guid isPermaLink="true">https://quoteloom.github.io/guides/how-to-price-house-washing/</guid>
+      <description>Price a house wash from measured wall area, not the listing's living area. See why siding makers often prefer a low-pressure or soft wash, and use your own rate.</description>
+      <pubDate>Tue, 01 Dec 2026 07:30:15 -0700</pubDate>
+    </item>
+    <item>
+      <title>How to Price Roof Soft Washing (2026 Guide)</title>
+      <link>https://quoteloom.github.io/guides/how-to-price-roof-soft-washing/</link>
+      <guid isPermaLink="true">https://quoteloom.github.io/guides/how-to-price-roof-soft-washing/</guid>
+      <description>Price a roof soft wash per square foot of sloped roof, adjust for pitch, stories and roof material, set a minimum, cost out chemicals, plant protection and fall protection, and check a worked example. 2026 ranges cited from Angi and HomeAdvisor; methods from ARMA and Owens Corning.</description>
+      <pubDate>Tue, 24 Nov 2026 08:45:52 -0700</pubDate>
+      <enclosure url="https://quoteloom.github.io/assets/pins/roof-soft-washing-guide-01.png" length="70589" type="image/png" />
+      <media:content url="https://quoteloom.github.io/assets/pins/roof-soft-washing-guide-01.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>How to write a house cleaning or pressure washing quote</title>
+      <link>https://quoteloom.github.io/guides/how-to-write-a-cleaning-quote/</link>
+      <guid isPermaLink="true">https://quoteloom.github.io/guides/how-to-write-a-cleaning-quote/</guid>
+      <description>What to put on a house cleaning or pressure washing quote: scope, line items, exclusions, a validity date, and a cost check, with worked examples from the free calculators. Planning aid, not a promise that a customer will accept.</description>
+      <pubDate>Fri, 27 Nov 2026 11:42:03 -0700</pubDate>
+      <enclosure url="https://quoteloom.github.io/assets/pins/cleaning-quote-guide-01.png" length="101990" type="image/png" />
+      <media:content url="https://quoteloom.github.io/assets/pins/cleaning-quote-guide-01.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>How to Set Minimum Charges and a Walk-Away Price for Service Jobs (2026 Guide)</title>
+      <link>https://quoteloom.github.io/guides/minimum-charge-walk-away-price/</link>
+      <guid isPermaLink="true">https://quoteloom.github.io/guides/minimum-charge-walk-away-price/</guid>
+      <description>Work out a minimum charge from your fixed cost per visit (drive, setup, admin, vehicle, overhead), set a walk-away price for every quote, check profit per hour, and handle small add-on jobs, with a worked example for cleaning, lawn and exterior service businesses.</description>
+      <pubDate>Fri, 27 Nov 2026 07:50:09 -0700</pubDate>
+      <enclosure url="https://quoteloom.github.io/assets/pins/minimum-charge-guide-01.png" length="88312" type="image/png" />
+      <media:content url="https://quoteloom.github.io/assets/pins/minimum-charge-guide-01.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>How to track jobs, quotes and invoices in Notion for a small service business</title>
+      <link>https://quoteloom.github.io/guides/track-jobs-quotes-invoices-in-notion/</link>
+      <guid isPermaLink="true">https://quoteloom.github.io/guides/track-jobs-quotes-invoices-in-notion/</guid>
+      <description>A simple Notion workflow for a one-person or small home-service business: clients, jobs, quotes and invoices, with a worked $866.40 example and links to the free Quote Maker and Invoice Maker. Planning aid, not field-service software.</description>
+      <pubDate>Fri, 27 Nov 2026 11:42:03 -0700</pubDate>
+      <enclosure url="https://quoteloom.github.io/assets/pins/notion-jobs-guide-01.png" length="86404" type="image/png" />
+      <media:content url="https://quoteloom.github.io/assets/pins/notion-jobs-guide-01.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>Free Pressure Washing (Power Washing) Pricing and Cost Estimate Calculator</title>
+      <link>https://quoteloom.github.io/pressure-washing-price-calculator/</link>
+      <guid isPermaLink="true">https://quoteloom.github.io/pressure-washing-price-calculator/</guid>
+      <description>Free pressure washing (power washing) estimate and cost calculator. Enter surface sizes and your rates for a quote. No signup.</description>
+      <pubDate>Fri, 20 Nov 2026 20:14:14 -0700</pubDate>
+      <enclosure url="https://quoteloom.github.io/assets/pins/pressure-washing-calc-01.png" length="73496" type="image/png" />
+      <media:content url="https://quoteloom.github.io/assets/pins/pressure-washing-calc-01.png" medium="image" type="image/png" />
+    </item>
     <item>
       <title>How to Price Lawn Care and Seasonal Mowing Contracts</title>
       <link>https://quoteloom.github.io/guides/how-to-price-lawn-care-jobs/</link>
@@ -42,15 +126,6 @@
       <media:content url="https://quoteloom.github.io/assets/pins/airbnb-calc-01.png" medium="image" type="image/png" />
     </item>
     <item>
-      <title>Free Pressure Washing (Power Washing) Pricing and Cost Estimate Calculator</title>
-      <link>https://quoteloom.github.io/pressure-washing-price-calculator/</link>
-      <guid isPermaLink="true">https://quoteloom.github.io/pressure-washing-price-calculator/</guid>
-      <description>Free pressure washing (power washing) estimate and cost calculator. Enter surface sizes and your rates for a quote. No signup.</description>
-      <pubDate>Fri, 20 Nov 2026 20:14:14 -0700</pubDate>
-      <enclosure url="https://quoteloom.github.io/assets/pins/pressure-washing-calc-01.png" length="73496" type="image/png" />
-      <media:content url="https://quoteloom.github.io/assets/pins/pressure-washing-calc-01.png" medium="image" type="image/png" />
-    </item>
-    <item>
       <title>How to Price House Cleaning Jobs</title>
       <link>https://quoteloom.github.io/guides/how-to-price-house-cleaning-jobs/</link>
       <guid isPermaLink="true">https://quoteloom.github.io/guides/how-to-price-house-cleaning-jobs/</guid>
@@ -74,13 +149,6 @@
       <pubDate>Fri, 20 Nov 2026 20:14:14 -0700</pubDate>
       <enclosure url="https://quoteloom.github.io/assets/pins/house-cleaning-calc-01.png" length="71813" type="image/png" />
       <media:content url="https://quoteloom.github.io/assets/pins/house-cleaning-calc-01.png" medium="image" type="image/png" />
-    </item>
-    <item>
-      <title>Snow Removal Pricing: Per Push vs a Seasonal Contract</title>
-      <link>https://quoteloom.github.io/guides/how-to-price-snow-removal/</link>
-      <guid isPermaLink="true">https://quoteloom.github.io/guides/how-to-price-snow-removal/</guid>
-      <description>Snow removal pricing for a per-push visit vs a seasonal contract, with Angi 2026 homeowner ranges and a cost check that uses the lawn care calculator’s example labor, equipment and travel defaults. Planning aid only, not a market rate.</description>
-      <pubDate>Fri, 27 Nov 2026 15:49:53 -0700</pubDate>
     </item>
     <item>
       <title>How to Price Pressure Washing (Power Washing): 2027 Rate Planning</title>
@@ -152,22 +220,6 @@
       <pubDate>Fri, 27 Nov 2026 08:01:29 -0700</pubDate>
       <enclosure url="https://quoteloom.github.io/assets/pins/window-cleaning-calc-01.png" length="79291" type="image/png" />
       <media:content url="https://quoteloom.github.io/assets/pins/window-cleaning-calc-01.png" medium="image" type="image/png" />
-    </item>
-    <item>
-      <title>How to Price a House Wash: Soft Wash vs Pressure, Stories, and What Square Feet Means</title>
-      <link>https://quoteloom.github.io/guides/how-to-price-house-washing/</link>
-      <guid isPermaLink="true">https://quoteloom.github.io/guides/how-to-price-house-washing/</guid>
-      <description>Price a house wash from measured wall area, not the listing's living area. See why siding makers often prefer a low-pressure or soft wash, and use your own rate.</description>
-      <pubDate>Tue, 01 Dec 2026 07:30:15 -0700</pubDate>
-    </item>
-    <item>
-      <title>How to Price Roof Soft Washing (2026 Guide)</title>
-      <link>https://quoteloom.github.io/guides/how-to-price-roof-soft-washing/</link>
-      <guid isPermaLink="true">https://quoteloom.github.io/guides/how-to-price-roof-soft-washing/</guid>
-      <description>Price a roof soft wash per square foot of sloped roof, adjust for pitch, stories and roof material, set a minimum, cost out chemicals, plant protection and fall protection, and check a worked example. 2026 ranges cited from Angi and HomeAdvisor; methods from ARMA and Owens Corning.</description>
-      <pubDate>Tue, 24 Nov 2026 08:45:52 -0700</pubDate>
-      <enclosure url="https://quoteloom.github.io/assets/pins/roof-soft-washing-guide-01.png" length="70589" type="image/png" />
-      <media:content url="https://quoteloom.github.io/assets/pins/roof-soft-washing-guide-01.png" medium="image" type="image/png" />
     </item>
     <item>
       <title>How to Price Pressure Washing (Power Washing) per Square Foot</title>
@@ -245,15 +297,6 @@
       <media:content url="https://quoteloom.github.io/assets/pins/trucking-load-guide-01.png" medium="image" type="image/png" />
     </item>
     <item>
-      <title>How to compare a finished service job with the quote you sent</title>
-      <link>https://quoteloom.github.io/guides/how-to-compare-quoted-vs-actual-job-cost/</link>
-      <guid isPermaLink="true">https://quoteloom.github.io/guides/how-to-compare-quoted-vs-actual-job-cost/</guid>
-      <description>After a cleaning or pressure-washing job, compare the quote you sent with the labor, materials and travel you actually spent. Includes a worked $866.40 example and a variance check. Planning aid, not pricing advice.</description>
-      <pubDate>Fri, 27 Nov 2026 13:29:48 -0700</pubDate>
-      <enclosure url="https://quoteloom.github.io/assets/pins/quoted-vs-actual-guide-01.png" length="90489" type="image/png" />
-      <media:content url="https://quoteloom.github.io/assets/pins/quoted-vs-actual-guide-01.png" medium="image" type="image/png" />
-    </item>
-    <item>
       <title>How to create an owner statement for a vacation rental (with a worked example)</title>
       <link>https://quoteloom.github.io/guides/how-to-create-a-vacation-rental-owner-statement/</link>
       <guid isPermaLink="true">https://quoteloom.github.io/guides/how-to-create-a-vacation-rental-owner-statement/</guid>
@@ -268,15 +311,6 @@
       <guid isPermaLink="true">https://quoteloom.github.io/guides/how-to-price-ceramic-coating/</guid>
       <description>Price a ceramic coating job from hours, product cost, travel and a target margin, and tell a spray sealant apart from a multi-year coating. Worked example uses calculator default costs plus labeled illustration inputs, not market rates. Planning aid only.</description>
       <pubDate>Fri, 27 Nov 2026 15:47:36 -0700</pubDate>
-    </item>
-    <item>
-      <title>How to Price Driveway and Concrete Cleaning (2026 Guide)</title>
-      <link>https://quoteloom.github.io/guides/how-to-price-driveway-concrete-cleaning/</link>
-      <guid isPermaLink="true">https://quoteloom.github.io/guides/how-to-price-driveway-concrete-cleaning/</guid>
-      <description>Quote driveway and concrete cleaning per square foot or per job: measure the area, pick surface cleaner or wand, price oil and rust stains as add-ons, offer sealing, set a minimum, charge travel, and check a worked example. 2026 ranges cited from Angi and Concrete Network.</description>
-      <pubDate>Fri, 27 Nov 2026 07:43:25 -0700</pubDate>
-      <enclosure url="https://quoteloom.github.io/assets/pins/driveway-concrete-guide-01.png" length="84160" type="image/png" />
-      <media:content url="https://quoteloom.github.io/assets/pins/driveway-concrete-guide-01.png" medium="image" type="image/png" />
     </item>
     <item>
       <title>How to Price Gutter Cleaning per Linear Foot (2026 Guide)</title>
@@ -349,15 +383,6 @@
       <media:content url="https://quoteloom.github.io/assets/pins/rental-maintenance-guide-01.png" medium="image" type="image/png" />
     </item>
     <item>
-      <title>How to write a house cleaning or pressure washing quote</title>
-      <link>https://quoteloom.github.io/guides/how-to-write-a-cleaning-quote/</link>
-      <guid isPermaLink="true">https://quoteloom.github.io/guides/how-to-write-a-cleaning-quote/</guid>
-      <description>What to put on a house cleaning or pressure washing quote: scope, line items, exclusions, a validity date, and a cost check, with worked examples from the free calculators. Planning aid, not a promise that a customer will accept.</description>
-      <pubDate>Fri, 27 Nov 2026 11:42:03 -0700</pubDate>
-      <enclosure url="https://quoteloom.github.io/assets/pins/cleaning-quote-guide-01.png" length="101990" type="image/png" />
-      <media:content url="https://quoteloom.github.io/assets/pins/cleaning-quote-guide-01.png" medium="image" type="image/png" />
-    </item>
-    <item>
       <title>How to write a handyman or contractor estimate (with a worked example)</title>
       <link>https://quoteloom.github.io/guides/how-to-write-a-handyman-or-contractor-estimate/</link>
       <guid isPermaLink="true">https://quoteloom.github.io/guides/how-to-write-a-handyman-or-contractor-estimate/</guid>
@@ -365,15 +390,6 @@
       <pubDate>Fri, 27 Nov 2026 14:54:12 -0700</pubDate>
       <enclosure url="https://quoteloom.github.io/assets/pins/handyman-estimate-guide-01.png" length="85977" type="image/png" />
       <media:content url="https://quoteloom.github.io/assets/pins/handyman-estimate-guide-01.png" medium="image" type="image/png" />
-    </item>
-    <item>
-      <title>How to Set Minimum Charges and a Walk-Away Price for Service Jobs (2026 Guide)</title>
-      <link>https://quoteloom.github.io/guides/minimum-charge-walk-away-price/</link>
-      <guid isPermaLink="true">https://quoteloom.github.io/guides/minimum-charge-walk-away-price/</guid>
-      <description>Work out a minimum charge from your fixed cost per visit (drive, setup, admin, vehicle, overhead), set a walk-away price for every quote, check profit per hour, and handle small add-on jobs, with a worked example for cleaning, lawn and exterior service businesses.</description>
-      <pubDate>Fri, 27 Nov 2026 07:50:09 -0700</pubDate>
-      <enclosure url="https://quoteloom.github.io/assets/pins/minimum-charge-guide-01.png" length="88312" type="image/png" />
-      <media:content url="https://quoteloom.github.io/assets/pins/minimum-charge-guide-01.png" medium="image" type="image/png" />
     </item>
     <item>
       <title>Rental Arbitrage: How to Tell if Leasing a Unit to Re-List It Can Cover the Rent (2026)</title>
@@ -401,15 +417,6 @@
       <pubDate>Fri, 27 Nov 2026 11:42:03 -0700</pubDate>
       <enclosure url="https://quoteloom.github.io/assets/pins/turnover-checklist-guide-01.png" length="77740" type="image/png" />
       <media:content url="https://quoteloom.github.io/assets/pins/turnover-checklist-guide-01.png" medium="image" type="image/png" />
-    </item>
-    <item>
-      <title>How to track jobs, quotes and invoices in Notion for a small service business</title>
-      <link>https://quoteloom.github.io/guides/track-jobs-quotes-invoices-in-notion/</link>
-      <guid isPermaLink="true">https://quoteloom.github.io/guides/track-jobs-quotes-invoices-in-notion/</guid>
-      <description>A simple Notion workflow for a one-person or small home-service business: clients, jobs, quotes and invoices, with a worked $866.40 example and links to the free Quote Maker and Invoice Maker. Planning aid, not field-service software.</description>
-      <pubDate>Fri, 27 Nov 2026 11:42:03 -0700</pubDate>
-      <enclosure url="https://quoteloom.github.io/assets/pins/notion-jobs-guide-01.png" length="86404" type="image/png" />
-      <media:content url="https://quoteloom.github.io/assets/pins/notion-jobs-guide-01.png" medium="image" type="image/png" />
     </item>
     <item>
       <title>Free House Flip Deal Calculator (Profit, ROI &amp; 70% Rule)</title>

@@ -288,6 +288,12 @@ Turn lot size and seasonal visit counts into a contract total, monthly payment, 
 
 [Open the free calculator](https://quoteloom.github.io/lawn-care-price-calculator/)
 
+### Snow removal pricing
+
+Enter your per-push or per-square-foot rates, a trigger depth, salt, a minimum and a seasonal contract, then check labor, travel, equipment and margin. Placeholders, not market rates.
+
+[Open the free calculator](https://quoteloom.github.io/snow-removal-price-calculator/)
+
 ### Rental cash flow & cap rate
 
 Enter price, financing, rent and expenses to estimate the mortgage payment, NOI, cash flow, cap rate and cash-on-cash return.

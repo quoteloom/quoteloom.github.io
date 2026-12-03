@@ -42,7 +42,7 @@ const MATH = [
 MATH.forEach((s, i) => check(`math snapshot ${i + 1} unchanged`, g.includes(s)));
 check("operator formula is their rate × their visits or their seasonal flat plus their minimum",
   /your<\/em> per-push rate/.test(g) && /your<\/em> estimated visits/.test(g) && /your<\/em> seasonal flat/.test(g) && /your<\/em> minimum/.test(g));
-check("no new snow calculator URL", !/snow-removal-price-calculator/.test(g));
+check("links to the snow removal price calculator", g.includes('href="/snow-removal-price-calculator/"'));
 check("links to Quote Maker and the minimum-charge guide",
   g.includes('href="/quote-maker/"') && g.includes('href="/guides/minimum-charge-walk-away-price/"'));
 check("Angi 2026 source still cited", /Angi, .How Much Does Snow Removal Cost\? \[2026 Data\]/.test(g) && g.includes("https://www.angi.com/articles/how-much-does-annual-snow-removal-contract-cost.htm"));

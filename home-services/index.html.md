@@ -34,6 +34,10 @@ Price detailing packages by vehicle size with add-ons, a travel fee and membersh
 
 Turn square feet and a production rate into a per-visit, monthly and annual bid with labor burden, overhead and margin.
 
+### [Free snow removal price calculator](https://quoteloom.github.io/snow-removal-price-calculator/)
+
+Enter your per-push or per-square-foot rates, a trigger depth, salt, a minimum and a seasonal contract, then check labor, travel, equipment and margin. Placeholders, not market rates.
+
 ### [Free Quote Maker for branded PDF quotes](https://quoteloom.github.io/quote-maker/)
 
 Build line items from the home-service calculators or your own rates and download a PDF quote. No signup.

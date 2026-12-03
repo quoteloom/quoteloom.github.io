@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/style.css">
+  <link rel="alternate" type="application/atom+xml" title="Quoteloom guides and calculators" href="https://quoteloom.github.io/feed.xml">
+  <link rel="alternate" type="application/rss+xml" title="Quoteloom RSS" href="/rss.xml">
+<title>Free Snow Removal Price Calculator | Quoteloom</title>
+<meta name="description" content="Free snow removal price calculator. Enter your per-push or per-sq-ft rates, depth surcharges, salt, a minimum and a seasonal contract to compare. No signup.">
+<link rel="canonical" href="https://quoteloom.github.io/snow-removal-price-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Quoteloom">
+<meta property="og:title" content="Free Snow Removal Price Calculator">
+<meta property="og:description" content="Free snow removal price calculator. Enter your per-push or per-sq-ft rates, depth surcharges, salt, a minimum and a seasonal contract to compare. No signup.">
+<meta property="og:url" content="https://quoteloom.github.io/snow-removal-price-calculator/">
+<meta property="og:image" content="https://quoteloom.github.io/assets/preview-lawn-care.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#12263A">
+<script src="/assets/config.js" defer></script>
+<script src="/assets/buy.js" defer></script>
+<script src="/assets/snow-removal.js" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Are the default prices typical snow removal rates?", "acceptedAnswer": {"@type": "Answer", "text": "No. Every starting number on this page is a labeled placeholder so the arithmetic is visible. This calculator does not publish typical contractor rates or a market-rate table. Replace every rate with your own."}}, {"@type": "Question", "name": "What is a trigger depth?", "acceptedAnswer": {"@type": "Answer", "text": "A trigger depth is the snowfall at which you will go out. If the inches you enter are below that trigger, or if inches are zero, this page treats the visit as not dispatched and the quoted price and costs stay at zero."}}, {"@type": "Question", "name": "How is the seasonal break-even calculated?", "acceptedAnswer": {"@type": "Answer", "text": "Break-even pushes equal the seasonal contract price divided by the quoted price for one visit, using the depth, salt and minimum on the screen. If you expect more visits than that, the contract is cheaper for the customer than paying per push at this visit price. The comparison applies this same visit to every expected push; it is not a weather forecast."}}, {"@type": "Question", "name": "Does this forecast how often it will snow?", "acceptedAnswer": {"@type": "Answer", "text": "No. You enter the number of pushes you expect in a season. The page multiplies that count by the current visit price and cost. Depth and travel can change from storm to storm."}}, {"@type": "Question", "name": "Is the price this calculator shows a firm quote?", "acceptedAnswer": {"@type": "Answer", "text": "No. Treat it as a starting estimate until you have agreed the driveway, the trigger, salt and the number of visits. The free Quote Maker can turn your numbers into a PDF that prints as a QUOTE; it does not make the figure a field-verified price."}}, {"@type": "Question", "name": "Is this pricing advice?", "acceptedAnswer": {"@type": "Answer", "text": "No. It is a planning aid that uses only the numbers you enter, plus the labeled placeholders shown on the page. It is not a market survey, weather forecast, or tax, legal, insurance or accounting advice."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Free Snow Removal Price Calculator", "url": "https://quoteloom.github.io/snow-removal-price-calculator/", "description": "Free browser calculator that estimates a snow removal per-push quote from driveway rates, depth surcharges, salt, a minimum charge and owner-entered costs, and compares that visit with a seasonal contract.", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "isAccessibleForFree": true, "publisher": {"@type": "Organization", "name": "Quoteloom", "url": "https://quoteloom.github.io/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://quoteloom.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Home services", "item": "https://quoteloom.github.io/home-services/"}, {"@type": "ListItem", "position": 3, "name": "Free snow removal price calculator", "item": "https://quoteloom.github.io/snow-removal-price-calculator/"}]}</script>
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="brand" href="/"><img src="/assets/logo.svg" alt="" width="28" height="28">Quoteloom</a><nav class="nav"><a href="/guides/">Guides</a><a href="/#free-calculators">Free calculators</a><a href="/home-services/">Home services</a><a href="/property/">Property</a><a href="/trucking/">Trucking</a></nav></div></header>
+<main>
+<div class="hero"><div class="wrap" style="display:block">
+ <p class="breadcrumbs"><a href="/">Home</a> · <a href="/home-services/">Home services</a> · Snow removal price calculator</p>
+ <h1>Free snow removal price calculator</h1>
+ <p class="meta">Last reviewed: December 2026 · Quoteloom</p>
+ <p>Enter your own per-push or per-square-foot rates, a trigger depth, depth surcharges, a salt add-on, a minimum charge, and the labor, travel and equipment costs of a visit. The page quotes one visit, then compares it with a seasonal contract using the number of pushes you expect. No signup; it runs in your browser and nothing is stored. Every default is a labeled placeholder, not a market rate.</p>
+</div></div>
+
+<section><div class="wrap">
+ <div class="calc">
+  <div class="fields">
+   <label>Price this visit by<select id="priceMode"><option value="tier" selected>Driveway size tier (owner-priced)</option><option value="sqft">Per square foot</option></select></label>
+   <label>Driveway size tier<select id="size"><option value="small">Small</option><option value="medium" selected>Medium</option><option value="large">Large</option></select></label>
+   <label>Small-tier per-push price ($), placeholder<input id="smallPrice" type="number" inputmode="decimal" value="50" min="0" step="1"></label>
+   <label>Medium-tier per-push price ($), placeholder<input id="mediumPrice" type="number" inputmode="decimal" value="80" min="0" step="1"></label>
+   <label>Large-tier per-push price ($), placeholder<input id="largePrice" type="number" inputmode="decimal" value="110" min="0" step="1"></label>
+   <label>Driveway area (sq ft), for per-sq-ft pricing<input id="area" type="number" inputmode="decimal" value="800" min="0" step="10"></label>
+   <label>Price per sq ft ($), placeholder<input id="ppu" type="number" inputmode="decimal" value="0.10" min="0" step="0.01"></label>
+   <label>Snowfall this visit (inches)<input id="depth" type="number" inputmode="decimal" value="6" min="0" step="0.5"></label>
+   <label>Trigger depth (inches)<input id="triggerIn" type="number" inputmode="decimal" value="2" min="0" step="0.5"></label>
+   <label>Base price covers up to (inches)<input id="baseUpToIn" type="number" inputmode="decimal" value="4" min="0" step="0.5"></label>
+   <label>Depth surcharge method<select id="surchargeMode"><option value="perInch" selected>Dollars per extra inch</option><option value="multiplier">Tier multipliers</option></select></label>
+   <label>Extra charge per inch over the base ($), placeholder<input id="extraPerInch" type="number" inputmode="decimal" value="12" min="0" step="1"></label>
+   <label>Mid-depth tier starts at (inches)<input id="midFromIn" type="number" inputmode="decimal" value="6" min="0" step="0.5"></label>
+   <label>Mid-depth multiplier (×), placeholder<input id="midMult" type="number" inputmode="decimal" value="1.25" min="0" step="0.05"></label>
+   <label>Heavy-depth tier starts at (inches)<input id="heavyFromIn" type="number" inputmode="decimal" value="10" min="0" step="0.5"></label>
+   <label>Heavy-depth multiplier (×), placeholder<input id="heavyMult" type="number" inputmode="decimal" value="1.50" min="0" step="0.05"></label>
+   <label>Salt / de-icing price method<select id="saltMode"><option value="perApplication" selected>Per application</option><option value="perSqFt">Per square foot</option><option value="perBag">Per bag</option></select></label>
+   <label>Salt price (per application, per sq ft, or per bag, $), placeholder<input id="saltRate" type="number" inputmode="decimal" value="25" min="0" step="0.5"></label>
+   <label>Salt quantity (sq ft or bags)<input id="saltQty" type="number" inputmode="decimal" value="2" min="0" step="1"></label>
+   <label>Salt applications this visit (0 to skip)<input id="saltApps" type="number" inputmode="decimal" value="1" min="0" step="1"></label>
+   <label>Minimum charge ($), placeholder<input id="minimum" type="number" inputmode="decimal" value="40" min="0" step="1"></label>
+   <label>Expected pushes this season<input id="expectedPushes" type="number" inputmode="decimal" value="10" min="0" step="1"></label>
+   <label>Seasonal contract price ($), placeholder<input id="contractPrice" type="number" inputmode="decimal" value="850" min="0" step="1"></label>
+   <label>Crew size<input id="crew" type="number" inputmode="numeric" value="2" min="0" step="1"></label>
+   <label>Labor cost per worker-hour ($), placeholder<input id="laborRate" type="number" inputmode="decimal" value="22" min="0" step="0.5"></label>
+   <label>Minutes on site per push, placeholder<input id="minutesPerPush" type="number" inputmode="decimal" value="45" min="0" step="5"></label>
+   <label>Round-trip miles<input id="miles" type="number" inputmode="decimal" value="12" min="0" step="1"></label>
+   <label>Cost per mile ($), placeholder<input id="cpm" type="number" inputmode="decimal" value="0.70" min="0" step="0.05"></label>
+   <label>Equipment cost method<select id="equipMode"><option value="perPush" selected>Per push</option><option value="perHour">Per hour</option></select></label>
+   <label>Equipment cost ($), placeholder<input id="equipRate" type="number" inputmode="decimal" value="15" min="0" step="1"></label>
+   <label>Salt material cost this visit ($), placeholder<input id="saltCost" type="number" inputmode="decimal" value="8" min="0" step="1"></label>
+   <label>Target margin (%)<input id="targetPct" type="number" inputmode="decimal" value="30" min="0" max="99" step="1"></label>
+  </div>
+  <div class="results" aria-live="polite">
+   <div><span>Visit dispatched?</span><strong id="o-dispatch">-</strong></div>
+   <div><span>Base push price</span><strong id="o-base">-</strong></div>
+   <div><span>Depth surcharge</span><strong id="o-surcharge">-</strong></div>
+   <div><span>Depth multiplier</span><strong id="o-multiplier">-</strong></div>
+   <div><span>Push price after depth</span><strong id="o-push">-</strong></div>
+   <div><span>Salt / de-icing</span><strong id="o-salt">-</strong></div>
+   <div><span>Visit subtotal</span><strong id="o-subtotal">-</strong></div>
+   <div><span>Quoted price</span><strong id="o-quoted">-</strong></div>
+   <div><span>Labor</span><strong id="o-labor">-</strong></div>
+   <div><span>Travel</span><strong id="o-travel">-</strong></div>
+   <div><span>Equipment</span><strong id="o-equip">-</strong></div>
+   <div><span>Salt material cost</span><strong id="o-saltcost">-</strong></div>
+   <div><span>Visit cost</span><strong id="o-cost">-</strong></div>
+   <div><span>Profit</span><strong id="o-profit">-</strong></div>
+   <div><span>Margin</span><strong id="o-margin">-</strong></div>
+   <div><span>Min. price for target</span><strong id="o-min">-</strong></div>
+   <div><span>Target check</span><strong id="o-status">-</strong></div>
+   <div><span>Break-even pushes</span><strong id="o-breakeven">-</strong></div>
+   <div><span>Season total at this per-push price</span><strong id="o-season-push">-</strong></div>
+   <div><span>Seasonal contract price</span><strong id="o-season-contract">-</strong></div>
+   <div><span>Season profit if paid per push</span><strong id="o-season-push-profit">-</strong></div>
+   <div><span>Season profit on the contract</span><strong id="o-season-contract-profit">-</strong></div>
+   <div><span>Contract vs per-push</span><strong id="o-compare">-</strong></div>
+  </div>
+  <p class="note">Every default rate, time and contract figure is a placeholder so you can see the math. They are not market rates and not a recommended bid. A visit is quoted only when snowfall is greater than 0 and at least your trigger depth. The seasonal comparison applies this same visit to every expected push.</p>
+ </div>
+</div></section>
+
+<section><div class="wrap">
+ <h2>How it works</h2>
+ <p>The quoted visit starts with a base push price you enter: either a small, medium or large driveway tier, or driveway area × your price per square foot. If snowfall is below your trigger depth, or is zero, the visit is not dispatched and the quote and costs stay at $0.00.</p>
+ <p>When the visit is dispatched, a depth surcharge is added in the method you selected. Dollars per extra inch add your extra-inch rate for each inch above the “base price covers up to” figure. Tier multipliers instead multiply the base push price once the mid- or heavy-depth threshold is reached (the heavier matching tier wins). Salt is then added as a per-application price, or as rate × quantity × applications for a per-square-foot or per-bag price. If that subtotal is below your minimum charge, the minimum becomes the quoted price.</p>
+ <p>Visit cost is labor (minutes ÷ 60 × crew size × labor cost per worker-hour) plus miles × cost per mile, plus equipment charged either per push or per hour of the same minutes, plus any salt material cost you enter. Profit is quoted price minus visit cost. Margin is profit ÷ quoted price. The minimum price for your target is visit cost ÷ (1 − target margin).</p>
+ <p>Break-even pushes equal the seasonal contract price ÷ the quoted visit price. The season totals multiply your expected push count by this same visit. Change any rate and the results update in the calculator above. The same per-push vs seasonal comparison is described, with cited homeowner ranges, in the <a href="/guides/how-to-price-snow-removal/">snow removal pricing guide</a>. This page uses only the numbers you type.</p>
+
+ <h2>Worked example: a medium driveway at 6 inches</h2>
+ <p>These are the calculator’s own default inputs, labeled as placeholders, not a job we surveyed and not a typical price. The visit is priced on the medium tier at <b>$80</b>. Snowfall is <b>6 inches</b>, the trigger is 2 inches, and the $80 base covers up to 4 inches, so two extra inches at $12 each add <b>$24.00</b>. The push price after depth is <b>$104.00</b>. One salt application at $25 is <b>$25.00</b>. The subtotal is <b>$129.00</b>, which is above the $40 minimum, so the <b>quoted price is $129.00</b>.</p>
+ <p>Labor is 45 minutes × a two-person crew at $22 per worker-hour = <b>$33.00</b>. Travel is 12 miles × $0.70 = <b>$8.40</b>. Equipment is <b>$15.00</b> per push. Salt material is <b>$8.00</b>. Visit cost = <b>$64.40</b>. Profit = $129.00 − $64.40 = <b>$64.60</b>. Margin = <b>50.1%</b>. The minimum price for a 30% target is $64.40 ÷ 0.70 = <b>$92.00</b>, so this example meets the target.</p>
+ <p>A seasonal contract placeholder of $850 divided by $129.00 is <b>6.59</b> break-even pushes. Ten expected pushes at this visit would bill <b>$1,290.00</b> per push, versus $850 on the contract. At this visit price, the contract is cheaper for the customer than 10 per-push visits. Season visit cost is 10 × $64.40 = <b>$644.00</b>, so per-push profit would be <b>$646.00</b> and contract profit would be <b>$206.00</b> if all 10 visits happened at this depth. A test in this site’s repository checks that these figures match the published formula for these inputs.</p>
+
+ <h2>Methodology and limitations</h2>
+ <p>The calculator is a static page that runs in your browser. The formula lives in <code>assets/snow-removal.js</code>. It does not look up city averages, call a weather service or store your inputs. It does not include sales tax, a deposit, sidewalks you have not priced, or allocated monthly overhead unless you fold those into the costs you type.</p>
+ <p>The seasonal comparison applies this one visit — this depth, this salt line, this travel — to every expected push. Real winters are not that even. A trigger, a second pass, or a heavier storm will change both the price and the cost. This page is a planning aid, not pricing, tax, legal, insurance or accounting advice, and not a market survey or a snowfall forecast. There is no named individual author. Last reviewed: December 2026.</p>
+
+ <h2>Turn this price into a PDF quote</h2>
+ <p>When you are ready to send a number, paste the lines into the <a href="/quote-maker/">free Quote Maker</a> and download a branded PDF. That document prints as a QUOTE; confirm the driveway, trigger and salt on site before you treat it as firm.</p>
+ <p>Related: <a href="/guides/how-to-price-snow-removal/">snow removal pricing: per push vs a seasonal contract</a> · <a href="/guides/minimum-charge-walk-away-price/">how to set a minimum charge and a walk-away price</a> · <a href="/lawn-care-price-calculator/">lawn care pricing calculator</a> · <a href="/home-services/">home services tools</a>.</p>
+
+ <h2>Frequently asked questions</h2>
+ <h3>Are the default prices typical snow removal rates?</h3>
+ <p>No. Every starting number on this page is a labeled placeholder so the arithmetic is visible. This calculator does not publish typical contractor rates or a market-rate table. Replace every rate with your own.</p>
+ <h3>What is a trigger depth?</h3>
+ <p>A trigger depth is the snowfall at which you will go out. If the inches you enter are below that trigger, or if inches are zero, this page treats the visit as not dispatched and the quoted price and costs stay at zero.</p>
+ <h3>How is the seasonal break-even calculated?</h3>
+ <p>Break-even pushes equal the seasonal contract price divided by the quoted price for one visit, using the depth, salt and minimum on the screen. If you expect more visits than that, the contract is cheaper for the customer than paying per push at this visit price. The comparison applies this same visit to every expected push; it is not a weather forecast.</p>
+ <h3>Does this forecast how often it will snow?</h3>
+ <p>No. You enter the number of pushes you expect in a season. The page multiplies that count by the current visit price and cost. Depth and travel can change from storm to storm.</p>
+ <h3>Is the price this calculator shows a firm quote?</h3>
+ <p>No. Treat it as a starting estimate until you have agreed the driveway, the trigger, salt and the number of visits. The free <a href="/quote-maker/">Quote Maker</a> can turn your numbers into a PDF that prints as a QUOTE; it does not make the figure a field-verified price.</p>
+ <h3>Is this pricing advice?</h3>
+ <p>No. It is a planning aid that uses only the numbers you enter, plus the labeled placeholders shown on the page. It is not a market survey, weather forecast, or tax, legal, insurance or accounting advice.</p>
+</div></section>
+</main>
+<footer><div class="wrap"><p>&copy; 2026 Quoteloom · Contact: <a href="mailto:31xzskvm+quoteloom@mail.grokbot.com">31xzskvm+quoteloom@mail.grokbot.com</a> · <a href="/privacy.html">Privacy</a> · <a href="/affiliate-disclosure/">Affiliate disclosure</a> · <a href="/es/" lang="es-MX" hreflang="es-MX">Español</a> · <a href="/feed.xml">Feed</a> · <a href="/rss.xml">RSS</a> · <a href="/llms.txt">llms.txt</a></p><p>Payments and file delivery are handled by Gumroad. Quoteloom tools are planning aids, not tax, legal, insurance or accounting advice.</p></div></footer>
+</body>
+</html>
