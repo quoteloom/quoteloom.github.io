@@ -5,7 +5,7 @@
     <link>https://quoteloom.github.io/</link>
     <description>Guides and free calculators from Quoteloom. Planning tools, not financial, legal, insurance or tax advice.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 23:05:04 -0700</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 03:00:02 -0700</lastBuildDate>
     <atom:link href="https://quoteloom.github.io/rss.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>How to Price Lawn Care and Seasonal Mowing Contracts</title>
@@ -24,6 +24,13 @@
       <pubDate>Fri, 20 Nov 2026 20:14:14 -0700</pubDate>
       <enclosure url="https://quoteloom.github.io/assets/pins/lawn-care-calc-01.png" length="66920" type="image/png" />
       <media:content url="https://quoteloom.github.io/assets/pins/lawn-care-calc-01.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>Free Mulch Installation Price Calculator</title>
+      <link>https://quoteloom.github.io/mulch-installation-price-calculator/</link>
+      <guid isPermaLink="true">https://quoteloom.github.io/mulch-installation-price-calculator/</guid>
+      <description>Free mulch installation price calculator: enter bed size and depth to get cubic yards, bags and a low, typical and high price with cited sources. No signup.</description>
+      <pubDate>Fri, 04 Dec 2026 03:00:02 -0700</pubDate>
     </item>
     <item>
       <title>Free Snow Removal Price Calculator</title>

@@ -300,6 +300,12 @@ Enter yard size, debris, haul-off and add-ons for a low, typical and high range 
 
 [Open the free calculator](https://quoteloom.github.io/spring-cleanup-price-calculator/)
 
+### Mulch installation pricing
+
+Enter bed size and depth to get cubic yards, bags and a low, typical and high price built from cited cost guides. Every rate is editable. Planning aid, not a quote.
+
+[Open the free calculator](https://quoteloom.github.io/mulch-installation-price-calculator/)
+
 ### Rental cash flow & cap rate
 
 Enter price, financing, rent and expenses to estimate the mortgage payment, NOI, cash flow, cap rate and cash-on-cash return.

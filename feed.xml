@@ -5,7 +5,7 @@
   <link href="https://quoteloom.github.io/feed.xml" rel="self" type="application/atom+xml" />
   <link href="https://quoteloom.github.io/" rel="alternate" type="text/html" />
   <id>https://quoteloom.github.io/feed.xml</id>
-  <updated>2026-12-03T23:05:04-07:00</updated>
+  <updated>2026-12-04T03:00:02-07:00</updated>
   <author>
     <name>Quoteloom</name>
     <email>31xzskvm+quoteloom@mail.grokbot.com</email>
@@ -17,7 +17,7 @@
     <link href="https://quoteloom.github.io/guides/how-to-price-lawn-care-jobs/index.html.md" rel="alternate" type="text/markdown" />
     <id>https://quoteloom.github.io/guides/how-to-price-lawn-care-jobs/</id>
     <published>2026-11-22T08:26:52-07:00</published>
-    <updated>2026-12-03T23:05:04-07:00</updated>
+    <updated>2026-12-04T03:00:02-07:00</updated>
     <summary>Price lawn care visits from lot size and a per-stop minimum, turn them into a seasonal or monthly contract, and check labor, equipment and travel against your target margin. Worked example and 2026 ranges from Angi and HomeAdvisor.</summary>
   </entry>
   <entry>
@@ -26,8 +26,17 @@
     <link href="https://quoteloom.github.io/lawn-care-price-calculator/index.html.md" rel="alternate" type="text/markdown" />
     <id>https://quoteloom.github.io/lawn-care-price-calculator/</id>
     <published>2026-11-20T20:14:14-07:00</published>
-    <updated>2026-12-03T23:05:04-07:00</updated>
+    <updated>2026-12-04T03:00:02-07:00</updated>
     <summary>Free lawn care pricing calculator: enter lot size and seasonal visit counts for mowing, edging, trimming, leaf cleanup, fertilizing and aeration to see the contract total, monthly payment, labor, fuel, profit and the minimum contract price for your target margin.</summary>
+  </entry>
+  <entry>
+    <title>Free Mulch Installation Price Calculator</title>
+    <link href="https://quoteloom.github.io/mulch-installation-price-calculator/" rel="alternate" type="text/html" />
+    <link href="https://quoteloom.github.io/mulch-installation-price-calculator/index.html.md" rel="alternate" type="text/markdown" />
+    <id>https://quoteloom.github.io/mulch-installation-price-calculator/</id>
+    <published>2026-12-04T03:00:02-07:00</published>
+    <updated>2026-12-04T03:00:02-07:00</updated>
+    <summary>Free mulch installation price calculator: enter bed size and depth to get cubic yards, bags and a low, typical and high price with cited sources. No signup.</summary>
   </entry>
   <entry>
     <title>Free Snow Removal Price Calculator</title>
@@ -35,7 +44,7 @@
     <link href="https://quoteloom.github.io/snow-removal-price-calculator/index.html.md" rel="alternate" type="text/markdown" />
     <id>https://quoteloom.github.io/snow-removal-price-calculator/</id>
     <published>2026-12-03T07:02:16-07:00</published>
-    <updated>2026-12-03T23:05:04-07:00</updated>
+    <updated>2026-12-04T03:00:02-07:00</updated>
     <summary>Free snow removal price calculator. Enter your per-push or per-sq-ft rates, depth surcharges, salt, a minimum and a seasonal contract to compare. No signup.</summary>
   </entry>
   <entry>
@@ -44,7 +53,7 @@
     <link href="https://quoteloom.github.io/spring-cleanup-price-calculator/index.html.md" rel="alternate" type="text/markdown" />
     <id>https://quoteloom.github.io/spring-cleanup-price-calculator/</id>
     <published>2026-12-03T23:05:04-07:00</published>
-    <updated>2026-12-03T23:05:04-07:00</updated>
+    <updated>2026-12-04T03:00:02-07:00</updated>
     <summary>Free spring yard cleanup price calculator: enter yard size, debris, haul-off and add-ons for a low, typical and high range with cited sources. No signup.</summary>
   </entry>
   <entry>

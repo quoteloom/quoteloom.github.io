@@ -154,7 +154,7 @@ check("page default contract is 850", /id="contractPrice"[^>]*value="850"/.test(
 check("links to the snow pricing guide", html.includes('href="/guides/how-to-price-snow-removal/"'));
 check("links to Quote Maker", html.includes('href="/quote-maker/"'));
 check("loads snow-removal.js", html.includes('src="/assets/snow-removal.js"'));
-check("After snow season strip links to the spring calculator", html.includes("<b>After snow season:</b>") && html.includes('href="/spring-cleanup-price-calculator/"'));
+check("After snow season strip links to the spring and mulch calculators", html.includes("<b>After snow season:</b>") && html.includes('href="/spring-cleanup-price-calculator/"') && html.includes('href="/mulch-installation-price-calculator/"'));
 
 const blocks = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map((m) => {
   try { return JSON.parse(m[1]); } catch (e) { return { parseError: e.message }; }

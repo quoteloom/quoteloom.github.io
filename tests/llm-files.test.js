@@ -153,7 +153,7 @@ for (const abs of htmlFiles) {
   check(`${rel} head has rss alternate`, html.includes('rel="alternate" type="application/rss+xml"') && html.includes('title="Quoteloom RSS"') && html.includes('href="/rss.xml"'));
   check(`${rel} footer links feed, rss and llms.txt`, /<footer>[\s\S]*href="\/feed.xml"[\s\S]*href="\/rss.xml"[\s\S]*href="\/llms.txt"[\s\S]*<\/footer>/.test(html));
 }
-check("shared-head pages found", sharedHead === 70, sharedHead);
+check("shared-head pages found", sharedHead === 71, sharedHead);
 
 // robots.txt
 const robots = read("robots.txt");

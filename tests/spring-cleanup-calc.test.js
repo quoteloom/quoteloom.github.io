@@ -141,7 +141,7 @@ check("links to lawn calculator", html.includes('href="/lawn-care-price-calculat
 check("links to Gumroad lawn-care listing", html.includes("https://quoteloom.gumroad.com/l/lawn-care-calculator"));
 check("links to snow calculator", html.includes('href="/snow-removal-price-calculator/"'));
 check("links to year-end checklist", html.includes('href="/guides/home-service-year-end-records-checklist/"'));
-check("does not link the unbuilt mulch calculator", !html.includes("/mulch-installation-price-calculator/"));
+check("links to the mulch installation calculator", html.includes('href="/mulch-installation-price-calculator/"'));
 check("ASSUMPTION labels visible as our modeling choice", (html.match(/our modeling choice/g) || []).length >= 7);
 check("loads spring-cleanup.js", html.includes('src="/assets/spring-cleanup.js"'));
 check("buy CTA is a static a.cta with data-buy lawn-care", /<a class="cta" href="https:\/\/quoteloom\.gumroad\.com\/l\/lawn-care-calculator" data-buy="lawn-care"/.test(html));
