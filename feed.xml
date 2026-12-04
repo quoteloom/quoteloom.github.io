@@ -5,12 +5,48 @@
   <link href="https://quoteloom.github.io/feed.xml" rel="self" type="application/atom+xml" />
   <link href="https://quoteloom.github.io/" rel="alternate" type="text/html" />
   <id>https://quoteloom.github.io/feed.xml</id>
-  <updated>2026-12-03T16:56:22-07:00</updated>
+  <updated>2026-12-03T23:05:04-07:00</updated>
   <author>
     <name>Quoteloom</name>
     <email>31xzskvm+quoteloom@mail.grokbot.com</email>
   </author>
   <rights>© 2026 Quoteloom</rights>
+  <entry>
+    <title>How to Price Lawn Care and Seasonal Mowing Contracts</title>
+    <link href="https://quoteloom.github.io/guides/how-to-price-lawn-care-jobs/" rel="alternate" type="text/html" />
+    <link href="https://quoteloom.github.io/guides/how-to-price-lawn-care-jobs/index.html.md" rel="alternate" type="text/markdown" />
+    <id>https://quoteloom.github.io/guides/how-to-price-lawn-care-jobs/</id>
+    <published>2026-11-22T08:26:52-07:00</published>
+    <updated>2026-12-03T23:05:04-07:00</updated>
+    <summary>Price lawn care visits from lot size and a per-stop minimum, turn them into a seasonal or monthly contract, and check labor, equipment and travel against your target margin. Worked example and 2026 ranges from Angi and HomeAdvisor.</summary>
+  </entry>
+  <entry>
+    <title>Free Lawn Care Pricing Calculator</title>
+    <link href="https://quoteloom.github.io/lawn-care-price-calculator/" rel="alternate" type="text/html" />
+    <link href="https://quoteloom.github.io/lawn-care-price-calculator/index.html.md" rel="alternate" type="text/markdown" />
+    <id>https://quoteloom.github.io/lawn-care-price-calculator/</id>
+    <published>2026-11-20T20:14:14-07:00</published>
+    <updated>2026-12-03T23:05:04-07:00</updated>
+    <summary>Free lawn care pricing calculator: enter lot size and seasonal visit counts for mowing, edging, trimming, leaf cleanup, fertilizing and aeration to see the contract total, monthly payment, labor, fuel, profit and the minimum contract price for your target margin.</summary>
+  </entry>
+  <entry>
+    <title>Free Snow Removal Price Calculator</title>
+    <link href="https://quoteloom.github.io/snow-removal-price-calculator/" rel="alternate" type="text/html" />
+    <link href="https://quoteloom.github.io/snow-removal-price-calculator/index.html.md" rel="alternate" type="text/markdown" />
+    <id>https://quoteloom.github.io/snow-removal-price-calculator/</id>
+    <published>2026-12-03T07:02:16-07:00</published>
+    <updated>2026-12-03T23:05:04-07:00</updated>
+    <summary>Free snow removal price calculator. Enter your per-push or per-sq-ft rates, depth surcharges, salt, a minimum and a seasonal contract to compare. No signup.</summary>
+  </entry>
+  <entry>
+    <title>Free Spring Yard Cleanup Price Calculator</title>
+    <link href="https://quoteloom.github.io/spring-cleanup-price-calculator/" rel="alternate" type="text/html" />
+    <link href="https://quoteloom.github.io/spring-cleanup-price-calculator/index.html.md" rel="alternate" type="text/markdown" />
+    <id>https://quoteloom.github.io/spring-cleanup-price-calculator/</id>
+    <published>2026-12-03T23:05:04-07:00</published>
+    <updated>2026-12-03T23:05:04-07:00</updated>
+    <summary>Free spring yard cleanup price calculator: enter yard size, debris, haul-off and add-ons for a low, typical and high range with cited sources. No signup.</summary>
+  </entry>
   <entry>
     <title>Home-Service Year-End Records Checklist for Tax Season</title>
     <link href="https://quoteloom.github.io/guides/home-service-year-end-records-checklist/" rel="alternate" type="text/html" />
@@ -48,15 +84,6 @@
     <summary>Free house cleaning pricing calculator: price a standard, deep or move-out clean by square foot, rooms or the hour, add frequency discounts and extras, and see labor, supplies, travel, profit and the minimum price for your target margin.</summary>
   </entry>
   <entry>
-    <title>Free Lawn Care Pricing Calculator</title>
-    <link href="https://quoteloom.github.io/lawn-care-price-calculator/" rel="alternate" type="text/html" />
-    <link href="https://quoteloom.github.io/lawn-care-price-calculator/index.html.md" rel="alternate" type="text/markdown" />
-    <id>https://quoteloom.github.io/lawn-care-price-calculator/</id>
-    <published>2026-11-20T20:14:14-07:00</published>
-    <updated>2026-12-03T16:56:22-07:00</updated>
-    <summary>Free lawn care pricing calculator: enter lot size and seasonal visit counts for mowing, edging, trimming, leaf cleanup, fertilizing and aeration to see the contract total, monthly payment, labor, fuel, profit and the minimum contract price for your target margin.</summary>
-  </entry>
-  <entry>
     <title>Free Pressure Washing (Power Washing) Pricing and Cost Estimate Calculator</title>
     <link href="https://quoteloom.github.io/pressure-washing-price-calculator/" rel="alternate" type="text/html" />
     <link href="https://quoteloom.github.io/pressure-washing-price-calculator/index.html.md" rel="alternate" type="text/markdown" />
@@ -64,15 +91,6 @@
     <published>2026-11-20T20:14:14-07:00</published>
     <updated>2026-12-03T16:56:22-07:00</updated>
     <summary>Free pressure washing (power washing) estimate and cost calculator. Enter surface sizes and your rates for a quote. No signup.</summary>
-  </entry>
-  <entry>
-    <title>Free Snow Removal Price Calculator</title>
-    <link href="https://quoteloom.github.io/snow-removal-price-calculator/" rel="alternate" type="text/html" />
-    <link href="https://quoteloom.github.io/snow-removal-price-calculator/index.html.md" rel="alternate" type="text/markdown" />
-    <id>https://quoteloom.github.io/snow-removal-price-calculator/</id>
-    <published>2026-12-03T07:02:16-07:00</published>
-    <updated>2026-12-03T16:56:22-07:00</updated>
-    <summary>Free snow removal price calculator. Enter your per-push or per-sq-ft rates, depth surcharges, salt, a minimum and a seasonal contract to compare. No signup.</summary>
   </entry>
   <entry>
     <title>Snow Removal Pricing: Per Push vs a Seasonal Contract</title>
@@ -136,15 +154,6 @@
     <published>2026-11-27T11:42:03-07:00</published>
     <updated>2026-12-02T18:57:08-07:00</updated>
     <summary>A simple Notion workflow for a one-person or small home-service business: clients, jobs, quotes and invoices, with a worked $866.40 example and links to the free Quote Maker and Invoice Maker. Planning aid, not field-service software.</summary>
-  </entry>
-  <entry>
-    <title>How to Price Lawn Care and Seasonal Mowing Contracts</title>
-    <link href="https://quoteloom.github.io/guides/how-to-price-lawn-care-jobs/" rel="alternate" type="text/html" />
-    <link href="https://quoteloom.github.io/guides/how-to-price-lawn-care-jobs/index.html.md" rel="alternate" type="text/markdown" />
-    <id>https://quoteloom.github.io/guides/how-to-price-lawn-care-jobs/</id>
-    <published>2026-11-22T08:26:52-07:00</published>
-    <updated>2026-12-02T17:01:34-07:00</updated>
-    <summary>Price lawn care visits from lot size and a per-stop minimum, turn them into a seasonal or monthly contract, and check labor, equipment and travel against your target margin. Worked example and 2026 ranges from Angi and HomeAdvisor.</summary>
   </entry>
   <entry>
     <title>BLS OEWS Wages and Lawn-Care Pricing: Hourly, Flat, and Per Area</title>

@@ -38,6 +38,10 @@ Turn square feet and a production rate into a per-visit, monthly and annual bid 
 
 Enter your per-push or per-square-foot rates, a trigger depth, salt, a minimum and a seasonal contract, then check labor, travel, equipment and margin. Placeholders, not market rates.
 
+### [Free spring yard cleanup price calculator](https://quoteloom.github.io/spring-cleanup-price-calculator/)
+
+Enter yard size, debris, haul-off and add-ons for a low, typical and high range built from cited cost guides. Every rate is editable. Planning aid, not a quote.
+
 ### [Free Quote Maker for branded PDF quotes](https://quoteloom.github.io/quote-maker/)
 
 Build line items from the home-service calculators or your own rates and download a PDF quote. No signup.

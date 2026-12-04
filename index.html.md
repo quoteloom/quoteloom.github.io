@@ -294,6 +294,12 @@ Enter your per-push or per-square-foot rates, a trigger depth, salt, a minimum a
 
 [Open the free calculator](https://quoteloom.github.io/snow-removal-price-calculator/)
 
+### Spring yard cleanup pricing
+
+Enter yard size, debris, haul-off and add-ons for a low, typical and high range built from cited cost guides. Every rate is editable. Planning aid, not a quote.
+
+[Open the free calculator](https://quoteloom.github.io/spring-cleanup-price-calculator/)
+
 ### Rental cash flow & cap rate
 
 Enter price, financing, rent and expenses to estimate the mortgage payment, NOI, cash flow, cap rate and cash-on-cash return.

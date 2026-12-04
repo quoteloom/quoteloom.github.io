@@ -82,6 +82,8 @@ A cheaper weekly mow that omits edging, trimming, fertilizer and cleanup is a di
 
 [Get the lawn care spreadsheet: US$12](https://quoteloom.gumroad.com/l/lawn-care-calculator)
 
+For a one-time spring yard cleanup priced from published cost-guide ranges, use the [free spring yard cleanup price calculator](https://quoteloom.github.io/spring-cleanup-price-calculator/).
+
 ## Related guides
 
 - [BLS OEWS wages and lawn-care pricing: hourly, flat, and per area](https://quoteloom.github.io/guides/lawn-care-bls-wages-and-pricing/)
