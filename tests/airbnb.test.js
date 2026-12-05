@@ -42,7 +42,8 @@ check("en checklist not-affiliated line", enList.includes("Quoteloom is not affi
 check("en checklist has printable PDF", enList.includes("/assets/rental-turnover-checklist.pdf") && /printable/i.test(enList));
 
 
-// Batch 29 (QB-43): worked example, host fee, wording, schema. Default platform stays 15. Buy CTAs unchanged.
+// Batch 29 (QB-43): worked example, host fee, wording, schema. Default platform stays 15.
+// Kit CTA: paid listing is now the Short-Term Rental Profit & Launch Kit at the same US$15 URL.
 function usd(x) {
   const n = Math.abs(x).toFixed(2);
   const [a, b] = n.split(".");
@@ -124,9 +125,15 @@ check("no Review or AggregateRating markup", !blocks.some((d) => {
   return typ.includes("Review") || typ.includes("AggregateRating") || d.review != null || d.aggregateRating != null;
 }));
 const buy = [...enCalc.matchAll(/<a\b[^>]*class="cta"[^>]*>[\s\S]*?<\/a>/g)].map((m) => m[0]);
-check("airbnb-profit CTA label unchanged", buy.some((a) => /data-buy="airbnb-profit"/.test(a) && /data-buy-label="Get the Airbnb profit calculator: US\$15"/.test(a) && />Get the Airbnb profit calculator: US\$15</.test(a)));
+check("airbnb-profit CTA points to the kit at US$15", buy.some((a) => /data-buy="airbnb-profit"/.test(a) && /href="https:\/\/quoteloom.gumroad.com\/l\/airbnb-profit-calculator"/.test(a) && /data-buy-label="Get the Short-Term Rental Profit &amp; Launch Kit: US\$15"/.test(a) && />Get the Short-Term Rental Profit &amp; Launch Kit: US\$15</.test(a)));
+check("kit CTA names what is included and keeps US$15", /Short-Term Rental Profit &amp; Launch Kit/.test(enCalc) && /nightly-rate and cleaning-fee planner/.test(enCalc) && /monthly P&amp;L/.test(enCalc) && /year-end records/.test(enCalc) && /US\$15/.test(enCalc));
+check("Property Investor copy does not claim the same files as the kit", /not the kit's rate planner/.test(enCalc) && !/the same files sold separately, US\$30 total/.test(enCalc));
 check("other buy CTAs unchanged", buy.some((a) => /data-buy="property-investor-bundle"/.test(a) && /Get the Property Investor Business Kit: US\$24/.test(a)) && buy.some((a) => /data-buy="rental-host-os"/.test(a) && /Get Rental Host OS: US\$29/.test(a)));
-check("ES Airbnb page was not edited in this job", !read("es/airbnb-profit-calculator/index.html").includes("How this Airbnb income calculator works"));
+const esCalc = read("es/airbnb-profit-calculator/index.html");
+const esBuy = [...esCalc.matchAll(/<a\b[^>]*class="cta"[^>]*>[\s\S]*?<\/a>/g)].map((m) => m[0]);
+check("ES airbnb-profit CTA points to the kit at US$15", esBuy.some((a) => /data-buy="airbnb-profit"/.test(a) && /href="https:\/\/quoteloom.gumroad.com\/l\/airbnb-profit-calculator"/.test(a) && /data-buy-label="Obtener el kit de ganancia y arranque para rentas de corta estancia: US\$15"/.test(a) && />Obtener el kit de ganancia y arranque para rentas de corta estancia: US\$15</.test(a)));
+check("ES kit CTA is in Spanish and names what is included", /planificador de tarifa por noche y de tarifa de limpieza/.test(esCalc) && /estado de resultados mensual/.test(esCalc) && /lista de verificación de registros de fin de año/.test(esCalc) && /Los archivos están en inglés/.test(esCalc) && /US\$15/.test(esCalc));
+check("ES Property Investor copy does not claim the same files as the kit", /no incluye el planificador de tarifas/.test(esCalc) && !/los mismos archivos que se venden por separado, US\$30 en total/.test(esCalc));
 
 
 console.log(`${n - fail}/${n} PASS`); process.exit(fail ? 1 : 0);

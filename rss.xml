@@ -5,8 +5,26 @@
     <link>https://quoteloom.github.io/</link>
     <description>Guides and free calculators from Quoteloom. Planning tools, not financial, legal, insurance or tax advice.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 03:00:02 -0700</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 18:58:29 -0700</lastBuildDate>
     <atom:link href="https://quoteloom.github.io/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Free Airbnb Income and Profit Calculator</title>
+      <link>https://quoteloom.github.io/airbnb-profit-calculator/</link>
+      <guid isPermaLink="true">https://quoteloom.github.io/airbnb-profit-calculator/</guid>
+      <description>Free Airbnb income and profit calculator. Enter nightly rate, occupancy and fees to see cash flow and break-even occupancy. No signup.</description>
+      <pubDate>Fri, 20 Nov 2026 20:24:13 -0700</pubDate>
+      <enclosure url="https://quoteloom.github.io/assets/pins/airbnb-calc-01.png" length="83594" type="image/png" />
+      <media:content url="https://quoteloom.github.io/assets/pins/airbnb-calc-01.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>Free Pressure Washing (Power Washing) Pricing and Cost Estimate Calculator</title>
+      <link>https://quoteloom.github.io/pressure-washing-price-calculator/</link>
+      <guid isPermaLink="true">https://quoteloom.github.io/pressure-washing-price-calculator/</guid>
+      <description>Free pressure washing (power washing) estimate and cost calculator. Enter surface sizes and your rates for a quote. No signup.</description>
+      <pubDate>Fri, 20 Nov 2026 20:14:14 -0700</pubDate>
+      <enclosure url="https://quoteloom.github.io/assets/pins/pressure-washing-calc-01.png" length="73496" type="image/png" />
+      <media:content url="https://quoteloom.github.io/assets/pins/pressure-washing-calc-01.png" medium="image" type="image/png" />
+    </item>
     <item>
       <title>How to Price Lawn Care and Seasonal Mowing Contracts</title>
       <link>https://quoteloom.github.io/guides/how-to-price-lawn-care-jobs/</link>
@@ -79,15 +97,6 @@
       <media:content url="https://quoteloom.github.io/assets/pins/house-cleaning-calc-01.png" medium="image" type="image/png" />
     </item>
     <item>
-      <title>Free Pressure Washing (Power Washing) Pricing and Cost Estimate Calculator</title>
-      <link>https://quoteloom.github.io/pressure-washing-price-calculator/</link>
-      <guid isPermaLink="true">https://quoteloom.github.io/pressure-washing-price-calculator/</guid>
-      <description>Free pressure washing (power washing) estimate and cost calculator. Enter surface sizes and your rates for a quote. No signup.</description>
-      <pubDate>Fri, 20 Nov 2026 20:14:14 -0700</pubDate>
-      <enclosure url="https://quoteloom.github.io/assets/pins/pressure-washing-calc-01.png" length="73496" type="image/png" />
-      <media:content url="https://quoteloom.github.io/assets/pins/pressure-washing-calc-01.png" medium="image" type="image/png" />
-    </item>
-    <item>
       <title>Snow Removal Pricing: Per Push vs a Seasonal Contract</title>
       <link>https://quoteloom.github.io/guides/how-to-price-snow-removal/</link>
       <guid isPermaLink="true">https://quoteloom.github.io/guides/how-to-price-snow-removal/</guid>
@@ -152,15 +161,6 @@
       <guid isPermaLink="true">https://quoteloom.github.io/guides/lawn-care-bls-wages-and-pricing/</guid>
       <description>Use May 2025 BLS OEWS national wages for landscaping and groundskeeping workers as a labor-cost floor, then compare hourly, flat, and per-area (per sq ft, per acre, or per visit) pricing in the free lawn-care calculator. A mean wage is not a recommended customer price.</description>
       <pubDate>Wed, 02 Dec 2026 17:01:34 -0700</pubDate>
-    </item>
-    <item>
-      <title>Free Airbnb Income and Profit Calculator</title>
-      <link>https://quoteloom.github.io/airbnb-profit-calculator/</link>
-      <guid isPermaLink="true">https://quoteloom.github.io/airbnb-profit-calculator/</guid>
-      <description>Free Airbnb income and profit calculator. Enter nightly rate, occupancy and fees to see cash flow and break-even occupancy. No signup.</description>
-      <pubDate>Fri, 20 Nov 2026 20:24:13 -0700</pubDate>
-      <enclosure url="https://quoteloom.github.io/assets/pins/airbnb-calc-01.png" length="83594" type="image/png" />
-      <media:content url="https://quoteloom.github.io/assets/pins/airbnb-calc-01.png" medium="image" type="image/png" />
     </item>
     <item>
       <title>How to Price House Cleaning Jobs</title>

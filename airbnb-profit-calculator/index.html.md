@@ -100,13 +100,13 @@ This page’s platform default is 15%, so type **15.5** to match if you are on t
 
 This page uses one average rate and occupancy over 365 days. It does not model month-by-month seasonality, a calculated mortgage, rental arbitrage, income-tax filings, depreciation, refinancing, selling costs, or changes in platform or tax rules. Housing payment is the mortgage or rent you type in; tax, insurance and other fixed costs are annualized as entered. All numbers shipped as defaults are example data, not market rates, occupancy data or recommendations. The Airbnb occupancy and break-even figure is the year-round occupancy, at the rate and fees you entered, that makes cash flow zero; it is not a typical occupancy for any city. There is no named individual author. Last reviewed: December 2026. This is an educational estimate, not financial, investment, tax or legal advice. Quoteloom is not affiliated with, endorsed by, or sponsored by Airbnb.
 
-## Need month-by-month seasonality or a rental-arbitrage comparison?
+## Need month-by-month seasonality, a rate planner, or templates to run the listing?
 
-The Quoteloom **Airbnb / Short-Term Rental Profit Calculator** spreadsheet lets you enter a nightly rate and occupancy for each month, compare an owned property with a mortgage against a lease (rental arbitrage) side by side, and see cash flow, break-even occupancy, cash-on-cash return and furnishing amortization.
+The Quoteloom **Short-Term Rental Profit & Launch Kit** includes the same profit calculator spreadsheet as before: a nightly rate and occupancy for each month, an owned property with a mortgage compared against a lease (rental arbitrage) side by side, and cash flow, break-even occupancy, cash-on-cash return and furnishing amortization. It also includes a nightly-rate and cleaning-fee planner, a monthly P&L with an owner statement, and templates for turnovers, a sample cleaner agreement, guest messages, house rules and year-end records. US$15. The files are planning tools and samples, not financial, tax or legal advice.
 
-[Get the Airbnb profit calculator: US$15](https://quoteloom.gumroad.com/l/airbnb-profit-calculator)
+[Get the Short-Term Rental Profit & Launch Kit: US$15](https://quoteloom.gumroad.com/l/airbnb-profit-calculator)
 
-Own or run more than one rental? The **Property Investor Business Kit** includes the rental analyzer and the Airbnb profit calculator (the same files sold separately, US$30 total), plus a 4-property deal comparison workbook, a rent roll and income/expense tracker with Schedule E-style categories (not tax advice), turnover and move-in/move-out inspection checklists, a sample lease addendum and sample short-term rental house rules (samples, not legal advice; check local law), and tenant/guest message scripts. US$24.
+Own or run more than one rental? The **Property Investor Business Kit** includes the rental analyzer and the same profit-calculator workbook that is in the Short-Term Rental Profit & Launch Kit (not the kit's rate planner, monthly P&L or templates), plus a 4-property deal comparison workbook, a rent roll and income/expense tracker with Schedule E-style categories (not tax advice), turnover and move-in/move-out inspection checklists, a sample lease addendum and sample short-term rental house rules (samples, not legal advice; check local law), and tenant/guest message scripts. US$24.
 
 [Get the Property Investor Business Kit: US$24](https://quoteloom.gumroad.com/l/property-investor-calculator-bundle)
 
