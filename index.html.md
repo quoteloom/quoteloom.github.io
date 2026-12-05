@@ -138,15 +138,15 @@ Includes a 10-year projection with rent and expense growth and appreciation, sho
 
 ![Deal comparison tab of the rental analyzer spreadsheet with example data](https://quoteloom.github.io/assets/preview-rental-analyzer.png)
 
-## Airbnb / Short-Term Rental Profit Calculator
+## Short-Term Rental Profit & Launch Kit
 
-Estimate short-term rental cash flow with a nightly rate and occupancy for each month, platform and lodging-tax fees, cleaning costs, utilities, furnishing setup and a mortgage or a lease (rental arbitrage). Compare two scenarios side by side.
+The kit includes the same profit calculator spreadsheet as before: a nightly rate and occupancy for each month, platform and lodging-tax fees, cleaning costs, utilities, furnishing setup and a mortgage or a lease (rental arbitrage). Compare two scenarios side by side, and see annual cash flow, cash-on-cash return and the year-round occupancy you would need to break even. It also includes a nightly-rate and cleaning-fee planner, a monthly P&L with an owner statement, and templates for turnovers, a sample cleaner agreement, guest messages, house rules and year-end records.
 
-See annual cash flow, cash-on-cash return and the year-round occupancy you would need to break even. Educational tool, not financial advice. Handles 0% interest and all-cash purchases.
+Educational planning tools and samples, not financial, tax or legal advice. The calculator handles 0% interest and all-cash purchases. US$15.
 
 [Try the free Airbnb profit calculator](https://quoteloom.github.io/airbnb-profit-calculator/)
 
-[Get the Airbnb profit calculator: US$15](https://quoteloom.gumroad.com/l/airbnb-profit-calculator)
+[Get the Short-Term Rental Profit & Launch Kit: US$15](https://quoteloom.gumroad.com/l/airbnb-profit-calculator)
 
 ![Annual results tab of the Airbnb profit calculator spreadsheet with example data](https://quoteloom.github.io/assets/preview-airbnb-profit.png)
 
@@ -188,7 +188,7 @@ Pressure washing, house cleaning and lawn care pricing calculators, plus rate ca
 
 ### Property Investor Business Kit
 
-Rental property cash flow & deal analyzer and Airbnb / short-term rental profit calculator, plus a 4-property deal comparison workbook, a rent roll and income/expense tracker (Schedule E-style categories, not tax advice), turnover and move-in/move-out inspection checklists, a sample lease addendum and sample short-term rental house rules, and tenant/guest message scripts. US$24 instead of US$30 for the two calculators alone. The lease addendum and house rules are samples, not legal advice; check local law. Educational estimates, not financial advice. A related workbook, sold separately and not included in this kit, is the [House Flip Deal Analyzer](https://quoteloom.github.io/house-flip-calculator/) (US$15). If you would rather keep properties, bookings and a monthly statement in Notion, see the companion [Rental Host OS](https://quoteloom.github.io/rental-host-os/) template (US$29).
+Rental property cash flow & deal analyzer and the same profit-calculator workbook that is in the Short-Term Rental Profit & Launch Kit (not the kit's rate planner, monthly P&L or templates), plus a 4-property deal comparison workbook, a rent roll and income/expense tracker (Schedule E-style categories, not tax advice), turnover and move-in/move-out inspection checklists, a sample lease addendum and sample short-term rental house rules, and tenant/guest message scripts. US$24. The lease addendum and house rules are samples, not legal advice; check local law. Educational estimates, not financial advice. A related workbook, sold separately and not included in this kit, is the [House Flip Deal Analyzer](https://quoteloom.github.io/house-flip-calculator/) (US$15). If you would rather keep properties, bookings and a monthly statement in Notion, see the companion [Rental Host OS](https://quoteloom.github.io/rental-host-os/) template (US$29).
 
 [Get the Property Investor Business Kit: US$24](https://quoteloom.gumroad.com/l/property-investor-calculator-bundle)
 

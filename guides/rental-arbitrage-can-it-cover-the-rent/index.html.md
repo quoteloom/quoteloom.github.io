@@ -89,11 +89,11 @@ The lesson is not that rental arbitrage never works. It is that a deal which “
 
 [Open the free Airbnb profit calculator](https://quoteloom.github.io/airbnb-profit-calculator/)
 
-The Airbnb / Short-Term Rental Profit Calculator spreadsheet adds month-by-month rates and occupancy, two scenarios side by side and a lease-versus-own (rental arbitrage) comparison with furnishing setup shown separately. It is an educational estimating tool, not a forecast.
+The Short-Term Rental Profit & Launch Kit includes a spreadsheet with month-by-month rates and occupancy, two scenarios side by side and a lease-versus-own (rental arbitrage) comparison with furnishing setup shown separately, plus a rate planner, a monthly P&L and templates. It is an educational estimating tool, not a forecast. US$15.
 
-[Get the Airbnb profit spreadsheet: US$15](https://quoteloom.gumroad.com/l/airbnb-profit-calculator)
+[Get the Short-Term Rental Profit & Launch Kit: US$15](https://quoteloom.gumroad.com/l/airbnb-profit-calculator)
 
-The **Property Investor Business Kit** includes that spreadsheet and the rental property analyzer, plus a deal comparison workbook, a rent roll and income/expense tracker, turnover and inspection checklists, sample house rules (not legal advice) and guest message scripts.
+The **Property Investor Business Kit** includes the rental analyzer and the same profit-calculator workbook that is in the Short-Term Rental Profit & Launch Kit (not the kit's rate planner, monthly P&L or templates), plus a deal comparison workbook, a rent roll and income/expense tracker, turnover and inspection checklists, sample house rules (not legal advice) and guest message scripts.
 
 [Get the Property Investor Business Kit: US$24](https://quoteloom.gumroad.com/l/property-investor-calculator-bundle)
 

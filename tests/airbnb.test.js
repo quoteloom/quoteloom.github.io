@@ -134,6 +134,18 @@ const esBuy = [...esCalc.matchAll(/<a\b[^>]*class="cta"[^>]*>[\s\S]*?<\/a>/g)].m
 check("ES airbnb-profit CTA points to the kit at US$15", esBuy.some((a) => /data-buy="airbnb-profit"/.test(a) && /href="https:\/\/quoteloom.gumroad.com\/l\/airbnb-profit-calculator"/.test(a) && /data-buy-label="Obtener el kit de ganancia y arranque para rentas de corta estancia: US\$15"/.test(a) && />Obtener el kit de ganancia y arranque para rentas de corta estancia: US\$15</.test(a)));
 check("ES kit CTA is in Spanish and names what is included", /planificador de tarifa por noche y de tarifa de limpieza/.test(esCalc) && /estado de resultados mensual/.test(esCalc) && /lista de verificación de registros de fin de año/.test(esCalc) && /Los archivos están en inglés/.test(esCalc) && /US\$15/.test(esCalc));
 check("ES Property Investor copy does not claim the same files as the kit", /no incluye el planificador de tarifas/.test(esCalc) && !/los mismos archivos que se venden por separado, US\$30 en total/.test(esCalc));
+const home = read("index.html");
+const homeBuy = [...home.matchAll(/<a\b[^>]*class="cta"[^>]*>[\s\S]*?<\/a>/g)].map((m) => m[0]);
+check("homepage #airbnb-profit CTA points to the kit at US$15", /id="airbnb-profit"/.test(home) && homeBuy.some((a) => /data-buy="airbnb-profit"/.test(a) && /href="https:\/\/quoteloom.gumroad.com\/l\/airbnb-profit-calculator"/.test(a) && />Get the Short-Term Rental Profit &amp; Launch Kit: US\$15</.test(a)));
+check("homepage drops the US$30 two-calculators claim", /not the kit's rate planner/.test(home) && !/US\$24 instead of US\$30 for the two calculators alone/.test(home));
+const rentalCalc = read("rental-calculator/index.html");
+check("rental calculator Property Investor copy does not claim the same files as the kit", /not the kit's rate planner/.test(rentalCalc) && !/the same files sold separately, US\$30 total/.test(rentalCalc));
+for (const rel of ["guides/calculate-airbnb-short-term-rental-profit/index.html", "guides/rental-arbitrage-can-it-cover-the-rent/index.html"]) {
+  const g = read(rel);
+  const gBuy = [...g.matchAll(/<a\b[^>]*class="cta"[^>]*>[\s\S]*?<\/a>/g)].map((m) => m[0]);
+  check(rel + " CTA points to the kit at US$15", gBuy.some((a) => /data-buy="airbnb-profit"/.test(a) && />Get the Short-Term Rental Profit &amp; Launch Kit: US\$15</.test(a)));
+  check(rel + " Property Investor copy does not treat the launch kit as the same files", /not the kit's rate planner/.test(g) && !/Get the Airbnb profit spreadsheet: US\$15/.test(g));
+}
 
 
 console.log(`${n - fail}/${n} PASS`); process.exit(fail ? 1 : 0);

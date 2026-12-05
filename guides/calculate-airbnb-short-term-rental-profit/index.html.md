@@ -87,17 +87,17 @@ The example’s 62% occupancy sits above that floor, which is why the cash flow 
 
 Real listings are seasonal. A midweek January rate is not a June weekend rate, and a 62% year-round occupancy can hide a packed summer and a hollow winter. An annual average is good enough to see whether the story is even close. It is not good enough to decide on a purchase or a lease by itself.
 
-The [Airbnb / Short-Term Rental Profit Calculator spreadsheet](https://quoteloom.github.io/#airbnb-profit) is built for that next step: a nightly rate and occupancy for each month, two scenarios side by side, an owned property with a mortgage (including 0% interest and all-cash) or a lease you re-list (rental arbitrage), furnishing setup with an amortization line that is shown but not subtracted from cash flow (because that cash is already in cash invested), and the same break-even and cash-on-cash results. The free page leaves those pieces out on purpose.
+The [Short-Term Rental Profit & Launch Kit](https://quoteloom.github.io/#airbnb-profit) includes that spreadsheet: a nightly rate and occupancy for each month, two scenarios side by side, an owned property with a mortgage (including 0% interest and all-cash) or a lease you re-list (rental arbitrage), furnishing setup with an amortization line that is shown but not subtracted from cash flow (because that cash is already in cash invested), and the same break-even and cash-on-cash results, plus a nightly-rate and cleaning-fee planner, a monthly P&L with an owner statement, and templates for turnovers, a sample cleaner agreement, guest messages, house rules and year-end records. The free page leaves the month-by-month and own-versus-lease pieces out on purpose.
 
 Cash flow on this model is also not profit after income tax, depreciation, or a future sale. Local short-term-rental rules can limit nights, require permits, or ban the use altogether. None of that is in the arithmetic above. Verify the numbers and the rules, and talk to qualified professionals, before you buy, lease, or list a property.
 
-**Run the annual model with your own rate, occupancy, and costs.** The free calculator uses the formulas in this guide for a 365-day year. The spreadsheet adds month-by-month seasonality and an own-versus-lease comparison. It is an educational estimating tool, not a forecast.
+**Run the annual model with your own rate, occupancy, and costs.** The free calculator uses the formulas in this guide for a 365-day year. The Short-Term Rental Profit & Launch Kit includes a spreadsheet with month-by-month seasonality and an own-versus-lease comparison, plus a rate planner, a monthly P&L and templates. It is an educational estimating tool, not a forecast. US$15.
 
 [Open the free Airbnb profit calculator](https://quoteloom.github.io/airbnb-profit-calculator/)
 
-[Get the Airbnb profit spreadsheet: US$15](https://quoteloom.gumroad.com/l/airbnb-profit-calculator)
+[Get the Short-Term Rental Profit & Launch Kit: US$15](https://quoteloom.gumroad.com/l/airbnb-profit-calculator)
 
-Also comparing deals or keeping the books? The **Property Investor Business Kit** has this spreadsheet and the rental property analyzer, plus a deal comparison workbook, a rent roll and income/expense tracker, turnover and inspection checklists, sample house rules (not legal advice) and tenant/guest message scripts.
+Also comparing deals or keeping the books? The **Property Investor Business Kit** includes the rental analyzer and the same profit-calculator workbook that is in the Short-Term Rental Profit & Launch Kit (not the kit's rate planner, monthly P&L or templates), plus a deal comparison workbook, a rent roll and income/expense tracker, turnover and inspection checklists, sample house rules (not legal advice) and tenant/guest message scripts.
 
 [Get the Property Investor Business Kit: US$24](https://quoteloom.gumroad.com/l/property-investor-calculator-bundle)
 

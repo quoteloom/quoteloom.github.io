@@ -40,7 +40,7 @@ The Quoteloom **Rental Property Cash Flow & Deal Analyzer** spreadsheet compares
 
 [Get the rental analyzer: US$15](https://quoteloom.gumroad.com/l/rental-property-analyzer)
 
-Own or run more than one rental? The **Property Investor Business Kit** includes the rental analyzer and the Airbnb profit calculator (the same files sold separately, US$30 total), plus a 4-property deal comparison workbook, a rent roll and income/expense tracker with Schedule E-style categories (not tax advice), turnover and move-in/move-out inspection checklists, a sample lease addendum and sample short-term rental house rules (samples, not legal advice; check local law), and tenant/guest message scripts. US$24.
+Own or run more than one rental? The **Property Investor Business Kit** includes the rental analyzer and the same profit-calculator workbook that is in the Short-Term Rental Profit & Launch Kit (not the kit's rate planner, monthly P&L or templates), plus a 4-property deal comparison workbook, a rent roll and income/expense tracker with Schedule E-style categories (not tax advice), turnover and move-in/move-out inspection checklists, a sample lease addendum and sample short-term rental house rules (samples, not legal advice; check local law), and tenant/guest message scripts. US$24.
 
 [Get the Property Investor Business Kit: US$24](https://quoteloom.gumroad.com/l/property-investor-calculator-bundle)
 

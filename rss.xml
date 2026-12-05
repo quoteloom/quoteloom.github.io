@@ -5,7 +5,7 @@
     <link>https://quoteloom.github.io/</link>
     <description>Guides and free calculators from Quoteloom. Planning tools, not financial, legal, insurance or tax advice.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 18:58:29 -0700</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 08:48:25 -0700</lastBuildDate>
     <atom:link href="https://quoteloom.github.io/rss.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Free Airbnb Income and Profit Calculator</title>
@@ -15,6 +15,13 @@
       <pubDate>Fri, 20 Nov 2026 20:24:13 -0700</pubDate>
       <enclosure url="https://quoteloom.github.io/assets/pins/airbnb-calc-01.png" length="83594" type="image/png" />
       <media:content url="https://quoteloom.github.io/assets/pins/airbnb-calc-01.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>Calculadora Airbnb gratis: ingresos, ganancia y rentabilidad</title>
+      <link>https://quoteloom.github.io/es/airbnb-profit-calculator/</link>
+      <guid isPermaLink="true">https://quoteloom.github.io/es/airbnb-profit-calculator/</guid>
+      <description>Calculadora Airbnb gratis: ingresos, ganancia y rentabilidad de rentas de corta estancia. Ingresa tarifa por noche, ocupación, comisiones, tarifa de limpieza y pago de vivienda para ver flujo de efectivo, retorno sobre el efectivo y la ocupación de equilibrio. Sin registro.</description>
+      <pubDate>Fri, 27 Nov 2026 17:37:33 -0700</pubDate>
     </item>
     <item>
       <title>Free Pressure Washing (Power Washing) Pricing and Cost Estimate Calculator</title>
@@ -273,13 +280,6 @@
       <guid isPermaLink="true">https://quoteloom.github.io/commercial-cleaning-bid-calculator/</guid>
       <description>Free commercial cleaning bid calculator: enter square feet, a production rate, visits per week, labor burden, supplies, overhead and a target margin to see a per-visit, monthly and annual bid. No signup.</description>
       <pubDate>Fri, 27 Nov 2026 20:01:30 -0700</pubDate>
-    </item>
-    <item>
-      <title>Calculadora Airbnb gratis: ingresos, ganancia y rentabilidad</title>
-      <link>https://quoteloom.github.io/es/airbnb-profit-calculator/</link>
-      <guid isPermaLink="true">https://quoteloom.github.io/es/airbnb-profit-calculator/</guid>
-      <description>Calculadora Airbnb gratis: ingresos, ganancia y rentabilidad de rentas de corta estancia. Ingresa tarifa por noche, ocupación, comisiones, tarifa de limpieza y pago de vivienda para ver flujo de efectivo, retorno sobre el efectivo y la ocupación de equilibrio. Sin registro.</description>
-      <pubDate>Fri, 27 Nov 2026 17:37:33 -0700</pubDate>
     </item>
     <item>
       <title>Airbnb Profit: How to Calculate If a Short-Term Rental Will Make Money</title>
