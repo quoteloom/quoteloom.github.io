@@ -6,7 +6,7 @@ Source: https://quoteloom.github.io/pressure-washing-price-calculator/
 
 Last reviewed: December 2026 · Quoteloom
 
-Enter the job sizes, a discount if you offer one, and your labor and travel costs. You get a quote, hours, labor, chemicals, mileage, profit and the minimum price that hits your target margin. No signup; it runs in your browser and nothing is stored. Use it as a cost estimator for house, driveway, deck, roof and gutter jobs.
+Enter the job sizes, a discount if you offer one, and your labor and travel costs. You get a quote, hours, labor, chemicals, mileage, profit and the minimum price that hits your target margin. No signup; it runs in your browser and nothing is stored. Use it as a cost estimator for house, driveway, deck, roof and gutter jobs, whether you are building a power washing estimate or other pressure washing estimates from the same surfaces.
 
 House wash, siding (sq ft)
 Driveway / concrete (sq ft)
@@ -53,7 +53,7 @@ Related guides: [how to price pressure washing (power washing)](https://quoteloo
 
 ## What goes into a pressure washing estimate
 
-Every figure this calculator prints comes from the formula in its own script, not from a survey of what other companies charge. You enter surface sizes and, if you change the defaults, your own prices, plus a discount, mileage, setup time, crew size, labor cost and a target margin.
+Every figure this calculator prints comes from the formula in its own script, not from a survey of what other companies charge. You enter surface sizes and, if you change the defaults, your own prices, plus a discount, mileage, setup time, crew size, labor cost and a target margin. A power washing estimate is built from the same inputs as any other pressure washing estimate on this page.
 
 The five services are house wash (siding), driveway or concrete, deck, roof soft wash and gutter cleaning. A surface left at size 0 is skipped and does not add a minimum. A discount applies to the subtotal only; it does not change hours, chemicals or travel. Setup hours are added once when any work is on the job. Labor should use the loaded cost of an hour, not only the cash wage. Travel should use the real round trip. This free page’s job cost is labor + chemicals + travel; it does not add equipment wear or allocated monthly overhead. The minimum price for your target is the cost-based floor in that list. None of those steps invents a market rate. The starting prices, minimums, production rates and chemical costs are labeled examples from the Quoteloom workbook. Replace every one of them. They are not a recommended 2026 or 2027 price list.
 
@@ -80,6 +80,8 @@ The calculator is a static page that runs in your browser. The formula lives in 
 
 ## How it's calculated
 
+This pressure washing cost calculator uses only the sizes and rates you enter. The steps are:
+
 - **Quote** for each service = the greater of (size × price per unit) and the service minimum. Services at size 0 are skipped. A discount, if any, is applied to the subtotal.
 - **Crew hours** = size / production rate, plus setup hours when there is any work.
 - **Labor** = crew hours × crew size × labor cost per worker-hour.
@@ -88,9 +90,21 @@ The calculator is a static page that runs in your browser. The formula lives in 
 
 This is a planning aid, not pricing, tax, legal or accounting advice. Use your own numbers.
 
+## Power washing vs pressure washing: how the estimate changes
+
+Customers often use “power washing” and “pressure washing” for the same work, but the equipment is not the same, and the estimate can change when a job needs hot water.
+
+[Joist’s pressure washing pricing guide](https://www.joist.com/workshop/estimating-pricing/pressure-washing-pricing-guide/) has a section titled “Pressure Washing vs. Power Washing: Price Them Separately.” It says power washing costs more than pressure washing because it uses heated water; pressure washing uses cold water; power washing uses heated water, which cuts through grease, oil and stubborn buildup faster; and hot-water equipment costs more to buy and run, so customers pay more for it.
+
+[Thumbtack’s 2026 Pressure Washing Cost page](https://www.thumbtack.com/p/power-washing-prices) (last updated November 19, 2026) answers “Is power washing more expensive than pressure washing?” with: often, yes. It says some companies use the two names interchangeably, while others treat them as different services and may charge more for power washing. A contractor quoted on that page says a power washing machine can heat the water to remove tough stains such as grease and oil, that those machines cost more and need more training because of the safety risks of hot water, and that a power washing service is typically going to cost more than a pressure washing service. The same answer notes a risk of damaging some surfaces with hot water.
+
+This calculator does not add a separate power-washing price, and it does not publish a dollar gap between the two. You type the rates that match the machine and method you will use. For setting those rates, see [how to price pressure washing (power washing)](https://quoteloom.github.io/guides/how-much-to-charge-for-pressure-washing/) and [how to price pressure washing per square foot](https://quoteloom.github.io/guides/pressure-washing-price-per-square-foot/).
+
+Joist and Thumbtack pages were opened on December 4, 2026. The dollar figures those pages quote from other sources are not repeated here.
+
 ## Turn this price into a PDF quote
 
-The free [Quoteloom Quote Maker](https://quoteloom.github.io/quote-maker/) adds your logo and contact details, builds the line items from this pressure washing calculator's example rates (edit them to your own), and adds tax, a deposit and your terms. Download a clean PDF to send your customer. It runs in your browser; nothing is uploaded.
+When you are ready to send a pressure washing quote, the free [Quoteloom Quote Maker](https://quoteloom.github.io/quote-maker/) is also a power washing quote tool: it adds your logo and contact details, builds the line items from this pressure washing calculator's example rates (edit them to your own), and adds tax, a deposit and your terms. Download a clean PDF to send your customer. It runs in your browser; nothing is uploaded.
 
 [Make a PDF quote](https://quoteloom.github.io/quote-maker/)
 
@@ -134,7 +148,7 @@ No. It is a planning aid that uses only the numbers you enter, plus the example 
 
 ### Is power washing priced the same way as pressure washing?
 
-Many customers use “power washing” and “pressure washing” for the same job. They are not strictly the same. Angi, in “What Is Power Washing and When Should You Do It?” (updated 20 Jul 2026), writes: “Power washing is often used interchangeably with pressure washing, but they're not the same.” It also says a power washer “includes a heating element.” This calculator only uses the rates you enter, so if you run a hot-water machine, enter your own rate. It does not add a separate power-washing price. [Angi: What Is Power Washing and When Should You Do It?](https://www.angi.com/articles/what-is-power-washing.htm)
+Many customers use “power washing” and “pressure washing” for the same job. They are not strictly the same. Angi, in “What Is Power Washing and When Should You Do It?” (updated 20 Jul 2026), writes: “Power washing is often used interchangeably with pressure washing, but they're not the same.” It also says a power washer “includes a heating element.” This calculator only uses the rates you enter, so if you run a hot-water machine, enter your own rate. It does not add a separate power-washing price. See also [Power washing vs pressure washing: how the estimate changes](https://quoteloom.github.io/pressure-washing-price-calculator/#power-vs-pressure). [Angi: What Is Power Washing and When Should You Do It?](https://www.angi.com/articles/what-is-power-washing.htm)
 
 ### What's the difference between a quote and an estimate?
 

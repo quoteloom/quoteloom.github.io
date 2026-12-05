@@ -31,7 +31,7 @@ function visibleWords(page) {
   return text.split(/\s+/).filter(Boolean);
 }
 const wordCount = visibleWords(html).length;
-check("visible main word count is 1800-2200 (got " + wordCount + ")", wordCount >= 1800 && wordCount <= 2200);
+check("visible main word count is 1800-2800 (got " + wordCount + ")", wordCount >= 1800 && wordCount <= 2800);
 
 check("has what-goes-into section", /<h2>What goes into a pressure washing estimate<\/h2>/.test(html));
 check("has worked-example section", /<h2>Worked example: the default house, driveway and gutter job<\/h2>/.test(html));
@@ -120,6 +120,36 @@ for (const [rel, anchor] of guideAnchors) {
   const re = new RegExp(`href="/pressure-washing-price-calculator/[^"]*">` + anchor.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "<");
   check(rel + " uses estimate-calculator anchor", re.test(g));
 }
+
+
+function visibleMain(page) {
+  const main = page.match(/<main>([\s\S]*)<\/main>/);
+  let text = main ? main[1] : page;
+  text = text.replace(/<script[\s\S]*?<\/script>/g, " ");
+  text = text.replace(/<style[\s\S]*?<\/style>/g, " ");
+  text = text.replace(/<[^>]+>/g, " ");
+  text = text.replace(/&[a-zA-Z]+;/g, " ");
+  return text;
+}
+const visPw = visibleMain(html);
+function countPhrase(s, phrase) {
+  const re = new RegExp(phrase.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), "gi");
+  return (s.match(re) || []).length;
+}
+check("intro or estimate section has power washing estimate", countPhrase(visPw, "power washing estimate") >= 1);
+check("visible phrase pressure washing estimates", countPhrase(visPw, "pressure washing estimates") >= 1);
+check("visible phrase pressure washing quote", countPhrase(visPw, "pressure washing quote") >= 1);
+check("visible phrase power washing quote tool", countPhrase(visPw, "power washing quote tool") === 1);
+check("visible phrase pressure washing cost calculator", countPhrase(visPw, "pressure washing cost calculator") === 1);
+check("H2 Power washing vs pressure washing: how the estimate changes", /<h2[^>]*>Power washing vs pressure washing: how the estimate changes<\/h2>/.test(html));
+check("power-vs-pressure section cites Joist and Thumbtack", /joist\.com\/workshop\/estimating-pricing\/pressure-washing-pricing-guide\//.test(html) && /thumbtack\.com\/p\/power-washing-prices/.test(html));
+check("power-vs-pressure cites Thumbtack updated November 19, 2026", /November 19, 2026/.test(html));
+check("power-vs-pressure does not quote a dollar gap", !/\$\d/.test((html.split("Power washing vs pressure washing: how the estimate changes")[1] || "").split("<h2>")[0]));
+check("power-vs-pressure links pricing guide and per-sq-ft guide", /Power washing vs pressure washing[\s\S]*href="\/guides\/how-much-to-charge-for-pressure-washing\/"[\s\S]*href="\/guides\/pressure-washing-price-per-square-foot\//.test(html));
+check("title and H1 still not retitled", html.includes(TITLE) && html.includes("<h1>Free pressure washing and power washing pricing and cost estimate calculator</h1>"));
+const pwBuy = [...html.matchAll(/<a\b[^>]*class="cta"[^>]*>[\s\S]*?<\/a>/g)].map((m) => m[0]);
+check("PW buy CTAs unchanged", pwBuy.some((a) => /data-buy="pressure-washing"/.test(a) && /Get the Starter Kit: US\$12/.test(a)) && pwBuy.some((a) => /data-buy="home-services-bundle"/.test(a) && /Get the Home Services Business Kit: US\$25/.test(a)));
+check("ES pressure washing page was not edited in this job", !read("es/pressure-washing-price-calculator/index.html").includes("Power washing vs pressure washing: how the estimate changes"));
 
 if (fail) {
   console.log(`${n - fail}/${n} PASS`);
