@@ -5,12 +5,39 @@
   <link href="https://quoteloom.github.io/feed.xml" rel="self" type="application/atom+xml" />
   <link href="https://quoteloom.github.io/" rel="alternate" type="text/html" />
   <id>https://quoteloom.github.io/feed.xml</id>
-  <updated>2026-12-05T08:48:25-07:00</updated>
+  <updated>2026-12-05T08:51:43-07:00</updated>
   <author>
     <name>Quoteloom</name>
     <email>31xzskvm+quoteloom@mail.grokbot.com</email>
   </author>
   <rights>© 2026 Quoteloom</rights>
+  <entry>
+    <title>Airbnb Profit: How to Calculate If a Short-Term Rental Will Make Money</title>
+    <link href="https://quoteloom.github.io/guides/calculate-airbnb-short-term-rental-profit/" rel="alternate" type="text/html" />
+    <link href="https://quoteloom.github.io/guides/calculate-airbnb-short-term-rental-profit/index.html.md" rel="alternate" type="text/markdown" />
+    <id>https://quoteloom.github.io/guides/calculate-airbnb-short-term-rental-profit/</id>
+    <published>2026-11-21T08:36:40-07:00</published>
+    <updated>2026-12-05T08:51:43-07:00</updated>
+    <summary>Calculate short-term rental cash flow from nightly rate, occupancy, Airbnb’s published host fee, lodging tax, cleaning and housing costs, plus break-even occupancy. Worked example; not financial advice.</summary>
+  </entry>
+  <entry>
+    <title>Rental Arbitrage: How to Tell if Leasing a Unit to Re-List It Can Cover the Rent (2026)</title>
+    <link href="https://quoteloom.github.io/guides/rental-arbitrage-can-it-cover-the-rent/" rel="alternate" type="text/html" />
+    <link href="https://quoteloom.github.io/guides/rental-arbitrage-can-it-cover-the-rent/index.html.md" rel="alternate" type="text/markdown" />
+    <id>https://quoteloom.github.io/guides/rental-arbitrage-can-it-cover-the-rent/</id>
+    <published>2026-11-27T08:08:50-07:00</published>
+    <updated>2026-12-05T08:51:43-07:00</updated>
+    <summary>Check whether a leased apartment re-listed as a short-term rental can cover rent, utilities, Airbnb's 15.5% host fee, cleaning and setup costs: break-even occupancy, the maximum rent you can afford, stress tests and a worked example. Check your lease, HOA and city rules first. Not legal or financial advice.</summary>
+  </entry>
+  <entry>
+    <title>Free Rental Property Cash Flow &amp; Cap Rate Calculator</title>
+    <link href="https://quoteloom.github.io/rental-calculator/" rel="alternate" type="text/html" />
+    <link href="https://quoteloom.github.io/rental-calculator/index.html.md" rel="alternate" type="text/markdown" />
+    <id>https://quoteloom.github.io/rental-calculator/</id>
+    <published>2026-11-20T18:40:34-07:00</published>
+    <updated>2026-12-05T08:51:43-07:00</updated>
+    <summary>Free rental property calculator: enter price, down payment, rate, rent, vacancy and expenses to see the mortgage payment, NOI, monthly cash flow, cap rate and cash-on-cash return. No signup, runs in your browser.</summary>
+  </entry>
   <entry>
     <title>Free Airbnb Income and Profit Calculator</title>
     <link href="https://quoteloom.github.io/airbnb-profit-calculator/" rel="alternate" type="text/html" />
@@ -318,15 +345,6 @@
     <summary>Free commercial cleaning bid calculator: enter square feet, a production rate, visits per week, labor burden, supplies, overhead and a target margin to see a per-visit, monthly and annual bid. No signup.</summary>
   </entry>
   <entry>
-    <title>Airbnb Profit: How to Calculate If a Short-Term Rental Will Make Money</title>
-    <link href="https://quoteloom.github.io/guides/calculate-airbnb-short-term-rental-profit/" rel="alternate" type="text/html" />
-    <link href="https://quoteloom.github.io/guides/calculate-airbnb-short-term-rental-profit/index.html.md" rel="alternate" type="text/markdown" />
-    <id>https://quoteloom.github.io/guides/calculate-airbnb-short-term-rental-profit/</id>
-    <published>2026-11-21T08:36:40-07:00</published>
-    <updated>2026-11-29T16:43:57-07:00</updated>
-    <summary>Calculate short-term rental cash flow from nightly rate, occupancy, Airbnb’s published host fee, lodging tax, cleaning and housing costs, plus break-even occupancy. Worked example; not financial advice.</summary>
-  </entry>
-  <entry>
     <title>How to analyze a house flip deal (70% rule, ARV and a worked example)</title>
     <link href="https://quoteloom.github.io/guides/how-to-analyze-a-house-flip-deal/" rel="alternate" type="text/html" />
     <link href="https://quoteloom.github.io/guides/how-to-analyze-a-house-flip-deal/index.html.md" rel="alternate" type="text/markdown" />
@@ -453,15 +471,6 @@
     <summary>What to put on a handyman or small-contractor estimate: scope, labor, materials, travel, exclusions and a validity date, with a worked $310.20 example and a cost check. Planning aid, not a promise of acceptance.</summary>
   </entry>
   <entry>
-    <title>Rental Arbitrage: How to Tell if Leasing a Unit to Re-List It Can Cover the Rent (2026)</title>
-    <link href="https://quoteloom.github.io/guides/rental-arbitrage-can-it-cover-the-rent/" rel="alternate" type="text/html" />
-    <link href="https://quoteloom.github.io/guides/rental-arbitrage-can-it-cover-the-rent/index.html.md" rel="alternate" type="text/markdown" />
-    <id>https://quoteloom.github.io/guides/rental-arbitrage-can-it-cover-the-rent/</id>
-    <published>2026-11-27T08:08:50-07:00</published>
-    <updated>2026-11-29T16:43:57-07:00</updated>
-    <summary>Check whether a leased apartment re-listed as a short-term rental can cover rent, utilities, Airbnb's 15.5% host fee, cleaning and setup costs: break-even occupancy, the maximum rent you can afford, stress tests and a worked example. Check your lease, HOA and city rules first. Not legal or financial advice.</summary>
-  </entry>
-  <entry>
     <title>How to Calculate Rental Property Cash Flow and Cap Rate</title>
     <link href="https://quoteloom.github.io/guides/rental-property-cash-flow/" rel="alternate" type="text/html" />
     <link href="https://quoteloom.github.io/guides/rental-property-cash-flow/index.html.md" rel="alternate" type="text/markdown" />
@@ -496,14 +505,5 @@
     <published>2026-11-28T23:20:30-07:00</published>
     <updated>2026-11-29T16:43:57-07:00</updated>
     <summary>Check a service quote for missing terms and compare the total to your own walk-away floor and hours. Runs in your browser. A checklist aid, not legal or tax advice.</summary>
-  </entry>
-  <entry>
-    <title>Free Rental Property Cash Flow &amp; Cap Rate Calculator</title>
-    <link href="https://quoteloom.github.io/rental-calculator/" rel="alternate" type="text/html" />
-    <link href="https://quoteloom.github.io/rental-calculator/index.html.md" rel="alternate" type="text/markdown" />
-    <id>https://quoteloom.github.io/rental-calculator/</id>
-    <published>2026-11-20T18:40:34-07:00</published>
-    <updated>2026-11-29T16:43:57-07:00</updated>
-    <summary>Free rental property calculator: enter price, down payment, rate, rent, vacancy and expenses to see the mortgage payment, NOI, monthly cash flow, cap rate and cash-on-cash return. No signup, runs in your browser.</summary>
   </entry>
 </feed>

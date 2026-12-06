@@ -5,8 +5,35 @@
     <link>https://quoteloom.github.io/</link>
     <description>Guides and free calculators from Quoteloom. Planning tools, not financial, legal, insurance or tax advice.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 05 Dec 2026 08:48:25 -0700</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 08:51:43 -0700</lastBuildDate>
     <atom:link href="https://quoteloom.github.io/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Airbnb Profit: How to Calculate If a Short-Term Rental Will Make Money</title>
+      <link>https://quoteloom.github.io/guides/calculate-airbnb-short-term-rental-profit/</link>
+      <guid isPermaLink="true">https://quoteloom.github.io/guides/calculate-airbnb-short-term-rental-profit/</guid>
+      <description>Calculate short-term rental cash flow from nightly rate, occupancy, Airbnb’s published host fee, lodging tax, cleaning and housing costs, plus break-even occupancy. Worked example; not financial advice.</description>
+      <pubDate>Sat, 21 Nov 2026 08:36:40 -0700</pubDate>
+      <enclosure url="https://quoteloom.github.io/assets/pins/airbnb-guide-01.png" length="82138" type="image/png" />
+      <media:content url="https://quoteloom.github.io/assets/pins/airbnb-guide-01.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>Rental Arbitrage: How to Tell if Leasing a Unit to Re-List It Can Cover the Rent (2026)</title>
+      <link>https://quoteloom.github.io/guides/rental-arbitrage-can-it-cover-the-rent/</link>
+      <guid isPermaLink="true">https://quoteloom.github.io/guides/rental-arbitrage-can-it-cover-the-rent/</guid>
+      <description>Check whether a leased apartment re-listed as a short-term rental can cover rent, utilities, Airbnb's 15.5% host fee, cleaning and setup costs: break-even occupancy, the maximum rent you can afford, stress tests and a worked example. Check your lease, HOA and city rules first. Not legal or financial advice.</description>
+      <pubDate>Fri, 27 Nov 2026 08:08:50 -0700</pubDate>
+      <enclosure url="https://quoteloom.github.io/assets/pins/rental-arbitrage-guide-01.png" length="93959" type="image/png" />
+      <media:content url="https://quoteloom.github.io/assets/pins/rental-arbitrage-guide-01.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>Free Rental Property Cash Flow &amp; Cap Rate Calculator</title>
+      <link>https://quoteloom.github.io/rental-calculator/</link>
+      <guid isPermaLink="true">https://quoteloom.github.io/rental-calculator/</guid>
+      <description>Free rental property calculator: enter price, down payment, rate, rent, vacancy and expenses to see the mortgage payment, NOI, monthly cash flow, cap rate and cash-on-cash return. No signup, runs in your browser.</description>
+      <pubDate>Fri, 20 Nov 2026 18:40:34 -0700</pubDate>
+      <enclosure url="https://quoteloom.github.io/assets/pins/rental-calc-01.png" length="91094" type="image/png" />
+      <media:content url="https://quoteloom.github.io/assets/pins/rental-calc-01.png" medium="image" type="image/png" />
+    </item>
     <item>
       <title>Free Airbnb Income and Profit Calculator</title>
       <link>https://quoteloom.github.io/airbnb-profit-calculator/</link>
@@ -63,6 +90,8 @@
       <guid isPermaLink="true">https://quoteloom.github.io/snow-removal-price-calculator/</guid>
       <description>Free snow removal price calculator. Enter your per-push or per-sq-ft rates, depth surcharges, salt, a minimum and a seasonal contract to compare. No signup.</description>
       <pubDate>Thu, 03 Dec 2026 07:02:16 -0700</pubDate>
+      <enclosure url="https://quoteloom.github.io/assets/pins/seasonal-wave1/snow-removal-calc-01.png" length="71885" type="image/png" />
+      <media:content url="https://quoteloom.github.io/assets/pins/seasonal-wave1/snow-removal-calc-01.png" medium="image" type="image/png" />
     </item>
     <item>
       <title>Free Spring Yard Cleanup Price Calculator</title>
@@ -77,6 +106,8 @@
       <guid isPermaLink="true">https://quoteloom.github.io/guides/home-service-year-end-records-checklist/</guid>
       <description>A year-end records checklist for home-service operators: invoices, deposits, receipts, mileage and equipment records. General record-keeping information, not tax or legal advice.</description>
       <pubDate>Thu, 03 Dec 2026 16:56:22 -0700</pubDate>
+      <enclosure url="https://quoteloom.github.io/assets/pins/seasonal-wave1/year-end-records-01.png" length="79231" type="image/png" />
+      <media:content url="https://quoteloom.github.io/assets/pins/seasonal-wave1/year-end-records-01.png" medium="image" type="image/png" />
     </item>
     <item>
       <title>How to compare a finished service job with the quote you sent</title>
@@ -109,6 +140,8 @@
       <guid isPermaLink="true">https://quoteloom.github.io/guides/how-to-price-snow-removal/</guid>
       <description>Snow removal pricing for a per-push visit vs a seasonal contract, with Angi 2026 homeowner ranges and a cost check that uses the lawn care calculator’s example labor, equipment and travel defaults. Planning aid only, not a market rate.</description>
       <pubDate>Fri, 27 Nov 2026 15:49:53 -0700</pubDate>
+      <enclosure url="https://quoteloom.github.io/assets/pins/seasonal-wave1/snow-removal-guide-01.png" length="91636" type="image/png" />
+      <media:content url="https://quoteloom.github.io/assets/pins/seasonal-wave1/snow-removal-guide-01.png" medium="image" type="image/png" />
     </item>
     <item>
       <title>How to Price Driveway and Concrete Cleaning (2026 Guide)</title>
@@ -282,15 +315,6 @@
       <pubDate>Fri, 27 Nov 2026 20:01:30 -0700</pubDate>
     </item>
     <item>
-      <title>Airbnb Profit: How to Calculate If a Short-Term Rental Will Make Money</title>
-      <link>https://quoteloom.github.io/guides/calculate-airbnb-short-term-rental-profit/</link>
-      <guid isPermaLink="true">https://quoteloom.github.io/guides/calculate-airbnb-short-term-rental-profit/</guid>
-      <description>Calculate short-term rental cash flow from nightly rate, occupancy, Airbnb’s published host fee, lodging tax, cleaning and housing costs, plus break-even occupancy. Worked example; not financial advice.</description>
-      <pubDate>Sat, 21 Nov 2026 08:36:40 -0700</pubDate>
-      <enclosure url="https://quoteloom.github.io/assets/pins/airbnb-guide-01.png" length="82138" type="image/png" />
-      <media:content url="https://quoteloom.github.io/assets/pins/airbnb-guide-01.png" medium="image" type="image/png" />
-    </item>
-    <item>
       <title>How to analyze a house flip deal (70% rule, ARV and a worked example)</title>
       <link>https://quoteloom.github.io/guides/how-to-analyze-a-house-flip-deal/</link>
       <guid isPermaLink="true">https://quoteloom.github.io/guides/how-to-analyze-a-house-flip-deal/</guid>
@@ -413,15 +437,6 @@
       <media:content url="https://quoteloom.github.io/assets/pins/handyman-estimate-guide-01.png" medium="image" type="image/png" />
     </item>
     <item>
-      <title>Rental Arbitrage: How to Tell if Leasing a Unit to Re-List It Can Cover the Rent (2026)</title>
-      <link>https://quoteloom.github.io/guides/rental-arbitrage-can-it-cover-the-rent/</link>
-      <guid isPermaLink="true">https://quoteloom.github.io/guides/rental-arbitrage-can-it-cover-the-rent/</guid>
-      <description>Check whether a leased apartment re-listed as a short-term rental can cover rent, utilities, Airbnb's 15.5% host fee, cleaning and setup costs: break-even occupancy, the maximum rent you can afford, stress tests and a worked example. Check your lease, HOA and city rules first. Not legal or financial advice.</description>
-      <pubDate>Fri, 27 Nov 2026 08:08:50 -0700</pubDate>
-      <enclosure url="https://quoteloom.github.io/assets/pins/rental-arbitrage-guide-01.png" length="93959" type="image/png" />
-      <media:content url="https://quoteloom.github.io/assets/pins/rental-arbitrage-guide-01.png" medium="image" type="image/png" />
-    </item>
-    <item>
       <title>How to Calculate Rental Property Cash Flow and Cap Rate</title>
       <link>https://quoteloom.github.io/guides/rental-property-cash-flow/</link>
       <guid isPermaLink="true">https://quoteloom.github.io/guides/rental-property-cash-flow/</guid>
@@ -454,15 +469,6 @@
       <guid isPermaLink="true">https://quoteloom.github.io/quote-checker/</guid>
       <description>Check a service quote for missing terms and compare the total to your own walk-away floor and hours. Runs in your browser. A checklist aid, not legal or tax advice.</description>
       <pubDate>Sat, 28 Nov 2026 23:20:30 -0700</pubDate>
-    </item>
-    <item>
-      <title>Free Rental Property Cash Flow &amp; Cap Rate Calculator</title>
-      <link>https://quoteloom.github.io/rental-calculator/</link>
-      <guid isPermaLink="true">https://quoteloom.github.io/rental-calculator/</guid>
-      <description>Free rental property calculator: enter price, down payment, rate, rent, vacancy and expenses to see the mortgage payment, NOI, monthly cash flow, cap rate and cash-on-cash return. No signup, runs in your browser.</description>
-      <pubDate>Fri, 20 Nov 2026 18:40:34 -0700</pubDate>
-      <enclosure url="https://quoteloom.github.io/assets/pins/rental-calc-01.png" length="91094" type="image/png" />
-      <media:content url="https://quoteloom.github.io/assets/pins/rental-calc-01.png" medium="image" type="image/png" />
     </item>
   </channel>
 </rss>
